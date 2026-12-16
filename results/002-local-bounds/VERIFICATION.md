@@ -2,9 +2,13 @@
 
 The statement and proof are in [the paper](paper.pdf). This guide identifies the finite calculations and explains what can be checked from the saved data. All arithmetic relevant to the bounds uses integers.
 
+## Lean supplement
+
+The [Lean guide](lean/README.md) lists the exact proof status for each window and provides a separate build and audit. The original numerical verification below is self-contained. The C++ and Python executables are outside the Lean proof.
+
 ## 1. Choose the check
 
-Run from the repository root with Python 3.10 or later. Full verification needs a C++17 compiler with threads and `__uint128_t`, such as Apple Clang or GCC on a supported 64-bit target. Set `CXX` to the compiler executable if `c++` is unsuitable. No additional libraries, network access, private data, Lean installation or PDF tools are needed for verification.
+Run from the directory containing this guide with Python 3.10 or later. Full verification needs a C++17 compiler with threads and `__uint128_t`, such as Apple Clang or GCC on a supported 64-bit target. Set `CXX` to the compiler executable if `c++` is unsuitable. No additional libraries, network access, private data, Lean installation or PDF tools are needed for verification.
 
 | Command | What it checks | What it leaves untested |
 |---|---|---|

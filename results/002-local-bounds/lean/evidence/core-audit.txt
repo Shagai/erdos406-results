@@ -1,0 +1,97 @@
+Clean source build with no inherited .lake directory
+LEAN_NUM_THREADS=2 lake build
+python3 -B audit.py
+lake env leanchecker --fresh -v LocalBounds
+
+Wed Dec 16 15:05:41 UTC 2026
+Lean (version 4.28.0, arm64-apple-darwin24.6.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+✔ [2/26] Built LocalBounds.Engine (770ms)
+✔ [3/26] Built LocalBounds.Engine:c.o (441ms)
+✔ [4/26] Built LocalBounds.Basics (598ms)
+✔ [5/26] Built LocalBounds.Powers (635ms)
+✔ [6/26] Built LocalBounds.Tables (2.2s)
+✔ [7/26] Built LocalBounds.Pruning (681ms)
+✔ [8/26] Built Replay (440ms)
+✔ [9/26] Built LocalBounds.Seeds (624ms)
+✔ [10/26] Built Replay:c.o (142ms)
+✔ [11/26] Built LocalBounds.Coverage (568ms)
+✔ [12/26] Built LocalBounds.Fast (516ms)
+✔ [13/26] Built LocalBounds.Tail (651ms)
+✔ [14/26] Built LocalBounds.Blocks (565ms)
+✔ [15/26] Built LocalBounds.Windows (679ms)
+✔ [16/26] Built LocalBounds.Tables:c.o (7.8s)
+✔ [17/26] Built LocalBounds.Witnesses (778ms)
+✔ [18/26] Built replay:exe (281ms)
+✔ [19/26] Built LocalBounds.Multipliers (500ms)
+✔ [20/26] Built LocalBounds.Endgame (16s)
+✔ [21/26] Built LocalBounds.Results (492ms)
+✔ [22/26] Built LocalBounds.Certificates.Chain (739ms)
+✔ [23/26] Built LocalBounds.Certificates.Pages (223s)
+✔ [24/26] Built LocalBounds.Certificates.Report (427ms)
+✔ [25/26] Built LocalBounds (366ms)
+Build completed successfully (26 jobs).
+Depth-57 tables match 260 short and 620 long rows
+Lean pages match starts.tsv, all 43 counts and all nine boundary rows
+Lean (version 4.28.0, arm64-apple-darwin24.6.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Build completed successfully (21 jobs).
+LocalBounds.theorem_one (s : ShortOK) (l : LongOK) :
+  (∀ (W : Nat), W = 50001 ∨ W = 50002 → Sharp W 63 3) ∧
+    (∀ (W : Nat), W = 250001 ∨ W = 250002 → Sharp W 85 3) ∧
+      (∀ (W L : Nat), W = 9565939 ∨ W = 9565940 → 57 ≤ L ∧ L ≤ 62 → Sharp W L 5) ∧
+        ∀ (W L : Nat), W = 9565939 ∨ W = 9565940 → 63 ≤ L ∧ L ≤ 101 → Sharp W L 4
+LocalBounds.ordinary_corollary (s : ShortOK) (l : LongOK) :
+  (∀ (a : Nat), fullCount a 250002 ≤ 3) ∧
+    fullCount 0 250002 = 3 ∧ (∀ (a : Nat), fullCount a 9565940 ≤ 4) ∧ 3 ≤ fullCount 0 9565940
+LocalBounds.Sharp.nonzero {W L c : Nat} (h : Sharp W L c) (u : Adic) (hu : u.Nonzero) :
+  ∃ v, u.Order v ∧ ∀ (a : Nat), (u.passing v a W L).length ≤ c
+LocalBounds.minimal_small {W L : Nat} (hw : 50001 ≤ W) (hl : L < 63) : Frequent W L 4
+LocalBounds.minimal_short {W L : Nat} (hw : 250001 ≤ W) (hl : L < 85) : Frequent W L 4
+LocalBounds.minimal_long {W L : Nat} (hw : 9565939 ≤ W) (hl : L < 63) : Frequent W L 5
+LocalBounds.long_lower {W L : Nat} (hw : 9565939 ≤ W) (hl : L ≤ 101) : Frequent W L 4
+LocalBounds.check_sound {c : Case} {table : List Entry} (hk : c.k ≤ 18) (ok : check c table = true) : Covered c table
+'LocalBounds.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.ordinary_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.mem_hits_digits' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Adic.mem_passing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.tail_small' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_short' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_long_five' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_long_four' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_three' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_four' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_five' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_small' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_short' depends on axioms: [propext, Quot.sound]
+'LocalBounds.minimal_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.minimal_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.minimal_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.long_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.original_three' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Kernel.conclude' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Kernel.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalBounds.Certificates.short_census (h : ShortOK) : Certificates.ExactSeries 125000 4 57 Certificates.shortPages
+LocalBounds.Certificates.long_census (h : LongOK) : Certificates.ExactSeries 4782969 5 57 Certificates.longPages
+LocalBounds.Certificates.ExactPage.offsets {b m d : Nat} {xs : List Entry} (ok : Certificates.ExactPage b m d xs)
+  {e : Entry} (he : e ∈ xs) (t : Nat) : t ∈ e.offsets ↔ t ≤ b ∧ good d (e.x * 4 ^ t) = true
+LocalBounds.Certificates.ExactSeries.at_depth {b m : Nat} {pages : List (List Entry)}
+  (series : Certificates.ExactSeries b m 57 pages) {i n : Nat} (h : (List.map List.length pages)[i]? = some n) :
+  ∃ units, units.Nodup ∧ units.length = n ∧ ∀ (x : Nat), x ∈ units ↔ Certificates.Viable b m (57 + i) x
+'LocalBounds.Certificates.small_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.short_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.long_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.ExactPage.offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.ExactSeries.at_depth' depends on axioms: [propext]
+'LocalBounds.Certificates.small_counts' does not depend on any axioms
+'LocalBounds.Certificates.short_counts' does not depend on any axioms
+'LocalBounds.Certificates.long_counts' does not depend on any axioms
+'LocalBounds.Certificates.small_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.short_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.long_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.blocked_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 19 modules, 514 theorems, 927 declarations
+Transitive axioms #[propext, Quot.sound, Classical.choice]
+replaying LocalBounds with --fresh
+Wed Dec 16 15:17:42 UTC 2026
+status=0

@@ -2,7 +2,7 @@
 
 **Review draft 2 · 16 December 2026 · Computer-assisted partial result**
 
-[Paper (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [Verification guide](VERIFICATION.md) · [AI disclosure](AI_DISCLOSURE.md)
+[Paper (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [Verification guide](VERIFICATION.md) · [Lean 4 supplement](lean/README.md) · [AI disclosure](AI_DISCLOSURE.md)
 
 How many powers of two can avoid the digit 2 in base three within a window of consecutive exponents? Even if the window starts arbitrarily far out, at most **four** powers in **9,565,940** consecutive exponents can pass the test on the last **63** digits. At width 62, five can pass.
 
@@ -38,6 +38,10 @@ for i in offsets:
 
 The next digits are 1, 0, 2, 1, 2. Proving that **every** group of five fails at width 63 takes the exhaustive argument below.
 
+### Lean verification added after the paper
+
+The [Lean supplement](lean/README.md) includes a [kernel proof for 50,001 and 50,002](lean/kernel/VerifiedSmall.lean), the [exact statements for all four rows](lean/LocalBounds/Results.lean), and an [axiom audit](lean/evidence/core-audit.txt). The larger windows still have explicit coverage hypotheses. Both searches passed a [compiled Lean replay](lean/evidence/compiled-coverage.txt). All subsequent lifts, the five ordinary-power examples and all nine boundary cases were checked in the kernel. The manuscript and original numerical certificates are preserved as submitted.
+
 ### Check the result offline
 
 Run these from the directory containing this README (`results/002-local-bounds/` in the collection). Python 3.10+ suffices for the first three checks. The full replay also needs a C++17 compiler with unsigned 128-bit arithmetic and threads. No network requests or third-party verification libraries are needed.
@@ -68,6 +72,6 @@ Ullberg’s [Theorem 6](https://aixiv.online/pdf/2612.01791v3#page=6) gives both
 
 The [additional checks](supplement/README.md) include a direct search of individual first words, a backward traversal of the long window, and ordinary exponents for all nine boundary configurations. The short checks alone cannot establish exhaustive coverage.
 
-Jorge Camarero Vera directed and supervised the research. AI agents developed and checked the argument and software. This package has no Lean proof and makes no claim of external peer review. See [AI disclosure](AI_DISCLOSURE.md) for the scope of the checks. The [earlier Lean repository](https://github.com/Shagai/erdos406-counting-lean/tree/002e55ba1ffc930156fbd255822c31efb8912d02) addresses a different, asymptotic bound.
+Jorge Camarero Vera directed and supervised the research. AI agents developed and checked the argument and software. No external peer review is claimed. See [AI disclosure](AI_DISCLOSURE.md) for the scope of the checks. The [earlier Lean repository](https://github.com/Shagai/erdos406-counting-lean/tree/002e55ba1ffc930156fbd255822c31efb8912d02) addresses a different, asymptotic bound.
 
 The code is licensed under MIT. The paper, figures, data and research documentation are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for attribution and terms.

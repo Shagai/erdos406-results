@@ -1,0 +1,12 @@
+name = "erdos406_local_bounds"
+defaultTargets = ["LocalBounds", "replay"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "LocalBounds"
+
+[[lean_exe]]
+name = "replay"
+root = "Replay"

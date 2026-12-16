@@ -1,0 +1,20 @@
+python3 -B coverage.py --jobs 7
+Lean (version 4.28.0, arm64-apple-darwin24.6.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Wed Dec 16 14:22:33 UTC 2026
+Depth-57 tables match 260 short and 620 long rows
+Build completed successfully (8 jobs).
+db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028  lean-toolchain
+62f7485437496c59b3daa7aad9994f1b6a38481e4ffa1d8a7af4f57f9105d464  lakefile.toml
+1cd498a816338af3fe5872308c145ac3d632721316c68d078b65f35cca64870f  lake-manifest.json
+372d209a3d4670cb517c1bf939618b0c9511a6a57719b022d8745bd9ca724578  LocalBounds/Engine.lean
+d2536d660bc5bd34261367ed75020944555a0609cc0e9e320d6537759df1eff3  LocalBounds/Tables.lean
+a431013edae68232f256dc839d37f1e0f060fb433055158e4c42150c0bec2b7f  Replay.lean
+09d813cb59d808d7b74456cab4b7c853f005fa6d84fe9253f8ee22fa20f27089  coverage.py
+e4228dff53d00c1002d10be56b89e484b9eed3609caeaeb8f4c4718e2b02bdf1  generate.py
+72706f5946a8bbbdecbb1f9a28368452280c8dcc8425bde58487ca9d3b06b89a  ../certificates/starts.tsv
+e40f3de37653a9a412a4960e46221bd5ad94ee5446e1a6421ca3294e6fe9f0a5  compiled replay (platform-specific)
+PASS short 2187 roots, stdout SHA-256 e2398a1381165fc5021e85f16822e15b9d5f40a06c45df67809065d74202f569
+PASS long 81 roots, stdout SHA-256 3689c75627d2fb9d7d5c7610a5a5805a62ec0a8268d84ae14bbfcd29e4c07279
+PASS compiled Lean replay (both). This run is external to the Lean kernel.
+Wed Dec 16 14:55:43 UTC 2026
+status=0
