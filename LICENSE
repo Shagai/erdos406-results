@@ -1,2 +1,14 @@
-Local review copy. A public license for the collection is pending.
-The original terms of the upstream material remain unchanged.
+Erdős 406 research results
+
+Result I, results/001-counting-bound/, is an unchanged snapshot of
+https://github.com/Shagai/erdos406-counting-lean/tree/002e55ba1ffc930156fbd255822c31efb8912d02
+Its original terms apply. Neither license below applies to this snapshot.
+
+The collection's new workflow and Result II's new code are licensed under
+the MIT License. The new paper, figures, data and accompanying research
+documentation are licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
+
+See results/002-local-bounds/LICENSE for the MIT text, the CC BY 4.0
+legal code link and attribution details. Third-party works retain their
+own terms.

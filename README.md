@@ -24,4 +24,7 @@ Check the collection with `shasum -a 256 -c SHA256SUMS` at the root. Run each re
 (cd results/002-local-bounds && python3 verify.py --jobs 4)
 ```
 
-Only use the Mathlib cache on a supported platform. For the original release follow its Linux instructions. See the [license status](LICENSE).
+Only use the Mathlib cache on a supported platform. For the original release follow its Linux instructions.
+## Licenses
+
+Result I retains its [original terms](LICENSE). The new code is available under MIT. The new paper, figures, data and research documentation are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [license and attribution details](results/002-local-bounds/LICENSE).

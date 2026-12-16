@@ -40,7 +40,7 @@ The next digits are 1, 0, 2, 1, 2. Proving that **every** group of five fails at
 
 ### Check the result offline
 
-Run these from the repository root. Python 3.10+ suffices for the first three checks. The full replay also needs a C++17 compiler with unsigned 128-bit arithmetic and threads. No network requests or third-party verification libraries are needed.
+Run these from the directory containing this README (`results/002-local-bounds/` in the collection). Python 3.10+ suffices for the first three checks. The full replay also needs a C++17 compiler with unsigned 128-bit arithmetic and threads. No network requests or third-party verification libraries are needed.
 
 ```sh
 python3 src/check_witnesses.py
@@ -70,4 +70,4 @@ The [additional checks](supplement/README.md) include a direct search of individ
 
 Jorge Camarero Vera directed and supervised the research. AI agents developed and checked the argument and software. This package has no Lean proof and makes no claim of external peer review. See [AI disclosure](AI_DISCLOSURE.md) for the scope of the checks. The [earlier Lean repository](https://github.com/Shagai/erdos406-counting-lean/tree/002e55ba1ffc930156fbd255822c31efb8912d02) addresses a different, asymptotic bound.
 
-This local draft is for review. See [LICENSE](LICENSE) before distribution.
+The code is licensed under MIT. The paper, figures, data and research documentation are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for attribution and terms.
