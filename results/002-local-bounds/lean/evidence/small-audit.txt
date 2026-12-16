@@ -94,91 +94,16 @@ sys 128.21
 Wed Dec 16 15:19:39 UTC 2026
 status=0
 
-Release driver and audit
-python3 -B kernel/prove.py --case small --jobs 4
+Re-audit after adding the manuscript lemmas and coordinate checks
 python3 -B audit.py --case small
-Wed Dec 16 15:19:46 UTC 2026
-Build completed successfully (16 jobs).
-Proof inputs SHA-256 245dfb03720cd38b5f32e2e8c14a605347d3bcd026b95cc4f93053bf1b0797aa
-Slice 1/11, elapsed 0.0s
-Slice 5/11, elapsed 0.0s
-Slice 10/11, elapsed 0.0s
-Slice 11/11, elapsed 0.0s
-Inputs 1/1, elapsed 0.0s
-Filter 1/81, elapsed 0.0s
-Filter 5/81, elapsed 0.0s
-Filter 10/81, elapsed 0.0s
-Filter 15/81, elapsed 0.0s
-Filter 20/81, elapsed 0.0s
-Filter 25/81, elapsed 0.1s
-Filter 30/81, elapsed 0.1s
-Filter 35/81, elapsed 0.1s
-Filter 40/81, elapsed 0.1s
-Filter 45/81, elapsed 0.1s
-Filter 50/81, elapsed 0.1s
-Filter 55/81, elapsed 0.1s
-Filter 60/81, elapsed 0.1s
-Filter 65/81, elapsed 0.1s
-Filter 70/81, elapsed 0.1s
-Filter 75/81, elapsed 0.1s
-Filter 80/81, elapsed 0.1s
-Filter 81/81, elapsed 0.1s
-Batch 1/243, elapsed 0.1s
-Batch 5/243, elapsed 0.1s
-Batch 10/243, elapsed 0.1s
-Batch 15/243, elapsed 0.1s
-Batch 20/243, elapsed 0.1s
-Batch 25/243, elapsed 0.1s
-Batch 30/243, elapsed 0.1s
-Batch 35/243, elapsed 0.1s
-Batch 40/243, elapsed 0.1s
-Batch 45/243, elapsed 0.1s
-Batch 50/243, elapsed 0.1s
-Batch 55/243, elapsed 0.1s
-Batch 60/243, elapsed 0.1s
-Batch 65/243, elapsed 0.1s
-Batch 70/243, elapsed 0.1s
-Batch 75/243, elapsed 0.1s
-Batch 80/243, elapsed 0.1s
-Batch 85/243, elapsed 0.1s
-Batch 90/243, elapsed 0.1s
-Batch 95/243, elapsed 0.1s
-Batch 100/243, elapsed 0.1s
-Batch 105/243, elapsed 0.1s
-Batch 110/243, elapsed 0.1s
-Batch 115/243, elapsed 0.1s
-Batch 120/243, elapsed 0.1s
-Batch 125/243, elapsed 0.1s
-Batch 130/243, elapsed 0.1s
-Batch 135/243, elapsed 0.1s
-Batch 140/243, elapsed 0.1s
-Batch 145/243, elapsed 0.1s
-Batch 150/243, elapsed 0.1s
-Batch 155/243, elapsed 0.1s
-Batch 160/243, elapsed 0.1s
-Batch 165/243, elapsed 0.1s
-Batch 170/243, elapsed 0.1s
-Batch 175/243, elapsed 0.1s
-Batch 180/243, elapsed 0.1s
-Batch 185/243, elapsed 0.1s
-Batch 190/243, elapsed 0.1s
-Batch 195/243, elapsed 0.1s
-Batch 200/243, elapsed 0.1s
-Batch 205/243, elapsed 0.1s
-Batch 210/243, elapsed 0.1s
-Batch 215/243, elapsed 0.1s
-Batch 220/243, elapsed 0.1s
-Batch 225/243, elapsed 0.1s
-Batch 230/243, elapsed 0.1s
-Batch 235/243, elapsed 0.1s
-Batch 240/243, elapsed 0.1s
-Batch 243/243, elapsed 0.1s
-Complete 1/1, elapsed 0.1s
-All 2187 roots at span 25000 passed kernel reduction.
+
+Wed Dec 16 17:02:43 UTC 2026
 Depth-57 tables match 260 short and 620 long rows
 Lean pages match starts.tsv, all 43 counts and all nine boundary rows
+Depth-57 labels match both sets of 260 short and 620 long leaves
+Depth-19 witnesses match all 2187 short and 81 long roots
 Lean (version 4.28.0, arm64-apple-darwin24.6.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
-Build completed successfully (21 jobs).
+Build completed successfully (33 jobs).
 Proof inputs SHA-256 245dfb03720cd38b5f32e2e8c14a605347d3bcd026b95cc4f93053bf1b0797aa
 LocalBounds.theorem_one (s : ShortOK) (l : LongOK) :
   (∀ (W : Nat), W = 50001 ∨ W = 50002 → Sharp W 63 3) ∧
@@ -236,7 +161,86 @@ LocalBounds.Certificates.ExactSeries.at_depth {b m : Nat} {pages : List (List En
 'LocalBounds.Certificates.short_carries' depends on axioms: [propext, Quot.sound]
 'LocalBounds.Certificates.long_carries' depends on axioms: [propext, Quot.sound]
 'LocalBounds.Certificates.blocked_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-PASS 357 modules, 5709 theorems, 6407 declarations
+LocalBounds.Manuscript.span_criterion {k d b m z : Nat} (hz : z < 3 ^ d) :
+  Manuscript.LiveUnit k d b m z ↔ Manuscript.HasRun k d b m z
+LocalBounds.Manuscript.live_parent {k d e b m z : Nat} (de : d ≤ e) (h : Manuscript.LiveUnit k e b m z) :
+  Manuscript.LiveUnit k d b m (z % 3 ^ d)
+LocalBounds.Manuscript.equal_histories (k d n b m i : Nat) (nd : n ≤ d) (hi : i < 3 ^ n) :
+  (Manuscript.survivors d n i (Manuscript.LiveExponent k d b m)).length =
+    (Manuscript.survivors d n (Manuscript.label k n i) (Manuscript.LiveUnit k d b m)).length
+LocalBounds.Manuscript.small_initial : Manuscript.FullInterval 11 7 25000 4 0 2187
+LocalBounds.Manuscript.short_initial : Manuscript.FullInterval 11 7 125000 4 0 2187
+LocalBounds.Manuscript.long_initial : Manuscript.FullInterval 14 4 4782969 5 0 81
+LocalBounds.Manuscript.label_bijection (k d z : Nat) (hz : z < 3 ^ d) :
+  ∃ j, j < 3 ^ d ∧ Manuscript.label k d j = z ∧ ∀ (i : Nat), i < 3 ^ d → Manuscript.label k d i = z → i = j
+LocalBounds.Manuscript.label_parent {k d e j : Nat} (de : d ≤ e) :
+  Manuscript.label k e j % 3 ^ d = Manuscript.label k d (j % 3 ^ d)
+LocalBounds.Manuscript.multiplier_digits (k p i u : Nat) (hk : k ≤ 18) :
+  have a := 4 ^ p % 3 ^ 57;
+  have b := a * (1 + 3 ^ (k + 1) * i);
+  have q := b / 3 ^ 19 % 3 ^ 38;
+  have w := a % 3 ^ 38;
+  have x := (1 + 3 ^ (k + 1) * (i + 3 ^ (18 - k) * u)) * 4 ^ p;
+  w % 3 = 1 ∧ good 57 x = (good 19 b && good 38 (q + w * u))
+LocalBounds.Manuscript.exponent_digits (k p j r s : Nat) (hk : k ≤ 18) :
+  have V := 4 ^ (j * 3 ^ k + p);
+  have G := 4 ^ (3 ^ (18 - k) * 3 ^ k);
+  have a := V % Manuscript.block;
+  have b := V / Manuscript.block % Manuscript.block;
+  have c := V / Manuscript.block ^ 2 % Manuscript.block;
+  have l := G / Manuscript.block % Manuscript.block;
+  have h := G / Manuscript.block ^ 2 % Manuscript.block;
+  have w := a * l % Manuscript.block;
+  have X := 4 ^ ((j + 3 ^ (18 - k) * (r + Manuscript.block * s)) * 3 ^ k + p);
+  l % 3 = 1 ∧
+    w % 3 = 1 ∧
+      X % Manuscript.block = a ∧
+        X / Manuscript.block % Manuscript.block = (b + r * w) % Manuscript.block ∧
+          X / Manuscript.block ^ 2 % Manuscript.block =
+            (c + (b + r * w) / Manuscript.block + r * (a * l / Manuscript.block + b * l + a * h) +
+                  r * (r - 1) / 2 * w * l +
+                s * w) %
+              Manuscript.block
+LocalBounds.Manuscript.short_labels (ok : Certificates.ExactSeries 125000 4 57 Certificates.shortPages) :
+  Manuscript.LabelCensus 11 45 125000 4 260 Manuscript.shortCoords
+LocalBounds.Manuscript.long_labels (ok : Certificates.ExactSeries 4782969 5 57 Certificates.longPages) :
+  Manuscript.LabelCensus 14 42 4782969 5 620 Manuscript.longCoords
+LocalBounds.Adic.all_ordinary (a W : Nat) : (Adic.ofNat 1).allHits a W = fullHits a W
+LocalBounds.Sharp.all_digits {W L c : Nat} (h : Sharp W L c) (u : Adic) (hu : u.Nonzero) (a : Nat) :
+  (u.allHits a W).length ≤ c
+LocalBounds.Certificates.terminal_realizations :
+  (∀ (e : Entry), e ∈ Certificates.small62 → Certificates.Realized 62 e) ∧
+    (∀ (e : Entry), e ∈ Certificates.short84 → Certificates.Realized 84 e) ∧
+      ∀ (e : Entry), e ∈ Certificates.long62 → Certificates.Realized 62 e
+'LocalBounds.Manuscript.span_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.live_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.equal_histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.small_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.short_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.long_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.exact_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.code_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.code_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.label_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.label_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.live_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.multiplier_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.two_choices' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Manuscript.exponent_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.coverage_total' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Manuscript.word_sizes' does not depend on any axioms
+'LocalBounds.Manuscript.lift_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.init_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.top_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.short_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.long_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Adic.all_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.all_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.terminal_realizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.shifted_carry' depends on axioms: [propext]
+PASS 368 modules, 6160 theorems, 7060 declarations
 Transitive axioms #[propext, Quot.sound, Classical.choice]
 LocalBounds.Kernel.Small.checked : check (Kernel.cfg 25000) shortTable = true
 'LocalBounds.Kernel.Small.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -248,5 +252,5 @@ LocalBounds.small_verified (W : Nat) (hw : W = 50001 ∨ W = 50002) : Sharp W 63
 'LocalBounds.small_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
 LocalBounds.small_full (W : Nat) (hw : W = 50001 ∨ W = 50002) : (∀ (a : Nat), fullCount a W ≤ 3) ∧ fullCount 0 W = 3
 'LocalBounds.small_full' depends on axioms: [propext, Classical.choice, Quot.sound]
-Wed Dec 16 15:19:54 UTC 2026
+Wed Dec 16 17:02:52 UTC 2026
 status=0

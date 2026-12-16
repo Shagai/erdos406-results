@@ -1,39 +1,55 @@
 Clean source build with no inherited .lake directory
-LEAN_NUM_THREADS=2 lake build
+LEAN_NUM_THREADS=1 lake build
 python3 -B audit.py
-lake env leanchecker --fresh -v LocalBounds
+lake env leanchecker --fresh -v Manuscript
 
-Wed Dec 16 15:05:41 UTC 2026
+This covers the shared definitions and manuscript proofs, including
+LocalBounds. See the separate search transcripts for generated modules.
+
+Wed Dec 16 16:59:30 UTC 2026
 Lean (version 4.28.0, arm64-apple-darwin24.6.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
-✔ [2/26] Built LocalBounds.Engine (770ms)
-✔ [3/26] Built LocalBounds.Engine:c.o (441ms)
-✔ [4/26] Built LocalBounds.Basics (598ms)
-✔ [5/26] Built LocalBounds.Powers (635ms)
-✔ [6/26] Built LocalBounds.Tables (2.2s)
-✔ [7/26] Built LocalBounds.Pruning (681ms)
-✔ [8/26] Built Replay (440ms)
-✔ [9/26] Built LocalBounds.Seeds (624ms)
-✔ [10/26] Built Replay:c.o (142ms)
-✔ [11/26] Built LocalBounds.Coverage (568ms)
-✔ [12/26] Built LocalBounds.Fast (516ms)
-✔ [13/26] Built LocalBounds.Tail (651ms)
-✔ [14/26] Built LocalBounds.Blocks (565ms)
-✔ [15/26] Built LocalBounds.Windows (679ms)
-✔ [16/26] Built LocalBounds.Tables:c.o (7.8s)
-✔ [17/26] Built LocalBounds.Witnesses (778ms)
-✔ [18/26] Built replay:exe (281ms)
-✔ [19/26] Built LocalBounds.Multipliers (500ms)
-✔ [20/26] Built LocalBounds.Endgame (16s)
-✔ [21/26] Built LocalBounds.Results (492ms)
-✔ [22/26] Built LocalBounds.Certificates.Chain (739ms)
-✔ [23/26] Built LocalBounds.Certificates.Pages (223s)
-✔ [24/26] Built LocalBounds.Certificates.Report (427ms)
-✔ [25/26] Built LocalBounds (366ms)
-Build completed successfully (26 jobs).
+✔ [1/21] Built LocalBounds.Engine (837ms)
+✔ [2/21] Built LocalBounds.Tables (2.7s)
+✔ [3/21] Built LocalBounds.Basics (654ms)
+✔ [4/21] Built LocalBounds.Powers (677ms)
+✔ [5/21] Built LocalBounds.Pruning (688ms)
+✔ [6/21] Built LocalBounds.Seeds (707ms)
+✔ [7/21] Built LocalBounds.Coverage (683ms)
+✔ [8/21] Built LocalBounds.Fast (602ms)
+✔ [9/21] Built LocalBounds.Tail (668ms)
+✔ [10/33] Built LocalBounds.Blocks (622ms)
+✔ [11/33] Built LocalBounds.Windows (846ms)
+✔ [13/38] Built LocalBounds.Endgame (20s)
+✔ [14/38] Built LocalBounds.Witnesses (898ms)
+✔ [15/38] Built LocalBounds.Engine:c.o (553ms)
+✔ [16/38] Built LocalBounds.Tables:c.o (8.7s)
+✔ [17/38] Built LocalBounds.Multipliers (586ms)
+✔ [18/38] Built Replay (543ms)
+✔ [19/38] Built Replay:c.o (148ms)
+✔ [20/38] Built LocalBounds.Results (579ms)
+✔ [21/38] Built replay:exe (279ms)
+✔ [22/38] Built LocalBounds.Certificates.Chain (849ms)
+✔ [23/38] Built LocalBounds.Certificates.Pages (308s)
+✔ [24/38] Built LocalBounds.Certificates.Report (486ms)
+✔ [25/38] Built LocalBounds (488ms)
+✔ [27/38] Built Manuscript.Order (926ms)
+✔ [28/38] Built Manuscript.Consequences (578ms)
+✔ [29/38] Built Manuscript.Words (1.2s)
+✔ [30/38] Built Manuscript.Arithmetic (915ms)
+✔ [31/38] Built Manuscript.Labels (664ms)
+✔ [32/38] Built Manuscript.Histories (603ms)
+✔ [33/38] Built Manuscript.Coordinates (49s)
+✔ [34/38] Built Manuscript.Initial (582ms)
+✔ [35/38] Built Manuscript.Span (627ms)
+✔ [36/38] Built Manuscript.InitialGroups (40s)
+✔ [37/38] Built Manuscript (457ms)
+Build completed successfully (38 jobs).
 Depth-57 tables match 260 short and 620 long rows
 Lean pages match starts.tsv, all 43 counts and all nine boundary rows
+Depth-57 labels match both sets of 260 short and 620 long leaves
+Depth-19 witnesses match all 2187 short and 81 long roots
 Lean (version 4.28.0, arm64-apple-darwin24.6.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
-Build completed successfully (21 jobs).
+Build completed successfully (33 jobs).
 LocalBounds.theorem_one (s : ShortOK) (l : LongOK) :
   (∀ (W : Nat), W = 50001 ∨ W = 50002 → Sharp W 63 3) ∧
     (∀ (W : Nat), W = 250001 ∨ W = 250002 → Sharp W 85 3) ∧
@@ -90,8 +106,87 @@ LocalBounds.Certificates.ExactSeries.at_depth {b m : Nat} {pages : List (List En
 'LocalBounds.Certificates.short_carries' depends on axioms: [propext, Quot.sound]
 'LocalBounds.Certificates.long_carries' depends on axioms: [propext, Quot.sound]
 'LocalBounds.Certificates.blocked_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-PASS 19 modules, 514 theorems, 927 declarations
+LocalBounds.Manuscript.span_criterion {k d b m z : Nat} (hz : z < 3 ^ d) :
+  Manuscript.LiveUnit k d b m z ↔ Manuscript.HasRun k d b m z
+LocalBounds.Manuscript.live_parent {k d e b m z : Nat} (de : d ≤ e) (h : Manuscript.LiveUnit k e b m z) :
+  Manuscript.LiveUnit k d b m (z % 3 ^ d)
+LocalBounds.Manuscript.equal_histories (k d n b m i : Nat) (nd : n ≤ d) (hi : i < 3 ^ n) :
+  (Manuscript.survivors d n i (Manuscript.LiveExponent k d b m)).length =
+    (Manuscript.survivors d n (Manuscript.label k n i) (Manuscript.LiveUnit k d b m)).length
+LocalBounds.Manuscript.small_initial : Manuscript.FullInterval 11 7 25000 4 0 2187
+LocalBounds.Manuscript.short_initial : Manuscript.FullInterval 11 7 125000 4 0 2187
+LocalBounds.Manuscript.long_initial : Manuscript.FullInterval 14 4 4782969 5 0 81
+LocalBounds.Manuscript.label_bijection (k d z : Nat) (hz : z < 3 ^ d) :
+  ∃ j, j < 3 ^ d ∧ Manuscript.label k d j = z ∧ ∀ (i : Nat), i < 3 ^ d → Manuscript.label k d i = z → i = j
+LocalBounds.Manuscript.label_parent {k d e j : Nat} (de : d ≤ e) :
+  Manuscript.label k e j % 3 ^ d = Manuscript.label k d (j % 3 ^ d)
+LocalBounds.Manuscript.multiplier_digits (k p i u : Nat) (hk : k ≤ 18) :
+  have a := 4 ^ p % 3 ^ 57;
+  have b := a * (1 + 3 ^ (k + 1) * i);
+  have q := b / 3 ^ 19 % 3 ^ 38;
+  have w := a % 3 ^ 38;
+  have x := (1 + 3 ^ (k + 1) * (i + 3 ^ (18 - k) * u)) * 4 ^ p;
+  w % 3 = 1 ∧ good 57 x = (good 19 b && good 38 (q + w * u))
+LocalBounds.Manuscript.exponent_digits (k p j r s : Nat) (hk : k ≤ 18) :
+  have V := 4 ^ (j * 3 ^ k + p);
+  have G := 4 ^ (3 ^ (18 - k) * 3 ^ k);
+  have a := V % Manuscript.block;
+  have b := V / Manuscript.block % Manuscript.block;
+  have c := V / Manuscript.block ^ 2 % Manuscript.block;
+  have l := G / Manuscript.block % Manuscript.block;
+  have h := G / Manuscript.block ^ 2 % Manuscript.block;
+  have w := a * l % Manuscript.block;
+  have X := 4 ^ ((j + 3 ^ (18 - k) * (r + Manuscript.block * s)) * 3 ^ k + p);
+  l % 3 = 1 ∧
+    w % 3 = 1 ∧
+      X % Manuscript.block = a ∧
+        X / Manuscript.block % Manuscript.block = (b + r * w) % Manuscript.block ∧
+          X / Manuscript.block ^ 2 % Manuscript.block =
+            (c + (b + r * w) / Manuscript.block + r * (a * l / Manuscript.block + b * l + a * h) +
+                  r * (r - 1) / 2 * w * l +
+                s * w) %
+              Manuscript.block
+LocalBounds.Manuscript.short_labels (ok : Certificates.ExactSeries 125000 4 57 Certificates.shortPages) :
+  Manuscript.LabelCensus 11 45 125000 4 260 Manuscript.shortCoords
+LocalBounds.Manuscript.long_labels (ok : Certificates.ExactSeries 4782969 5 57 Certificates.longPages) :
+  Manuscript.LabelCensus 14 42 4782969 5 620 Manuscript.longCoords
+LocalBounds.Adic.all_ordinary (a W : Nat) : (Adic.ofNat 1).allHits a W = fullHits a W
+LocalBounds.Sharp.all_digits {W L c : Nat} (h : Sharp W L c) (u : Adic) (hu : u.Nonzero) (a : Nat) :
+  (u.allHits a W).length ≤ c
+LocalBounds.Certificates.terminal_realizations :
+  (∀ (e : Entry), e ∈ Certificates.small62 → Certificates.Realized 62 e) ∧
+    (∀ (e : Entry), e ∈ Certificates.short84 → Certificates.Realized 84 e) ∧
+      ∀ (e : Entry), e ∈ Certificates.long62 → Certificates.Realized 62 e
+'LocalBounds.Manuscript.span_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.live_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.equal_histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.small_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.short_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.long_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.exact_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.code_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.code_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.label_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.label_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.live_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.multiplier_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.two_choices' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Manuscript.exponent_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.coverage_total' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Manuscript.word_sizes' does not depend on any axioms
+'LocalBounds.Manuscript.lift_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.init_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.top_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.short_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.long_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Adic.all_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.all_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.terminal_realizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.shifted_carry' depends on axioms: [propext]
+PASS 30 modules, 965 theorems, 1580 declarations
 Transitive axioms #[propext, Quot.sound, Classical.choice]
-replaying LocalBounds with --fresh
-Wed Dec 16 15:17:42 UTC 2026
+replaying Manuscript with --fresh
+Wed Dec 16 17:17:25 UTC 2026
 status=0

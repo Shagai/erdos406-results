@@ -43,7 +43,7 @@ def main():
             raise RuntimeError(f'changed source: {src}')
         cache.write_text(stamp.hexdigest()+':'+sha256((target/obj).read_bytes()).hexdigest())
     start = time.monotonic()
-    for section in ['Slice', 'Inputs', 'Filter', 'Batch', 'Complete']:
+    for section in ['Basics', 'Slice', 'Inputs', 'Filter', 'Batch', 'Complete']:
         mods = [m for m in files if m.startswith(section)]
         if not mods:
             continue
@@ -58,6 +58,13 @@ def main():
                 for task in tasks:
                     task.cancel()
                 raise
+    if args.case == 'short':
+        import middle
+        middle.run(lean,env,args.jobs,args.rebuild,stamp.hexdigest())
+        return
+    if args.case == 'long':
+        print('Kernel checked the long scan and all 81 initial lists. The remaining 38 digits require a search.')
+        return
     print(f'All 2187 roots at span {WIDTHS[args.case]} passed kernel reduction.',flush=True)
 
 if __name__=='__main__':

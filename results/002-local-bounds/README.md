@@ -40,7 +40,7 @@ The next digits are 1, 0, 2, 1, 2. Proving that **every** group of five fails at
 
 ### Lean verification added after the paper
 
-The [Lean supplement](lean/README.md) includes a [kernel proof for 50,001 and 50,002](lean/kernel/VerifiedSmall.lean), the [exact statements for all four rows](lean/LocalBounds/Results.lean), and an [axiom audit](lean/evidence/core-audit.txt). The larger windows still have explicit coverage hypotheses. Both searches passed a [compiled Lean replay](lean/evidence/compiled-coverage.txt). All subsequent lifts, the five ordinary-power examples and all nine boundary cases were checked in the kernel. The manuscript and original numerical certificates are preserved as submitted.
+The [Lean supplement](lean/README.md) proves the [first two rows](lean/kernel/VerifiedShort.lean), including 250,001 and 250,002 exponents. The [combined audit](lean/evidence/long-prefix-audit.txt) covers 3 of 81 long roots and states exactly what remains. Both searches passed a [compiled Lean replay](lean/evidence/compiled-coverage.txt). The kernel also checked the common lifts, all five ordinary witnesses and nine boundary cases. The manuscript and original numerical certificates are preserved as submitted.
 
 ### Check the result offline
 

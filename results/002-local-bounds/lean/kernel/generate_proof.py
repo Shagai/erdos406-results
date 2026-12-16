@@ -1,4 +1,4 @@
-"""Produce plain, readable Lean proof modules for the smallest span.
+"""Produce plain, readable Lean proof modules for a finite computation.
 
 The generator supplies candidate lists and partitions the required goal.
 Lean checks every equality. In particular neither the correctness of the
@@ -7,7 +7,7 @@ generator nor any coverage statistics from the paper enter the conclusion.
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-WIDTHS = {'small': 25000}
+WIDTHS = {'small': 25000, 'short': 125000, 'long': 4782969}
 PERIOD = 3**11
 ROOTS = 3**7
 PREFIXES = 3**4
@@ -26,6 +26,12 @@ def join(items, command):
     return f"({command} {join(items[:h], command)} {join(items[h:], command)})"
 
 def render(case):
+    if case == 'long':
+        if __package__:
+            from .long_proof import render as long_inputs
+        else:
+            from long_proof import render as long_inputs
+        return long_inputs()
     width = WIDTHS[case]
     total = PERIOD + width
     ns = f'LocalBounds.Kernel.{case.capitalize()}'
@@ -77,6 +83,8 @@ set_option autoImplicit false
                  f'def slice{j} : Points := {kept}',
                  f'theorem eq{j} : sieve {j} points = slice{j} := by decide +kernel']
         files[f'Filter{j}'] = source(lines)
+    if case == 'short':
+        return files
     blocks = []
     stride = 9
     for lo in range(0,ROOTS,stride):

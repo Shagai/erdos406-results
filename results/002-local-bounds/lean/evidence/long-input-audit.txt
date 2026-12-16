@@ -1,0 +1,296 @@
+Long window input proof
+
+The first run used the development driver. The release driver renders the
+same proof modules. The second run verifies those source files, checks
+object stamps and builds and audits VerifiedLong. The remaining-search
+hypothesis in this transcript concerns the original Boolean checker.
+See the long-root audits for coverage using the bit-set proof.
+
+To reproduce from a fresh checkout
+python3 -B kernel/prove.py --case long --jobs 4 --rebuild
+python3 -B audit.py --case long
+
+Initial kernel build
+Wed Dec 16 15:11:32 UTC 2026
+Build completed successfully (16 jobs).
+Proof inputs SHA-256 d6fc46529870375cb2bebc9c419aca7072fe0ebd33b2b24e695468b6e61a7915
+Basics 1/1, elapsed 0.6s
+Slice 1/479, elapsed 10.6s
+Slice 5/479, elapsed 20.5s
+Slice 10/479, elapsed 40.4s
+Slice 15/479, elapsed 50.8s
+Slice 20/479, elapsed 71.3s
+Slice 25/479, elapsed 92.4s
+Slice 30/479, elapsed 102.8s
+Slice 35/479, elapsed 123.2s
+Slice 40/479, elapsed 144.0s
+Slice 45/479, elapsed 154.7s
+Slice 50/479, elapsed 174.7s
+Slice 55/479, elapsed 195.3s
+Slice 60/479, elapsed 206.4s
+Slice 65/479, elapsed 225.8s
+Slice 70/479, elapsed 246.0s
+Slice 75/479, elapsed 257.1s
+Slice 80/479, elapsed 276.6s
+Slice 85/479, elapsed 296.6s
+Slice 90/479, elapsed 308.1s
+Slice 95/479, elapsed 329.1s
+Slice 100/479, elapsed 349.8s
+Slice 105/479, elapsed 360.9s
+Slice 110/479, elapsed 379.0s
+Slice 115/479, elapsed 397.6s
+Slice 120/479, elapsed 407.8s
+Slice 125/479, elapsed 425.7s
+Slice 130/479, elapsed 444.4s
+Slice 135/479, elapsed 454.6s
+Slice 140/479, elapsed 470.6s
+Slice 145/479, elapsed 487.5s
+Slice 150/479, elapsed 497.3s
+Slice 155/479, elapsed 513.9s
+Slice 160/479, elapsed 531.3s
+Slice 165/479, elapsed 540.9s
+Slice 170/479, elapsed 557.7s
+Slice 175/479, elapsed 574.9s
+Slice 180/479, elapsed 584.2s
+Slice 185/479, elapsed 600.8s
+Slice 190/479, elapsed 618.3s
+Slice 195/479, elapsed 627.8s
+Slice 200/479, elapsed 645.0s
+Slice 205/479, elapsed 663.1s
+Slice 210/479, elapsed 672.3s
+Slice 215/479, elapsed 689.8s
+Slice 220/479, elapsed 708.0s
+Slice 225/479, elapsed 717.8s
+Slice 230/479, elapsed 735.9s
+Slice 235/479, elapsed 753.8s
+Slice 240/479, elapsed 763.3s
+Slice 245/479, elapsed 781.4s
+Slice 250/479, elapsed 799.8s
+Slice 255/479, elapsed 809.2s
+Slice 260/479, elapsed 826.6s
+Slice 265/479, elapsed 844.3s
+Slice 270/479, elapsed 853.5s
+Slice 275/479, elapsed 870.9s
+Slice 280/479, elapsed 887.7s
+Slice 285/479, elapsed 897.0s
+Slice 290/479, elapsed 913.7s
+Slice 295/479, elapsed 930.7s
+Slice 300/479, elapsed 939.9s
+Slice 305/479, elapsed 956.8s
+Slice 310/479, elapsed 973.8s
+Slice 315/479, elapsed 983.0s
+Slice 320/479, elapsed 1000.1s
+Slice 325/479, elapsed 1016.9s
+Slice 330/479, elapsed 1026.5s
+Slice 335/479, elapsed 1043.4s
+Slice 340/479, elapsed 1060.9s
+Slice 345/479, elapsed 1070.3s
+Slice 350/479, elapsed 1087.3s
+Slice 355/479, elapsed 1104.1s
+Slice 360/479, elapsed 1114.1s
+Slice 365/479, elapsed 1131.1s
+Slice 370/479, elapsed 1148.6s
+Slice 375/479, elapsed 1158.3s
+Slice 380/479, elapsed 1175.9s
+Slice 385/479, elapsed 1193.5s
+Slice 390/479, elapsed 1202.6s
+Slice 395/479, elapsed 1220.6s
+Slice 400/479, elapsed 1237.6s
+Slice 405/479, elapsed 1247.3s
+Slice 410/479, elapsed 1265.4s
+Slice 415/479, elapsed 1282.5s
+Slice 420/479, elapsed 1291.9s
+Slice 425/479, elapsed 1309.1s
+Slice 430/479, elapsed 1325.6s
+Slice 435/479, elapsed 1335.1s
+Slice 440/479, elapsed 1352.7s
+Slice 445/479, elapsed 1369.6s
+Slice 450/479, elapsed 1379.4s
+Slice 455/479, elapsed 1397.1s
+Slice 460/479, elapsed 1413.4s
+Slice 465/479, elapsed 1423.0s
+Slice 470/479, elapsed 1440.1s
+Slice 475/479, elapsed 1456.5s
+Slice 479/479, elapsed 1464.5s
+Inputs 1/1, elapsed 1465.4s
+Filter 1/81, elapsed 1483.5s
+Filter 5/81, elapsed 1502.3s
+Filter 10/81, elapsed 1538.9s
+Filter 15/81, elapsed 1557.7s
+Filter 20/81, elapsed 1594.3s
+Filter 25/81, elapsed 1630.2s
+Filter 30/81, elapsed 1649.7s
+Filter 35/81, elapsed 1686.1s
+Filter 40/81, elapsed 1721.9s
+Filter 45/81, elapsed 1741.7s
+Filter 50/81, elapsed 1777.7s
+Filter 55/81, elapsed 1814.4s
+Filter 60/81, elapsed 1833.9s
+Filter 65/81, elapsed 1870.4s
+Filter 70/81, elapsed 1907.6s
+Filter 75/81, elapsed 1926.9s
+Filter 80/81, elapsed 1963.9s
+Filter 81/81, elapsed 1964.2s
+Complete 1/1, elapsed 1965.0s
+Kernel checked the long scan and all 81 initial lists. The remaining 38 digits require a search.
+Wed Dec 16 15:44:24 UTC 2026
+status=0
+
+Input and axiom audit
+Wed Dec 16 17:02:52 UTC 2026
+Depth-57 tables match 260 short and 620 long rows
+Lean pages match starts.tsv, all 43 counts and all nine boundary rows
+Depth-57 labels match both sets of 260 short and 620 long leaves
+Depth-19 witnesses match all 2187 short and 81 long roots
+Lean (version 4.28.0, arm64-apple-darwin24.6.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Build completed successfully (33 jobs).
+Proof inputs SHA-256 d6fc46529870375cb2bebc9c419aca7072fe0ebd33b2b24e695468b6e61a7915
+LocalBounds.theorem_one (s : ShortOK) (l : LongOK) :
+  (∀ (W : Nat), W = 50001 ∨ W = 50002 → Sharp W 63 3) ∧
+    (∀ (W : Nat), W = 250001 ∨ W = 250002 → Sharp W 85 3) ∧
+      (∀ (W L : Nat), W = 9565939 ∨ W = 9565940 → 57 ≤ L ∧ L ≤ 62 → Sharp W L 5) ∧
+        ∀ (W L : Nat), W = 9565939 ∨ W = 9565940 → 63 ≤ L ∧ L ≤ 101 → Sharp W L 4
+LocalBounds.ordinary_corollary (s : ShortOK) (l : LongOK) :
+  (∀ (a : Nat), fullCount a 250002 ≤ 3) ∧
+    fullCount 0 250002 = 3 ∧ (∀ (a : Nat), fullCount a 9565940 ≤ 4) ∧ 3 ≤ fullCount 0 9565940
+LocalBounds.Sharp.nonzero {W L c : Nat} (h : Sharp W L c) (u : Adic) (hu : u.Nonzero) :
+  ∃ v, u.Order v ∧ ∀ (a : Nat), (u.passing v a W L).length ≤ c
+LocalBounds.minimal_small {W L : Nat} (hw : 50001 ≤ W) (hl : L < 63) : Frequent W L 4
+LocalBounds.minimal_short {W L : Nat} (hw : 250001 ≤ W) (hl : L < 85) : Frequent W L 4
+LocalBounds.minimal_long {W L : Nat} (hw : 9565939 ≤ W) (hl : L < 63) : Frequent W L 5
+LocalBounds.long_lower {W L : Nat} (hw : 9565939 ≤ W) (hl : L ≤ 101) : Frequent W L 4
+LocalBounds.check_sound {c : Case} {table : List Entry} (hk : c.k ≤ 18) (ok : check c table = true) : Covered c table
+'LocalBounds.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.ordinary_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.mem_hits_digits' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Adic.mem_passing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.tail_small' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_short' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_long_five' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_long_four' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_three' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_four' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_five' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_small' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_short' depends on axioms: [propext, Quot.sound]
+'LocalBounds.minimal_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.minimal_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.minimal_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.long_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.original_three' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Kernel.conclude' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Kernel.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalBounds.Certificates.short_census (h : ShortOK) : Certificates.ExactSeries 125000 4 57 Certificates.shortPages
+LocalBounds.Certificates.long_census (h : LongOK) : Certificates.ExactSeries 4782969 5 57 Certificates.longPages
+LocalBounds.Certificates.ExactPage.offsets {b m d : Nat} {xs : List Entry} (ok : Certificates.ExactPage b m d xs)
+  {e : Entry} (he : e ∈ xs) (t : Nat) : t ∈ e.offsets ↔ t ≤ b ∧ good d (e.x * 4 ^ t) = true
+LocalBounds.Certificates.ExactSeries.at_depth {b m : Nat} {pages : List (List Entry)}
+  (series : Certificates.ExactSeries b m 57 pages) {i n : Nat} (h : (List.map List.length pages)[i]? = some n) :
+  ∃ units, units.Nodup ∧ units.length = n ∧ ∀ (x : Nat), x ∈ units ↔ Certificates.Viable b m (57 + i) x
+'LocalBounds.Certificates.small_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.short_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.long_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.ExactPage.offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.ExactSeries.at_depth' depends on axioms: [propext]
+'LocalBounds.Certificates.small_counts' does not depend on any axioms
+'LocalBounds.Certificates.short_counts' does not depend on any axioms
+'LocalBounds.Certificates.long_counts' does not depend on any axioms
+'LocalBounds.Certificates.small_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.short_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.long_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.blocked_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalBounds.Manuscript.span_criterion {k d b m z : Nat} (hz : z < 3 ^ d) :
+  Manuscript.LiveUnit k d b m z ↔ Manuscript.HasRun k d b m z
+LocalBounds.Manuscript.live_parent {k d e b m z : Nat} (de : d ≤ e) (h : Manuscript.LiveUnit k e b m z) :
+  Manuscript.LiveUnit k d b m (z % 3 ^ d)
+LocalBounds.Manuscript.equal_histories (k d n b m i : Nat) (nd : n ≤ d) (hi : i < 3 ^ n) :
+  (Manuscript.survivors d n i (Manuscript.LiveExponent k d b m)).length =
+    (Manuscript.survivors d n (Manuscript.label k n i) (Manuscript.LiveUnit k d b m)).length
+LocalBounds.Manuscript.small_initial : Manuscript.FullInterval 11 7 25000 4 0 2187
+LocalBounds.Manuscript.short_initial : Manuscript.FullInterval 11 7 125000 4 0 2187
+LocalBounds.Manuscript.long_initial : Manuscript.FullInterval 14 4 4782969 5 0 81
+LocalBounds.Manuscript.label_bijection (k d z : Nat) (hz : z < 3 ^ d) :
+  ∃ j, j < 3 ^ d ∧ Manuscript.label k d j = z ∧ ∀ (i : Nat), i < 3 ^ d → Manuscript.label k d i = z → i = j
+LocalBounds.Manuscript.label_parent {k d e j : Nat} (de : d ≤ e) :
+  Manuscript.label k e j % 3 ^ d = Manuscript.label k d (j % 3 ^ d)
+LocalBounds.Manuscript.multiplier_digits (k p i u : Nat) (hk : k ≤ 18) :
+  have a := 4 ^ p % 3 ^ 57;
+  have b := a * (1 + 3 ^ (k + 1) * i);
+  have q := b / 3 ^ 19 % 3 ^ 38;
+  have w := a % 3 ^ 38;
+  have x := (1 + 3 ^ (k + 1) * (i + 3 ^ (18 - k) * u)) * 4 ^ p;
+  w % 3 = 1 ∧ good 57 x = (good 19 b && good 38 (q + w * u))
+LocalBounds.Manuscript.exponent_digits (k p j r s : Nat) (hk : k ≤ 18) :
+  have V := 4 ^ (j * 3 ^ k + p);
+  have G := 4 ^ (3 ^ (18 - k) * 3 ^ k);
+  have a := V % Manuscript.block;
+  have b := V / Manuscript.block % Manuscript.block;
+  have c := V / Manuscript.block ^ 2 % Manuscript.block;
+  have l := G / Manuscript.block % Manuscript.block;
+  have h := G / Manuscript.block ^ 2 % Manuscript.block;
+  have w := a * l % Manuscript.block;
+  have X := 4 ^ ((j + 3 ^ (18 - k) * (r + Manuscript.block * s)) * 3 ^ k + p);
+  l % 3 = 1 ∧
+    w % 3 = 1 ∧
+      X % Manuscript.block = a ∧
+        X / Manuscript.block % Manuscript.block = (b + r * w) % Manuscript.block ∧
+          X / Manuscript.block ^ 2 % Manuscript.block =
+            (c + (b + r * w) / Manuscript.block + r * (a * l / Manuscript.block + b * l + a * h) +
+                  r * (r - 1) / 2 * w * l +
+                s * w) %
+              Manuscript.block
+LocalBounds.Manuscript.short_labels (ok : Certificates.ExactSeries 125000 4 57 Certificates.shortPages) :
+  Manuscript.LabelCensus 11 45 125000 4 260 Manuscript.shortCoords
+LocalBounds.Manuscript.long_labels (ok : Certificates.ExactSeries 4782969 5 57 Certificates.longPages) :
+  Manuscript.LabelCensus 14 42 4782969 5 620 Manuscript.longCoords
+LocalBounds.Adic.all_ordinary (a W : Nat) : (Adic.ofNat 1).allHits a W = fullHits a W
+LocalBounds.Sharp.all_digits {W L c : Nat} (h : Sharp W L c) (u : Adic) (hu : u.Nonzero) (a : Nat) :
+  (u.allHits a W).length ≤ c
+LocalBounds.Certificates.terminal_realizations :
+  (∀ (e : Entry), e ∈ Certificates.small62 → Certificates.Realized 62 e) ∧
+    (∀ (e : Entry), e ∈ Certificates.short84 → Certificates.Realized 84 e) ∧
+      ∀ (e : Entry), e ∈ Certificates.long62 → Certificates.Realized 62 e
+'LocalBounds.Manuscript.span_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.live_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.equal_histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.small_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.short_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.long_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.exact_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.code_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.code_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.label_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.label_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.live_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.multiplier_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.two_choices' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Manuscript.exponent_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.coverage_total' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Manuscript.word_sizes' does not depend on any axioms
+'LocalBounds.Manuscript.lift_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.init_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.top_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.short_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.long_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Adic.all_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.all_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.terminal_realizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.shifted_carry' depends on axioms: [propext]
+PASS 594 modules, 25891 theorems, 39273 declarations
+Transitive axioms #[propext, Quot.sound, Classical.choice]
+LocalBounds.Kernel.Long.scanned : Kernel.Long.Segment 0 9565938 Kernel.Long.points
+'LocalBounds.Kernel.Long.scanned' depends on axioms: [propext, Quot.sound]
+LocalBounds.Kernel.Long.selected : Kernel.Long.RootRange Kernel.Long.points 0 81 Kernel.Long.pages
+'LocalBounds.Kernel.Long.selected' depends on axioms: [propext, Quot.sound]
+LocalBounds.Kernel.Long.checked : Kernel.Long.Remaining Kernel.Long.pages ↔ check long longTable = true
+'LocalBounds.Kernel.Long.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalBounds.long_checked_iff : Kernel.Long.Remaining Kernel.Long.pages ↔ LongOK
+'LocalBounds.long_checked_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalBounds.long_coverage_of_remaining (h : Kernel.Long.Remaining Kernel.Long.pages) : Covered long longTable
+'LocalBounds.long_coverage_of_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+Wed Dec 16 17:03:18 UTC 2026
+status=0

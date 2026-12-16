@@ -1,4 +1,4 @@
-import LocalBounds
+import Manuscript
 
 /-!
 Small kernel tests directed at likely failure modes of a finite search. These
@@ -54,5 +54,26 @@ example : anchorsAux 11 5 0 1 [] = [(4,256),(1,4),(0,1)] ∧
     anchorsAux 11 5 0 1 [] ≠ [(4,256),(1,4),(0,4)] := by decide +kernel
 example : Certificates.advance 61 Certificates.small61 ≠ Certificates.small62.drop 1 := by
   decide +kernel
+
+open Manuscript
+
+-- Method B with M=9 and digits a=7, b=7, c=2, λ=4, μ=3.
+-- Omitting either carry changes the top digit.
+def demo (carry quotient : Nat) :=
+  (2+carry+4*(quotient+7*4+7*3)+tri 4*1*4+2*1)%9
+example : 232*280^22/9^2%9 = 3 ∧ demo 1 3 = 3 ∧ demo 0 3 = 2 ∧ demo 1 0 = 0 := by
+  decide +kernel
+
+-- The first coordinate from the short transcript. Changing any of the
+-- four fields fails, even when shifting the exponent by a full period.
+def first : Coordinate :=
+  ⟨3323113962419500035670, 78444, 2309363719095636324394, 541448615384103142621⟩
+example : coordinate 11 45 first = true ∧
+    coordinate 11 45 {first with x := first.x+1} = false ∧
+    coordinate 11 45 {first with p := first.p+1} = false ∧
+    coordinate 11 45 {first with z := first.z+1} = false ∧
+    coordinate 11 45 {first with j := first.j+1} = false ∧
+    coordinate 11 45 {first with j := first.j+3^45} = false ∧
+    noRepeats [first.j, 0, first.j] = false := by decide +kernel
 
 end LocalBounds.Tests

@@ -4,7 +4,7 @@ The statement and proof are in [the paper](paper.pdf). This guide identifies the
 
 ## Lean supplement
 
-The [Lean guide](lean/README.md) lists the exact proof status for each window and provides a separate build and audit. The original numerical verification below is self-contained. The C++ and Python executables are outside the Lean proof.
+The [Lean guide](lean/README.md) gives the proof status of each row, build instructions and axiom reports. The [transcript comparison](lean/records/Certificates/Recorded.lean) checks the arithmetic of the saved history files separately from the search proofs. The original numerical verification below is self-contained. The C++ and Python executables are outside the Lean proof.
 
 ## 1. Choose the check
 

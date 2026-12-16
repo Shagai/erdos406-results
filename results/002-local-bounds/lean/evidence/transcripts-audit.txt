@@ -1,0 +1,165 @@
+Comparison of the archived search counts, Section 4 of the manuscript
+python3 -B records/check.py
+
+Lean compares each reported 39-term sequence with its counterpart under
+the root permutation, checks the number of leaf lines per root, and
+checks the totals, discarded classes and printed table. This calculation
+does not certify that the executables found every live label. The proof
+of the bounds is separate and does not depend on these counts.
+
+Wed Dec 16 17:12:53 UTC 2026
+Build completed successfully (32 jobs).
+42fdcffb5123242e4e9af945a9c1d709e9bcf6e6140c79afd1393f5eb2c147fc units/short.txt
+0dcfd901998a57277779f418273fdfe0709bcfcc9a3094a0355c14142da314ae units/long.txt
+ec48efd278376b8b0015525c7f426ff205d7d49a59c5e79200f5a6ca7562a23e exponents/short.txt
+c8bc88a4633865ecacf41cc5e86d1af635d51d24d14abad688a7ef57bccf3432 exponents/long.txt
+0cc91518b5a8df5e39db273db16c837e3f95f829e136f8dcfc0fe975859a6d1d coverage.tsv
+LocalBounds.theorem_one (s : ShortOK) (l : LongOK) :
+  (∀ (W : Nat), W = 50001 ∨ W = 50002 → Sharp W 63 3) ∧
+    (∀ (W : Nat), W = 250001 ∨ W = 250002 → Sharp W 85 3) ∧
+      (∀ (W L : Nat), W = 9565939 ∨ W = 9565940 → 57 ≤ L ∧ L ≤ 62 → Sharp W L 5) ∧
+        ∀ (W L : Nat), W = 9565939 ∨ W = 9565940 → 63 ≤ L ∧ L ≤ 101 → Sharp W L 4
+LocalBounds.ordinary_corollary (s : ShortOK) (l : LongOK) :
+  (∀ (a : Nat), fullCount a 250002 ≤ 3) ∧
+    fullCount 0 250002 = 3 ∧ (∀ (a : Nat), fullCount a 9565940 ≤ 4) ∧ 3 ≤ fullCount 0 9565940
+LocalBounds.Sharp.nonzero {W L c : Nat} (h : Sharp W L c) (u : Adic) (hu : u.Nonzero) :
+  ∃ v, u.Order v ∧ ∀ (a : Nat), (u.passing v a W L).length ≤ c
+LocalBounds.minimal_small {W L : Nat} (hw : 50001 ≤ W) (hl : L < 63) : Frequent W L 4
+LocalBounds.minimal_short {W L : Nat} (hw : 250001 ≤ W) (hl : L < 85) : Frequent W L 4
+LocalBounds.minimal_long {W L : Nat} (hw : 9565939 ≤ W) (hl : L < 63) : Frequent W L 5
+LocalBounds.long_lower {W L : Nat} (hw : 9565939 ≤ W) (hl : L ≤ 101) : Frequent W L 4
+LocalBounds.check_sound {c : Case} {table : List Entry} (hk : c.k ≤ 18) (ok : check c table = true) : Covered c table
+'LocalBounds.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.ordinary_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.mem_hits_digits' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Adic.mem_passing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.tail_small' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_short' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_long_five' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_long_four' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_three' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_four' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_five' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_small' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_short' depends on axioms: [propext, Quot.sound]
+'LocalBounds.minimal_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.minimal_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.minimal_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.long_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.original_three' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Kernel.conclude' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Kernel.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalBounds.Certificates.short_census (h : ShortOK) : Certificates.ExactSeries 125000 4 57 Certificates.shortPages
+LocalBounds.Certificates.long_census (h : LongOK) : Certificates.ExactSeries 4782969 5 57 Certificates.longPages
+LocalBounds.Certificates.ExactPage.offsets {b m d : Nat} {xs : List Entry} (ok : Certificates.ExactPage b m d xs)
+  {e : Entry} (he : e ∈ xs) (t : Nat) : t ∈ e.offsets ↔ t ≤ b ∧ good d (e.x * 4 ^ t) = true
+LocalBounds.Certificates.ExactSeries.at_depth {b m : Nat} {pages : List (List Entry)}
+  (series : Certificates.ExactSeries b m 57 pages) {i n : Nat} (h : (List.map List.length pages)[i]? = some n) :
+  ∃ units, units.Nodup ∧ units.length = n ∧ ∀ (x : Nat), x ∈ units ↔ Certificates.Viable b m (57 + i) x
+'LocalBounds.Certificates.small_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.short_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.long_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.ExactPage.offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.ExactSeries.at_depth' depends on axioms: [propext]
+'LocalBounds.Certificates.small_counts' does not depend on any axioms
+'LocalBounds.Certificates.short_counts' does not depend on any axioms
+'LocalBounds.Certificates.long_counts' does not depend on any axioms
+'LocalBounds.Certificates.small_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.short_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.long_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.blocked_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalBounds.Manuscript.span_criterion {k d b m z : Nat} (hz : z < 3 ^ d) :
+  Manuscript.LiveUnit k d b m z ↔ Manuscript.HasRun k d b m z
+LocalBounds.Manuscript.live_parent {k d e b m z : Nat} (de : d ≤ e) (h : Manuscript.LiveUnit k e b m z) :
+  Manuscript.LiveUnit k d b m (z % 3 ^ d)
+LocalBounds.Manuscript.equal_histories (k d n b m i : Nat) (nd : n ≤ d) (hi : i < 3 ^ n) :
+  (Manuscript.survivors d n i (Manuscript.LiveExponent k d b m)).length =
+    (Manuscript.survivors d n (Manuscript.label k n i) (Manuscript.LiveUnit k d b m)).length
+LocalBounds.Manuscript.small_initial : Manuscript.FullInterval 11 7 25000 4 0 2187
+LocalBounds.Manuscript.short_initial : Manuscript.FullInterval 11 7 125000 4 0 2187
+LocalBounds.Manuscript.long_initial : Manuscript.FullInterval 14 4 4782969 5 0 81
+LocalBounds.Manuscript.label_bijection (k d z : Nat) (hz : z < 3 ^ d) :
+  ∃ j, j < 3 ^ d ∧ Manuscript.label k d j = z ∧ ∀ (i : Nat), i < 3 ^ d → Manuscript.label k d i = z → i = j
+LocalBounds.Manuscript.label_parent {k d e j : Nat} (de : d ≤ e) :
+  Manuscript.label k e j % 3 ^ d = Manuscript.label k d (j % 3 ^ d)
+LocalBounds.Manuscript.multiplier_digits (k p i u : Nat) (hk : k ≤ 18) :
+  have a := 4 ^ p % 3 ^ 57;
+  have b := a * (1 + 3 ^ (k + 1) * i);
+  have q := b / 3 ^ 19 % 3 ^ 38;
+  have w := a % 3 ^ 38;
+  have x := (1 + 3 ^ (k + 1) * (i + 3 ^ (18 - k) * u)) * 4 ^ p;
+  w % 3 = 1 ∧ good 57 x = (good 19 b && good 38 (q + w * u))
+LocalBounds.Manuscript.exponent_digits (k p j r s : Nat) (hk : k ≤ 18) :
+  have V := 4 ^ (j * 3 ^ k + p);
+  have G := 4 ^ (3 ^ (18 - k) * 3 ^ k);
+  have a := V % Manuscript.block;
+  have b := V / Manuscript.block % Manuscript.block;
+  have c := V / Manuscript.block ^ 2 % Manuscript.block;
+  have l := G / Manuscript.block % Manuscript.block;
+  have h := G / Manuscript.block ^ 2 % Manuscript.block;
+  have w := a * l % Manuscript.block;
+  have X := 4 ^ ((j + 3 ^ (18 - k) * (r + Manuscript.block * s)) * 3 ^ k + p);
+  l % 3 = 1 ∧
+    w % 3 = 1 ∧
+      X % Manuscript.block = a ∧
+        X / Manuscript.block % Manuscript.block = (b + r * w) % Manuscript.block ∧
+          X / Manuscript.block ^ 2 % Manuscript.block =
+            (c + (b + r * w) / Manuscript.block + r * (a * l / Manuscript.block + b * l + a * h) +
+                  r * (r - 1) / 2 * w * l +
+                s * w) %
+              Manuscript.block
+LocalBounds.Manuscript.short_labels (ok : Certificates.ExactSeries 125000 4 57 Certificates.shortPages) :
+  Manuscript.LabelCensus 11 45 125000 4 260 Manuscript.shortCoords
+LocalBounds.Manuscript.long_labels (ok : Certificates.ExactSeries 4782969 5 57 Certificates.longPages) :
+  Manuscript.LabelCensus 14 42 4782969 5 620 Manuscript.longCoords
+LocalBounds.Adic.all_ordinary (a W : Nat) : (Adic.ofNat 1).allHits a W = fullHits a W
+LocalBounds.Sharp.all_digits {W L c : Nat} (h : Sharp W L c) (u : Adic) (hu : u.Nonzero) (a : Nat) :
+  (u.allHits a W).length ≤ c
+LocalBounds.Certificates.terminal_realizations :
+  (∀ (e : Entry), e ∈ Certificates.small62 → Certificates.Realized 62 e) ∧
+    (∀ (e : Entry), e ∈ Certificates.short84 → Certificates.Realized 84 e) ∧
+      ∀ (e : Entry), e ∈ Certificates.long62 → Certificates.Realized 62 e
+'LocalBounds.Manuscript.span_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.live_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.equal_histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.small_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.short_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.long_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.exact_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.code_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.code_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.label_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.label_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.live_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.multiplier_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.two_choices' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Manuscript.exponent_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.coverage_total' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Manuscript.word_sizes' does not depend on any axioms
+'LocalBounds.Manuscript.lift_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.init_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.top_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.short_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.long_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Adic.all_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.all_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.terminal_realizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.shifted_carry' depends on axioms: [propext]
+PASS 32 modules, 989 theorems, 1682 declarations
+Transitive axioms #[propext, Quot.sound, Classical.choice]
+LocalBounds.Manuscript.Reports.Consistent.units {k : Nat} {xs : List Pair} {rows : List Manuscript.Reports.Level}
+  {paper : List Nat} (h : Consistent k xs rows paper) (z : Nat) : z ∈ List.map Pair.z xs ↔ z < 3 ^ (18 - k)
+'LocalBounds.Manuscript.Reports.Consistent.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalBounds.Manuscript.Reports.short_consistent :
+  Consistent 11 shortPairs shortRows [2187, 27607501, 2113172, 41817, 4189, 376, 260]
+'LocalBounds.Manuscript.Reports.short_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalBounds.Manuscript.Reports.long_consistent :
+  Consistent 14 longPairs longRows [81, 14348907, 6206966439, 35980032, 383431, 1565, 620]
+'LocalBounds.Manuscript.Reports.long_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS transcript comparison only, depths 19 to 57
+Wed Dec 16 17:14:12 UTC 2026
+status=0

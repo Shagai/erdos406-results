@@ -1,4 +1,5 @@
 import LocalBounds
+import Manuscript
 import Lean
 
 /-!
@@ -69,6 +70,50 @@ example (u : Adic) (v a W L n : Nat) (hv : u.Order v) :
 #print axioms Certificates.long_carries
 #print axioms Certificates.blocked_sound
 
+#check Manuscript.span_criterion
+#check Manuscript.live_parent
+#check Manuscript.equal_histories
+#check Manuscript.small_initial
+#check Manuscript.short_initial
+#check Manuscript.long_initial
+#check Manuscript.label_bijection
+#check Manuscript.label_parent
+#check Manuscript.multiplier_digits
+#check Manuscript.exponent_digits
+#check Manuscript.short_labels
+#check Manuscript.long_labels
+#check Adic.all_ordinary
+#check Sharp.all_digits
+#check Certificates.terminal_realizations
+#print axioms Manuscript.span_criterion
+#print axioms Manuscript.live_parent
+#print axioms Manuscript.equal_histories
+#print axioms Manuscript.small_initial
+#print axioms Manuscript.short_initial
+#print axioms Manuscript.long_initial
+#print axioms Manuscript.exact_order
+#print axioms Manuscript.valuation
+#print axioms Manuscript.code_unique
+#print axioms Manuscript.code_exists
+#print axioms Manuscript.label_bijection
+#print axioms Manuscript.label_parent
+#print axioms Manuscript.live_equiv
+#print axioms Manuscript.multiplier_digits
+#print axioms Manuscript.two_choices
+#print axioms Manuscript.exponent_digits
+#print axioms Manuscript.coverage_total
+#print axioms Manuscript.word_sizes
+#print axioms Manuscript.lift_size
+#print axioms Manuscript.init_size
+#print axioms Manuscript.top_size
+#print axioms Manuscript.short_labels
+#print axioms Manuscript.long_labels
+#print axioms Adic.all_ordinary
+#print axioms Sharp.all_digits
+#print axioms Sharp.higher
+#print axioms Certificates.terminal_realizations
+#print axioms Certificates.shifted_carry
+
 run_cmd do
   let env ← getEnv
   let mut roots : Array Name := #[]
@@ -76,16 +121,19 @@ run_cmd do
   let mut modules := 0
   for i in [:env.header.moduleNames.size] do
     let m := env.header.moduleNames[i]!
-    unless [`LocalBounds, `KernelSmall, `KernelShort, `KernelLong, `VerifiedSmall,
-        `VerifiedShort, `VerifiedLong, `Certificates].any (·.isPrefixOf m) do continue
+    unless [`LocalBounds, `Manuscript, `KernelSmall, `KernelShort, `KernelLong, `VerifiedSmall,
+        `VerifiedShort, `VerifiedLong, `Certificates, `Wide, `KernelWide, `Conclusions, `VerifiedWide].any (·.isPrefixOf m) do continue
     modules := modules + 1
     for name in env.header.moduleData[i]!.constNames do
       let some c := env.find? name | throwError "missing declaration {name}"
       if let .axiomInfo _ := c then throwError "project axiom {name}"
+      if c.isUnsafe then throwError "unsafe project declaration {name}"
       roots := roots.push name
       if let .thmInfo _ := c then thms := thms + 1
   for name in [``theorem_one, ``ordinary_corollary, ``check_sound, ``Adic.mem_passing,
-      ``long_lower, ``Kernel.conclude, ``Certificates.long_census] do
+      ``long_lower, ``Kernel.conclude, ``Certificates.long_census,
+      ``Manuscript.exponent_digits, ``Manuscript.long_labels, ``Sharp.all_digits,
+      ``Manuscript.equal_histories, ``Manuscript.span_criterion, ``Manuscript.long_initial] do
     unless roots.contains name do throwError "root was skipped: {name}"
   let (_, s) ← ((roots.forM Lean.CollectAxioms.collect).run env).run {}
   for name in s.axioms do
