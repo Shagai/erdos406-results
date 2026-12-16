@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Private review draft. Jorge Camarero Vera directed and supervised the research. See AI_DISCLOSURE.md for contributions."
+type: software
+title: "Sharp local bounds on exceptional exponents in Erdős Problem 406"
+authors:
+  - family-names: "Camarero Vera"
+    given-names: "Jorge"
+version: "0.1.0-review.2"
+abstract: >-
+  Two finite enumerations and reproducible certificates for the maximum number
+  of powers of two passing fixed-width trailing ternary digit tests in translated
+  intervals. Research direction and supervision by Jorge Camarero Vera.
+  AI agents developed the arguments, software and manuscript.
+keywords:
+  - "number theory"
+  - "ternary digits"
+  - "powers of two"
+  - "computer-assisted proof"

@@ -1,0 +1,277 @@
+% Local review copy. Build twice with pdflatex -halt-on-error paper.tex.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=26mm,top=25mm,bottom=24mm,headheight=24pt,headsep=12pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{newpxtext,newpxmath}
+\usepackage[scaled=0.89]{sourcesanspro}
+\usepackage[scaled=0.92]{inconsolata}
+\usepackage{microtype,graphicx,booktabs,tabularx,array,xcolor,fancyhdr}
+\usepackage{titlesec}
+\definecolor{ink}{HTML}{142F3C}
+\definecolor{pine}{HTML}{00685F}
+\definecolor{muted}{HTML}{485E67}
+\definecolor{rulegray}{HTML}{CEDDDC}
+\usepackage[colorlinks=true,linkcolor=pine,urlcolor=pine,citecolor=pine,
+  pdftitle={Sharp local bounds on exceptional exponents in Erdős Problem 406},
+  pdfauthor={Jorge Camarero Vera (research direction and supervision)},
+  pdfsubject={Computer-assisted finite digit tests. Review draft.}]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\linespread{1.025}\selectfont
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\newcommand{\runlabel}[1]{{\sffamily\footnotesize\bfseries\color{muted}#1}}
+\newcommand{\tagline}[1]{{\sffamily\small\bfseries\color{pine}#1}}
+\newcommand{\minor}[1]{\par\smallskip{\sffamily\bfseries\color{pine}#1}\par\nobreak}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\Large}{\color{pine}\thesection}{.65em}{}
+\titlespacing*{\section}{0pt}{7pt}{5pt}
+\newcommand{\tablehead}[1]{{\sffamily\small\bfseries\color{ink}#1}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\nat}{\mathbb N_0}
+\newcommand{\trits}{\mathcal C}
+\newcommand{\smark}[1]{\textsf{\textbf{#1.}}}
+\newcommand{\projectfooter}{\runlabel{REVIEW DRAFT 2\quad / \quad 16 DECEMBER 2026}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\runlabel{ERD\H OS 406\quad / \quad LOCAL BOUNDS}}
+\fancyhead[R]{\runlabel{COMPUTER-ASSISTED PROOF}}
+\fancyfoot[L]{\projectfooter}\fancyfoot[R]{\sffamily\bfseries\color{pine}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height .5pt\hfill}}
+\fancypagestyle{opening}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}\renewcommand{\headrule}{}}
+\renewcommand{\arraystretch}{1.12}
+\renewcommand{\proofname}{\sffamily\bfseries Proof}
+\raggedbottom
+\begin{document}
+\thispagestyle{opening}
+\tagline{NUMBER THEORY \quad / \quad ERD\H OS PROBLEM 406 \quad / \quad PARTIAL RESULT}
+\par\vspace{4pt}
+{\sffamily\bfseries\fontsize{24}{27}\selectfont\color{ink}
+Sharp local bounds on exceptional\\
+exponents in Erd\H os Problem 406\par}
+\vspace{2pt}
+{\sffamily\large Jorge Camarero Vera}\qquad
+{\sffamily\color{muted}Research direction and supervision}\par
+{\small\color{muted}AI-assisted research and manuscript. Computation and authorship details appear in Section~\ref{sec:check}.}
+\par\vspace{3pt}{\color{pine}\hrule height 1pt}\vspace{7pt}
+
+\textbf{Abstract.}
+In any $9{,}565{,}940$ consecutive nonnegative exponents $n$, at most four powers $2^n$ omit the digit $2$ among their lowest 63 ternary digits. At 62 digits the maximum is five. In any $250{,}002$ consecutive exponents the maximum is three at 85 digits, but four can pass at 84. We give an exhaustive finite proof using two parametrizations of the same search, together with explicit examples and reproducible checks. The bounds hold uniformly for nonzero $3$-adic multipliers after removing trailing zeros. They allow infinitely many isolated exceptions.
+
+\section{What a fixed interval can contain}
+Erd\H os asks whether only finitely many $n\in\nat$ have $2^n$ written entirely with the digits 0 and 1 in base three \cite{problem}. The known examples $1,4,256$ occur at $n=0,2,8$. We ask how closely qualifying powers can cluster, with no limit on the starting exponent.
+
+Write $\trits_L$ for the residues modulo $3^L$ with all $L$ digits in $\{0,1\}$, padding on the left with zeros. For a nonzero $u\in\Z_3$ put $u_*=u/3^{v_3(u)}$. An exponent \emph{passes at width $L$} if $u_*2^n\bmod 3^L\in\trits_L$. This tests the $L$ digits beginning at the first nonzero position of the product. For ordinary powers take $u=1$.
+
+\smark{Theorem 1} For every $a\in\nat$ and $0\ne u\in\Z_3$, the number of passing exponents in $[a,a+W)$ is at most the entry below. Each maximum is attained for $u=1$ with arbitrarily large $a$.
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\tablehead{Interval length $W$}&\tablehead{Width $L$ in ternary digits}&\tablehead{Maximum passing}\\
+\midrule
+$50{,}001$ or $50{,}002$ & $63$ & 3\\
+$250{,}001$ or $250{,}002$ & $85$ & 3\\
+$9{,}565{,}939$ or $9{,}565{,}940$ & $57$ through $62$ & 5\\
+$9{,}565{,}939$ or $9{,}565{,}940$ & $63$ through $101$ & 4\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Widths 63 and 85 in the first two rows are minimal for the bound of three. Width 63 in the last row is minimal for the bound of four. We make no minimality claim for width 57.
+
+\smark{Corollary} For ordinary powers $2^n$ with all digits tested, at most three exponents qualify in any $250{,}002$ consecutive exponents and at most four in any $9{,}565{,}940$. The examples $0,2,8$ attain the first bound and leave the second maximum between three and four. Only the upper bounds are asserted for every multiplier.
+
+\minor{Five hits that one more digit separates}
+Let $n_0=161843908573519797748185541826$. For the offsets
+\[
+ i=0,\quad 2{,}708{,}290,\quad 7{,}089{,}480,\quad 7{,}416{,}574,\quad 9{,}028{,}782,
+\]
+all five residues $2^{n_0+i}\bmod 3^{62}$ pass. The next digits are $1,0,2,1,2$, respectively. Two of these particular powers fail at width 63. The upper bound has to rule out every possible group of five, wherever the interval starts.
+\newpage
+
+\section{From arbitrary intervals to a finite search}
+\minor{One parity and an inclusive span}
+Because $u_*$ is a unit, the last digit is 1 or 2. Multiplication by 2 alternates these residues. All passing exponents therefore have the same parity. If $n_0$ is the first passing exponent, every other passing exponent is $n_0+2t$ with
+\[
+ 0\le t\le B=\left\lfloor (W-1)/2\right\rfloor .
+\]
+In particular $W=2B+1$ and $W=2B+2$ give the same possible half-offsets. Include the endpoint $B$. If the first hit is late, counting out to $B$ can enlarge the set. The enlarged set is realized by a window beginning at that hit. With $x=u_*2^{n_0}\bmod 3^L$ the test becomes
+\[
+ x\equiv1\pmod 3,\qquad
+ T_L(x;B)=\{t\in\nat:t\le B,\,x4^t\bmod 3^L\in\trits_L\},\qquad 0\in T_L(x;B).
+\]
+Every such set can be realized by ordinary powers of two.
+
+\minor{Why every admissible start occurs}
+Repeated cubing of $4=1+3$ gives
+\[
+ 4^{3^i}\equiv 1+3^{i+1}\pmod {3^{i+2}}\qquad(i\ge0).
+\]
+Indeed, in cubing $1+3^{i+1}v$ with $v\equiv1\bmod 3$, the quadratic and cubic terms vanish modulo $3^{i+3}$. Raising to a positive power prime to 3 preserves the valuation of the difference from 1. Hence $v_3(4^m-1)=1+v_3(m)$ for $m>0$. The order of 4 modulo $3^L$ is $3^{L-1}$, exactly the number of residues congruent to 1 modulo 3. Thus $x=4^s\bmod 3^L$ for a unique $0\le s<3^{L-1}$. The starts $2s+2j3^{L-1}$, $j\in\nat$, realize the same test.
+
+\minor{A common label for many possible starts}
+Choose $K$ with $P=3^{K-1}\ge B$. At any depth $d\ge K$ there is a unique factorization
+\[
+ x\equiv (1+3^K z)4^{p_0}\pmod{3^d},\qquad
+ 0\le p_0<P,\quad 0\le z<3^{d-K}.
+\]
+First find $p_0$ modulo the period at width $K$, then divide by $4^{p_0}$ modulo $3^d$. For each label $z$ form the increasing list
+\[
+ S_d(z)=\{p\in\nat:p<P+B,\,(1+3^K z)4^p\bmod 3^d\in\trits_d\}.
+\]
+A label is \emph{live} for target $c$ if $c$ consecutive entries $p_i,\ldots,p_{i+c-1}$ satisfy
+\begin{equation}\label{eq:span}
+       p_i<P,\qquad p_{i+c-1}-p_i\le B .
+\end{equation}
+This is equivalent to a starting unit with at least $c$ hits. Use $p_i$ as $p_0$ in one direction. In the other, take the first $c$ hits from $p_0$. The range includes $P-1+B$, even across a period boundary. Different positions remain distinct even if their low digits agree.
+
+Extending a label can only delete positions. If a run of $c$ hits survives later, those positions already fit at the parent, where possibly more positions lay between them. Thus a dead label has no live descendant.
+\newpage
+
+\section{Two exhaustive traversals}
+\label{sec:search}
+We search to $H=57$ with root depth $D=19$. Each search answers a threshold question. The shorter run retains all starts with at least four hits. Restricting its offsets to $t\le25{,}000$ also answers the smallest case. The longer run retains all starts with at least five hits.
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\tablehead{Run}&\tablehead{$B$}&\tablehead{$c$}&\tablehead{$K$}&\tablehead{$P=3^{K-1}$}&\tablehead{Roots $3^{D-K}$}\\
+\midrule
+Short & $125{,}000$ & 4 & 12 & $177{,}147$ & $2{,}187$\\
+Long  & $4{,}782{,}969$ & 5 & 15 & $4{,}782{,}969$ & 81\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\minor{A. Extend the multiplier}
+Fix a root $0\le z_0<3^{D-K}$ and write $z=z_0+3^{D-K}r$, $0\le r<3^{H-D}$. For $a=4^p\bmod 3^H$, the product at position $p$ is
+\[
+       a(1+3^K z_0)+3^D ar \pmod{3^H}.
+\]
+Discard a position if the first term fails in its low $D$ digits. Above them the remaining word, modulo $3^{H-D}$, is $q+wr$, with
+\[
+ q=\left\lfloor\frac{a(1+3^Kz_0)}{3^D}\right\rfloor\bmod 3^{H-D},
+ \qquad w=a\bmod 3^{H-D}.
+\]
+For $r=i+3r'$, the next digit is $(q+iw)\bmod3$ and the next word is $\lfloor(q+iw)/3\rfloor+wr'$. For each $i=0,1,2$ apply that \emph{same digit} to the entire list. Since $w\equiv1\bmod3$, exactly two choices per position survive. Apply \eqref{eq:span} after filtering and recurse on live lists. The sorted order is preserved. Removing an initial position that cannot begin a qualifying window is safe because later filters only remove possible partners.
+
+\minor{B. Extend the exponent}
+Independently write the common multiplier as $4^{jP}$, with $j$ modulo $3^{H-K}$. The order calculation in Section~2 identifies these powers bijectively with $1+3^Kz$. Put $M=3^{19}$ and $R=3^{D-K}$. Write $j=j_0+R(r+Ms)$ with $0\le j_0<R$ and $0\le r,s<M$. For each position expand
+\[
+ V=4^{j_0P+p}\equiv a+Mb+M^2c',\qquad
+ G=4^{RP}\equiv1+M\lambda+M^2\mu \pmod {M^3},
+\]
+using base-$M$ digits. The second program obtains the $V$ by walking the exponent period and its $B$-position overlap. Here $\lambda\equiv1\bmod 3$. Test $a$ first. Put $w=a\lambda\bmod M$. The middle word of $VG^{r+Ms}$ is $b+rw\bmod M$, so the same one-digit identity applies. Retain the carry $q=\lfloor(b+rw)/M\rfloor$.
+
+Since $M$ is odd, $M\mid\binom M2$, giving $G^M\equiv1+M^2\lambda\bmod M^3$. Expanding $G^r$ to degree two gives the top word
+\[
+ c'+q+r\big(\lfloor a\lambda/M\rfloor+b\lambda+a\mu\big)
+       +\tbinom r2 w\lambda+sw \pmod M .
+\]
+This is affine in $s$. Testing it one digit at a time completes the second traversal. For example, replacing $a\lambda$ by $w$ alone in the middle word loses $r\lfloor a\lambda/M\rfloor$ in the top word. The formula retains both that term and the carry $q$.
+\newpage
+
+\section{What survives the search}
+\minor{Coverage and comparison}
+For each root, the programs record the number of live labels at every depth $D,\ldots,H$ and list all surviving labels at $H$. Write $A_d$ for the aggregate live count and put $V_D=3^{D-K}$, $V_{d+1}=3A_d$. The counts $V_d$ include children rejected immediately for too few positions. Since rejecting a depth-$d$ label removes a whole class modulo $3^{d-K}$,
+\begin{equation}\label{eq:coverage}
+ \sum_{d=D}^{H}(V_d-A_d)3^{H-d}+A_H=3^{H-K}.
+\end{equation}
+This identity telescopes for any counts obeying the recurrence. It cannot certify pruning. Exhaustiveness comes from generating every root and all three extensions at every live node, together with the pruning proof in Section~2. Replaying the programs is necessary to verify that enumeration.
+\begin{center}
+\begin{tabular*}{.86\linewidth}{@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\tablehead{Digits $d$}&\tablehead{Short, $A_d$}&\tablehead{Long, $A_d$}\\
+\midrule
+19 & 2,187 & 81\\
+30 & 27,607,501 & 14,348,907\\
+37 & 2,113,172 & 6,206,966,439\\
+45 & 41,817 & 35,980,032\\
+50 & 4,189 & 383,431\\
+56 & 376 & 1,565\\
+57 & 260 & 620\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The comparison uses $z=((4^{jP}\bmod 3^d)-1)/3^K$, with the least nonnegative residue taken before subtraction. This permutation matches the full sequence of counts for each root at $d=D$, and matches the two sets of final labels at $d=H$. A root can have many distinct final labels. A label can also admit more than one starting position.
+
+\minor{From labels to individual starts}
+For each live label at depth $H$, the Python checker rebuilds $S_H(z)$ by direct products on every position that passes at width $K$. It takes \emph{every} possible first position $p_0<P$ satisfying \eqref{eq:span} and forms $x=(1+3^K z)4^{p_0}\bmod 3^H$. It stores all offsets $p-p_0$ in $[0,B]$. This gives exactly $T_H(x;B)$. There are 260 such starts for the short run and 620 for the long run. Their respective largest lists have four and five entries.
+
+To continue from depth $d$, a passing first unit $x$ has two candidate extensions $y=x$ and $y=x+3^d$. The third fails at offset zero. For each candidate, keep exactly the offsets $t$ for which $y4^t\bmod3^{d+1}\in\trits_{d+1}$. Discard a list if fewer than $c$ offsets remain. Reduction modulo $3^d$ maps any viable child to a viable parent, proving completeness inductively.
+
+\minor{Integer arithmetic}
+Method A reduces the high word before multiplication by the root. The sum is below $3^{57-K}3^{19-K}\le3^{52}$, well within 128 unsigned bits. During lifting, both $q$ and $w$ stay below $3^{38}$, hence $q+2w<3^{39}<2^{64}$. In method B, $3M<2^{32}$. After reduction of $\binom r2$ and the coefficients modulo $M$, the top-word sum is below $3M^2<2^{64}$. Modular powers use 128-bit shifts or additions with reduction. Counts are accumulated per root, with at most $3^{38}$ labels per root, and aggregated in Python integers.
+\newpage
+
+\section{The last digit and the sharp examples}
+The table counts normalized first units that can still begin a counterexample to the indicated upper bound. Every unit occurs once, irrespective of how many intervals contain its positions. A row can gain entries when a unit has two viable lifts.
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+\tablehead{Target and span}&\tablehead{57}&\tablehead{58}&\tablehead{59}&\tablehead{60}&\tablehead{61}&\tablehead{62}&\tablehead{63}\\
+\midrule
+$4$ hits, $B=25{,}000$ &21&13&13&9&5&2&0\\
+$4$ hits, $B=125{,}000$ &260&183&139&93&65&40&27\\
+$5$ hits, $B=4{,}782{,}969$ &620&257&93&38&13&6&0\\
+\midrule
+ &\tablehead{79}&\tablehead{80}&\tablehead{81}&\tablehead{82}&\tablehead{83}&\tablehead{84}&\tablehead{85}\\
+$4$ hits, $B=125{,}000$ &3&4&4&4&2&1&0\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\minor{One quartet that cannot extend}
+At width 84 the only viable start for $B=125{,}000$ is
+\[
+ x=1527591844451296914578645450473696312633,\qquad
+ T_{84}(x;B)=\{0,52295,52296,52299\}.
+\]
+The digits at index 84 of $x4^t$ are $0,1,2,0$ in this order, numbering from zero. Replacing $x$ by $x+j3^{84}$ changes each digit by $j\bmod3$, since $4^t\equiv1\bmod3$. All three rows below contain a 2. The other two spans give two and six such obstructions at width 62. Each list has exactly the target size, so losing even one position suffices.
+\begin{center}
+\includegraphics[width=.91\linewidth]{figures/last_lift.pdf}
+\end{center}
+\minor{Attainment and proof of Theorem 1}
+For each of the nine terminal configurations, the order calculation produces an ordinary exponent $n_0$ realizing its first unit. Thus four hits are possible one digit below each of the two short thresholds, and five are possible at width 62 in the long window. The empty lists prove the upper bounds. Since no long list at width 57 contains six hits, the maximum stays five from 57 to 62.
+
+For the long window a fourth hit persists through width 101. Set
+\[
+ n_0=305931248246440607372411865085386172260870933474.
+\]
+Direct reduction of $2^{n_0+i}$ modulo $3^{101}$ for $i\in\{0,2,8\,759\,778,8\,759\,780\}$ gives four passing residues. This proves attainment from 63 through 101. The three powers at $0,2,8$ attain the two shorter bounds. Periodic repetition proves the assertion about arbitrarily late intervals at each finite width.\hfill$\square$
+\newpage
+
+\section{Reproduction and interpretation}\label{sec:check}
+\minor{How to verify the computation}
+From the repository root, with Python 3.10 or later, the command
+\begin{center}\texttt{python3 src/check\_witnesses.py}\end{center}
+tests the supplied ordinary exponents directly by modular powering. The separate script \texttt{src/check\_boundary.py} checks each terminal list and its three lifts. These small checks establish the examples and explain why the listed configurations fail. They cannot exclude an omitted configuration.
+
+For a complete replay with a C++17 compiler supporting unsigned 128-bit integers, run
+\begin{center}\texttt{python3 verify.py --jobs 4}\end{center}
+The driver checks that the live counts cover all distinct ancestors of recorded leaves, compares both saved enumerations, reconstructs the lists at width 57 and repeats all later lifts in Python. It builds both searches from source, compares small cases to direct enumeration of complete periods, and requires byte-for-byte agreement with both saved searches. The accompanying \texttt{VERIFICATION.md} gives the data formats, integer bounds and commands for separate replays.
+
+\minor{Relation to earlier work}
+Lagarias \cite{lagarias} studies the $3$-adic multiplier setting. Saye \cite{saye} uses recursive tests on trailing digits to verify a large initial range. The question here concerns the number of hits in a window placed anywhere, even far beyond any initial verification.
+
+Ullberg \cite{ullberg} proves two conclusions for $50{,}001$ consecutive exponents. At most three powers pass at 165 trits and, if three pass, exactly one consecutive gap is 2. The joint threshold is sharp. His common-prefix search visits every four-hit prefix. Recording those separately gives 63 trits for the count alone. At that width $209{,}121$ normalized first words still violate the gap rule. The supplementary traversal reproduces his $145{,}775{,}628$ unresolved prefixes.
+
+The larger windows are our focus. At $250{,}002$ exponents, 85 digits suffice for three or fewer hits. At $9{,}565{,}940$, five hits are possible at 62 digits, but at most four survive at 63. The block estimates in \cite{blocks} vary the width with the interval length. We make no priority claim.
+
+\minor{Scope and contributions}
+Jorge Camarero Vera directed and supervised the research. AI agents developed the arguments, programs and checks. OpenAI Codex prepared this draft and the standalone implementations. A reverse search in Rust also checked the long window. The programs share a mathematical reduction. This computer-assisted proof awaits human peer review. The enumeration has no Lean formalization. The results leave the finiteness question open.
+
+\begingroup
+\small
+\renewcommand{\refname}{References and source versions}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\bibitem{problem} T. Bloom (ed.), \href{https://www.erdosproblems.com/406}{Erd\H os Problems, no.~406}. Finiteness of powers with ternary digits 0 and 1.
+\bibitem{lagarias} J. C. Lagarias, \href{https://doi.org/10.1112/jlms/jdn080}{Ternary expansions of powers of 2}. \emph{J. London Math. Soc.} 79 (2009), 562--588.
+\bibitem{saye} R. I. Saye, \href{https://cs.uwaterloo.ca/journals/JIS/VOL25/Saye/saye3.html}{On two conjectures concerning the ternary digits of powers of two}. \emph{J. Integer Sequences} 25 (2022), article 22.3.4.
+\bibitem{ullberg} P. Ullberg, \href{https://aixiv.online/abs/2612.01791}{Verified intervals and restrictions on exceptional exponents for powers of two in base three}. aiXiv 2612.01791, \href{https://github.com/hmzakat-byte/erdos-406-research/blob/1650cab9dab584b85c66b5706eaffd2488dd0a8a/updates/2026-12-04/paper/intervals.pdf\#page=6}{5 December 2026 draft}, \href{https://aixiv.online/pdf/2612.01791v3\#page=6}{12 December revision, Theorem 6, p.~6}.
+\bibitem{blocks} P. Ullberg, \href{https://aixiv.online/abs/2612.01792}{Uniform blocks of exponents forcing a ternary 2 in powers of two}. aiXiv 2612.01792, December 2026.
+\end{thebibliography}
+\endgroup
+\end{document}

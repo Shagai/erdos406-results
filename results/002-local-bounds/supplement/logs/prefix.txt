@@ -1,0 +1,23 @@
+PASS  14 small runs, complete low words and every individual exponent, including odd spans
+width 57, W= 50002:  21 count failures. All starts and offsets agree.
+width 58, W= 50002:  13 count failures. All starts and offsets agree.
+width 59, W= 50002:  13 count failures. All starts and offsets agree.
+width 60, W= 50002:   9 count failures. All starts and offsets agree.
+width 61, W= 50002:   5 count failures. All starts and offsets agree.
+width 62, W= 50002:   2 count failures. All starts and offsets agree.
+width 63, W= 50002:   0 count failures. All starts and offsets agree.
+width 57, W=250002: 260 count failures. All starts and offsets agree.
+width 58, W=250002: 183 count failures. All starts and offsets agree.
+width 59, W=250002: 139 count failures. All starts and offsets agree.
+width 60, W=250002:  93 count failures. All starts and offsets agree.
+width 61, W=250002:  65 count failures. All starts and offsets agree.
+width 62, W=250002:  40 count failures. All starts and offsets agree.
+width 63, W=250002:  27 count failures. All starts and offsets agree.
+PASS  Two direct bounded searches without grouped labels
+width 84, W=250002: {1527591844451296914578645450473696312633: (104590, 104592, 104598)}
+width 85, W=250002: {}
+PASS  All 22 later widths for the 250,002 window
+Ullberg comparison, combined failures at widths 62, 63: 235031 209121
+Combined total nodes 145775628 at 164 1 at 165 0
+PASS  Theorem 6, combined width 165, first forbidden positions [166, 164, 166]
+PASS  The count-only minimum is 63. The gap condition still fails at 164.

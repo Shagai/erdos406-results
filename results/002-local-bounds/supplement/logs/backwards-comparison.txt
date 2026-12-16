@@ -1,0 +1,10 @@
+PASS  Direct inverse powers for all 741 surviving labels, 24281088 positions after the low test
+PASS  No six-hit group. Multiplicities of five-hit groups [(1, 499), (2, 121)]
+Duplicate occurrences before normalization 121
+PASS  Width 57, 620 distinct starts with matching offsets
+PASS  Width 58, 257 distinct starts with matching offsets
+PASS  Width 59, 93 distinct starts with matching offsets
+PASS  Width 60, 38 distinct starts with matching offsets
+PASS  Width 61, 13 distinct starts with matching offsets
+PASS  Width 62, 6 distinct starts with matching offsets
+PASS  Width 63, 0 distinct starts with matching offsets

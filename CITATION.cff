@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite the specific result and revision used. Jorge Camarero Vera directed and supervised the research. See the contribution statements for AI roles."
+title: "Erdős 406 · Research results"
+type: software
+authors:
+  - given-names: Jorge
+    family-names: Camarero Vera

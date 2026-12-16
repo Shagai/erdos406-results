@@ -1,0 +1,11 @@
+PASS  Ordinary exponents 50002 62 4 next digits 2011
+PASS  Ordinary exponents 250002 84 4 next digits 0120
+PASS  Ordinary exponents 250002 85 3 next digits 000
+PASS  Ordinary exponents 9565940 62 5 next digits 10212
+PASS  Ordinary exponents 9565940 101 4 next digits 1200
+PASS  All nine terminal rows realized by ordinary exponents. All 27 lifts tested.
+PASS  Permutation of all 2187 roots at depth 19, K = 12
+PASS  Permutation of all 81 roots at depth 19, K = 15
+PASS  22680 exact product comparisons, fixed seed 406
+Changed top words on dropping the carry, linear quotient, quadratic or s term: 16433 18142 15876 18144
+The product comparisons stress the formulas. Some samples have inadmissible low digits.

@@ -1,0 +1,2 @@
+PASS  30 small cases against all labels, all inverse offsets and all forward words
+Included 337 wrapping lists, 231 forward endpoint hits, 10 empty cases

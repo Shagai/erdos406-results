@@ -1,0 +1,15 @@
+name: Replay the finite bounds
+"on":
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Run both exhaustive traversals and check certificates
+        run: python3 verify.py --jobs 2
