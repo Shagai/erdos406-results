@@ -4,8 +4,14 @@ Which powers of two use only 0 and 1 in base three? The exponents 0, 2 and 8 wor
 
 | Result | What it proves | Evidence |
 |---|---|---|
-| [I · Uniform counting bound](results/001-counting-bound/README.md) | In any interval of length $X\ge 2$, at most $200X^{0.577165}$ exponents qualify. The sharper exponent and multiplier version are included. | [Lean 4.12.0 source](results/001-counting-bound/Counting.lean) and [axiom audit](results/001-counting-bound/Audit.lean) |
+| [I · Uniform counting bound](notes/001-counting-bound.md) | In any interval of length $X\ge 2$, at most $200X^{0.577165}$ exponents qualify. The bound also holds for every nonzero 3-adic multiplier. | [Proof sketch](notes/001-counting-bound.md#proof-sketch), [Lean 4.12.0 release](results/001-counting-bound/README.md) and [axiom audit](results/001-counting-bound/Audit.lean) |
 | [II · Sharp local bounds](results/002-local-bounds/paper.pdf) | In 9,565,940 consecutive exponents at most four powers pass the lowest 63 ternary digits. Five can pass at 62. In 250,002 exponents the sharp width for at most three is 85. | [Lean proofs and audit](results/002-local-bounds/lean/README.md), [reproduction guide](results/002-local-bounds/VERIFICATION.md) and [additional searches](results/002-local-bounds/supplement/README.md) |
+
+## What the counting bound improves
+
+[Lagarias's Theorem 1.4](https://arxiv.org/pdf/math/0512006v4#page=4) already gives uniformity in the 3-adic multiplier. [Thaler's Lean-checked Theorem 4(b)](https://doi.org/10.5281/zenodo.24130045) gives a uniform exponent of about $0.5918$ with a logarithmic factor. Result I lowers the exponent to **0.577165 with no logarithmic factor**. The [17 December 2026 review](https://erdosproblemaday.com/submission/c6zmvv) reports this as the smallest exponent the reviewers found with a complete machine-checked proof.
+
+The factor 200 matters. The rounded bound becomes smaller than Thaler's closed form at about $4.19\times10^{12}$ and smaller than Lagarias's $2X^{\log_3 2}$ at about $1.58\times10^{37}$. The [companion note](notes/001-counting-bound.md) shows how to reproduce both comparisons and why two blocks of ternary digits give the saving.
 
 ## Provenance and credit
 
