@@ -1,0 +1,336 @@
+Full kernel proof and transitive axiom audit for Submission II
+
+Reproduce from a clean checkout using kernel/README.md, including
+the short and long input builds, the long blocks and the final check.
+The log below is the output of the final check. The generated sources
+and local objects were built in the preceding runs.
+
+LEAN_NUM_THREADS=1 PYTHONUNBUFFERED=1 python3 -B kernel/wide/check.py --first 0 --stop 81 --with-short
+
+Read the final types at the end of the log. theorem_one_explicit and
+ordinary_corollary_explicit state the results directly in terms of
+digits and consecutive exponents. theorem_one_verified gives the four
+rows together. No ShortOK, LongOK or root coverage premise remains
+in those conclusions. Some earlier, general lemmas have such premises.
+
+The project-wide audit includes helper declarations and generated
+proofs. The count of theorems includes machine-generated intermediate
+steps. The axiom checks allow propext, Classical.choice and Quot.sound.
+The per-root SHA-256 construction is described in kernel/README.md.
+
+All 81 roots, in ascending order, SHA-256 of the concatenated 32-byte digests
+85260fb927f1dbc365eac12093f62cc03b6ee9b92ac71cf3c33f01d6d8631ca3
+
+Local resource observations for this check
+Elapsed 912.6 s, CPU 811.2 s, maximum resident size 31,025 MiB
+
+Thu Dec 17 12:51:14 UTC 2026
+Depth-57 tables match 260 short and 620 long rows
+Lean pages match starts.tsv, all 43 counts and all nine boundary rows
+Depth-57 labels match both sets of 260 short and 620 long leaves
+Depth-19 witnesses match all 2187 short and 81 long roots
+Lean (version 4.28.0, arm64-apple-darwin24.6.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+Build completed successfully (33 jobs).
+Proof inputs SHA-256 d6fc46529870375cb2bebc9c419aca7072fe0ebd33b2b24e695468b6e61a7915
+Proof inputs SHA-256 eb36f9faa5efd5a215837a79fc1eb09b62840af73c9f72735e64ec2f5e5c9951
+Four-position search SHA-256 73c1f57c27c9d6fbab09d583253a08255c667cc242726a397170d59bf3335712
+Ordered proof sources SHA-256 04547e273c32f6f03737034fe2aeaa0271a66c8d092e7511866adbbd8a906fc3
+Search inputs SHA-256 aa6da20061827b4dab071edfcd15f28fd9266df94836a4416e549e655a9f1e6a
+Specialized batch inputs SHA-256 685236b81fb9473cfaaf045e137ffb769e0c4c214de7d7048d26585a7bac7518
+Root 00 specialized 00/81 sources SHA-256 dc653eb787cbecf35cace276e84555fcd0b2c3f4998506ea3ebde2f3f7cab3cf
+Root 01 specialized 00/81 sources SHA-256 14ec9d96e8a9abe05f7697d4c7a4644e9ccd1835fc73a0388fc2a376eaea91f4
+Root 02 specialized 00/81 sources SHA-256 417ab46cff1226fa85027382014920a4ab9de4a33a340b9d5412091918f5c65a
+Root 03 specialized 00/81 sources SHA-256 45bd6f93b35c5169b81f53275f82ff72133a512f504ba94b4914f0bc1218cce9
+Root 04 specialized 00/81 sources SHA-256 5e262e07ae9514a8475a2a0ecdd884cec98316a4b60eb979d554e5625e6baf53
+Root 05 specialized 00/81 sources SHA-256 791718131777e48a9140999ca705a358314ba6809af69aece752f27756ed5642
+Root 06 specialized 81/81 sources SHA-256 71ce179c59f92a321de502b602c5ea212ac48b9522967f2477953bb7934924f1
+Root 07 specialized 81/81 sources SHA-256 329be10333e5f76a0419a58f530496895fbe5da6fa0181fa2335f9bb3e0b4011
+Root 08 specialized 81/81 sources SHA-256 346b832ca5f42393ca68bfb7157a308cdd3672150b5502577545ff90e7331418
+Root 09 specialized 81/81 sources SHA-256 08cac325e4ea38b76477f7d967dfe969c2be6feeb222f1c94b809cf2fdaf0e6e
+Root 10 specialized 81/81 sources SHA-256 29f544366ff03fa5ec219d0b7121963d9569b7093c4ac3c25112126c40c32fa9
+Root 11 specialized 81/81 sources SHA-256 53bf4ab54ade6d29629628babac1354a1456e2db453bcbbe9710adaab9612e85
+Root 12 specialized 81/81 sources SHA-256 91d8facefea9514e59b4445699eb5de479312e3d8de45ddb6ba1f3ce99a85e68
+Root 13 specialized 81/81 sources SHA-256 309146162b83524810029ef7cb73579558b1a75cf85e5af943c46b814e22e2cd
+Root 14 specialized 81/81 sources SHA-256 ad05ed6858c76595ff135afdc1e2bc7f1eef0b2745e580f9cd40e4864958268f
+Root 15 specialized 81/81 sources SHA-256 42f2de6f8dbf1accd6c5b90bb6e4a258190eb22ba34e5215d856c6b6a38c23fb
+Root 16 specialized 81/81 sources SHA-256 ba00a1f3720de693b0365d6714055c6e08e6cc377cae68b53211825384d17730
+Root 17 specialized 81/81 sources SHA-256 e46f9f946d81805c55a0fb94426636fd7b82c2fc1697343418a172571684a24c
+Root 18 specialized 81/81 sources SHA-256 281574274e4ca40c2791e7b7a59b5a5c66b9ec45766d67896571b9b3cd6b08e8
+Root 19 specialized 81/81 sources SHA-256 20913204394608b3cc3c74e68007c7e727b872f0274426e70a64c334f47e19c7
+Root 20 specialized 81/81 sources SHA-256 039b430493056d6125934c11955f425e62f8e28992d5ba8d272ebbfafb5a3f88
+Root 21 specialized 81/81 sources SHA-256 6181f6f7b30381f002eaa294ddbe1cf6afe014db9617a4f76325b78bdccddfba
+Root 22 specialized 81/81 sources SHA-256 f9a1964b5033e18ce59f3c0495d62f77f6012a0c8e07b96ca28ad0b36a3558e6
+Root 23 specialized 81/81 sources SHA-256 6c5cf8ac70c496c20115bedf0903cdd858a9937a974a84c170276b9b5d43240c
+Root 24 specialized 81/81 sources SHA-256 43170ce7f3794ba6bfd008ac3768bc36e3747eb249db2aa1d584c29e43a775e4
+Root 25 specialized 81/81 sources SHA-256 2a64f47f952cf580e1e0948684601d1794a36c94c375fb1ae3141457dd31bb8f
+Root 26 specialized 81/81 sources SHA-256 42346c82e78e3a99129103aceacfb24b8a9854fde25dd5578f4054d64101337f
+Root 27 specialized 81/81 sources SHA-256 cc37f67a76321ad20a6c3342c3b7fafadafe542a8e4d60c0b2881768027970f6
+Root 28 specialized 81/81 sources SHA-256 a630eba5b80f42da18a11fe9468bcde369988d7bd958024873ecef2abfc8720b
+Root 29 specialized 81/81 sources SHA-256 e5c046f185842d2a7e9b356604706993553a02e0ca248e39160cd5e21f7f772d
+Root 30 specialized 81/81 sources SHA-256 de8b7a5fbe63ec985549feac8a672234a1c650373c1635848c0adc4e29313e04
+Root 31 specialized 81/81 sources SHA-256 efbfe95c8c7a099bbf1a0fc96c43aa870a09fa4c8bceddd0de705eea686a16ee
+Root 32 specialized 81/81 sources SHA-256 8c8b294d042d41051f30dff4d83a6502f08d49e806f2b891ba9ad86167ee01a9
+Root 33 specialized 81/81 sources SHA-256 e98b2132d70b57e5464d040666f7e98d189583377c601938def51fdd6f79a8db
+Root 34 specialized 81/81 sources SHA-256 04b188631043afc0572411f25cd3720ea02c2e1427aef3688fe2c3c46a937cdf
+Root 35 specialized 81/81 sources SHA-256 19a074b318740c1fc866ec4a0426ab97981872e2a96e97ba3a7c890275cf6f01
+Root 36 specialized 81/81 sources SHA-256 7378b27c17e2ff07f45af3c21c01c13c99dab31cf55f46c5730fc7d2e6e58c76
+Root 37 specialized 81/81 sources SHA-256 2bad308712ae086d19047781029d3da341780e9005e5c1e87b66571c67a7dcc3
+Root 38 specialized 81/81 sources SHA-256 405ef70615f964ae48071dc069b44ef174532ee0d2b4bc4143ef122b817462b2
+Root 39 specialized 81/81 sources SHA-256 4f104d00ea729c6a6c4ff0b50afc8f612b6ff42545a8f20ead838f055c50ebe2
+Root 40 specialized 81/81 sources SHA-256 49f5bbd6ced0095d17b6c0d1bcd393b6ab0d8af17ce3625b51ed5120ed2ba6e3
+Root 41 specialized 81/81 sources SHA-256 05fcc0a7533256e8b1e269d38f0a0978f435c67c3075b5ec64765e21e7641c71
+Root 42 specialized 81/81 sources SHA-256 7c1cb10fa2cf8369a21f6819f8dd2fd53a79a836c8dcae727d9de9936fa5aa1c
+Root 43 specialized 81/81 sources SHA-256 fdbf20efa24737041abe6919ec7a99a617e23eb1d84aa24734a8d8c9280f4538
+Root 44 specialized 81/81 sources SHA-256 cfd5095934d6da0f8b0fea8e718b47a93e12694204f2777e6649a9657b89674b
+Root 45 specialized 81/81 sources SHA-256 31e62a0487a8c977e5aee0bf3a69861c437277a65907531facfcad27933d113d
+Root 46 specialized 81/81 sources SHA-256 9e7bde1cb68bfb6f32e1a15a21df0146bca30287da62dff6cbb1d3d82bd68625
+Root 47 specialized 81/81 sources SHA-256 e7e0f1ae3caf8fc39726b0179a9cc4b23ace6eddc757dde4ac924318f6141ece
+Root 48 specialized 81/81 sources SHA-256 2c02a076f5ae566ebb87d35437c675496b0b80c457bace2dfe1a2988c3f7b6b3
+Root 49 specialized 81/81 sources SHA-256 a44c69be047d78b04db82214446c711b339b7d2f29b71cb4f50515775d7a3b7f
+Root 50 specialized 81/81 sources SHA-256 b50ed7eb8732a0426d9c286a40c7ef1593798a1acb10e801c647fe7dfc60927d
+Root 51 specialized 81/81 sources SHA-256 aaad2dd385ddffd8e28c2961de05c0d959527f163439bf462a5a40cd4fb28b10
+Root 52 specialized 81/81 sources SHA-256 dc3d4b613a5740a63404990d1d3fd35c27b6dda3bbc6595de827e3ac120360ba
+Root 53 specialized 81/81 sources SHA-256 d4b93a4f5682caa8a3c4966146cd80ef48b62a1884012b77597c744ccd88cbee
+Root 54 specialized 81/81 sources SHA-256 8bbf4692ed237d886d8838536822101f7f457b4c34dde369a7f197d74a11c37b
+Root 55 specialized 81/81 sources SHA-256 18e3647ed11f17e90966e32e93151a01d010fcc41d1efd90c5b26eb1ab4174e8
+Root 56 specialized 81/81 sources SHA-256 784e34ddb369c98d8bb395c6023dc0dfa89004d567a8d126e7297597d8e651e0
+Root 57 specialized 81/81 sources SHA-256 c76c3d24854a5d50d8b9760b680058ec9fb799731c59242f0a82af16931a24dc
+Root 58 specialized 81/81 sources SHA-256 5e03b2ff010adf908976822507b7f6ff62907dff3c260615019c7922f8bfedd7
+Root 59 specialized 81/81 sources SHA-256 910a7d3072ba1df1d472c05b5f2a59be96abab01c574102d864a77494a9b7bec
+Root 60 specialized 81/81 sources SHA-256 2bfc762935dcf4df3cf4d4c3f5ff174e97b9cabde3f6ddcb893b4bdd845055ec
+Root 61 specialized 81/81 sources SHA-256 c306d26da4a2add1659e306c1691cc3e3217b936bed9121df5ac4b4e2543cb98
+Root 62 specialized 81/81 sources SHA-256 b01c97ef1be3759fa5437a8c297132ab590c2b3e6b51870275b2f7a4b3a3e933
+Root 63 specialized 81/81 sources SHA-256 df35c10e86f9b4833d3061bae9ea3266b452cffcdd7f5f8f4a96dca9a9a6ced0
+Root 64 specialized 81/81 sources SHA-256 fb5d91825ac61f36446bf29645e58914563d4d00b58fa6e254f400b57a964470
+Root 65 specialized 81/81 sources SHA-256 b5937eb037ea5b3283f30326d19b6e3de8ab9dea0e4a63249144ed86557dcf53
+Root 66 specialized 81/81 sources SHA-256 df92d411d25031c267f0610b8a020c2b0f68b8c5cfee1c9c0985d2fc381587ea
+Root 67 specialized 81/81 sources SHA-256 6e9603d886643315086a1013272a3975665b756f98e89fa8907122a0a7c130db
+Root 68 specialized 81/81 sources SHA-256 d6d20312d7d98668d3afb490249000eaa668837559674c94e0c8a2ee1bce4e0d
+Root 69 specialized 81/81 sources SHA-256 19293ce3b762ac8b9a8b5828d6a6b5f05e19aaa901907515bfbd72d89459dd46
+Root 70 specialized 81/81 sources SHA-256 e5e778cffdd17f31cc53efa929b7afe303f4dd304cd9dd36e9ccafd83e415c5d
+Root 71 specialized 81/81 sources SHA-256 69120e97e6e9687ef605033561aec9a9a3aae03ced04ea96b0e9d6c2e2a513f7
+Root 72 specialized 81/81 sources SHA-256 ed89f41e9dc2613c7e7a576793abbb73f8a2bacb77c4b4ac65d50149e5df3f55
+Root 73 specialized 81/81 sources SHA-256 6bd23974d50d704e2c4b6f86aaa2a3c3c6155908f3a3829561e41438236031a9
+Root 74 specialized 81/81 sources SHA-256 798af45efd72e78f03a8aedd31c638ddfd58d3e5f2eba30be14964a76a26cbfd
+Root 75 specialized 81/81 sources SHA-256 e8195aca1cb09a9b29dc7ae0ecce217030cd900fd20a4a12e7d987200f80e582
+Root 76 specialized 81/81 sources SHA-256 337c7bf78b88aae896bd0d62a9cdf2f75d6bee6b211d08972452b744faff1a00
+Root 77 specialized 81/81 sources SHA-256 07cc22a0d7f43652c4b44c044ad813d0565c96262360e7b3fd9f1be80ecbaec2
+Root 78 specialized 81/81 sources SHA-256 3d86ebc34857e21a2e8dd4b4ea10c164976505c5b0173e3f657e4c7d387fcfad
+Root 79 specialized 81/81 sources SHA-256 03b08f4130e4d8e19f261e23ebfa3887ce81731b3e1c54f79f51faaea915a4c8
+Root 80 specialized 81/81 sources SHA-256 ac824a3747df92eee8ce4fdeeb880865c956a0596897f7935d16fc2366b3fc60
+Shared sources and objects agree for 13 modules
+LocalBounds.theorem_one (s : ShortOK) (l : LongOK) :
+  (∀ (W : Nat), W = 50001 ∨ W = 50002 → Sharp W 63 3) ∧
+    (∀ (W : Nat), W = 250001 ∨ W = 250002 → Sharp W 85 3) ∧
+      (∀ (W L : Nat), W = 9565939 ∨ W = 9565940 → 57 ≤ L ∧ L ≤ 62 → Sharp W L 5) ∧
+        ∀ (W L : Nat), W = 9565939 ∨ W = 9565940 → 63 ≤ L ∧ L ≤ 101 → Sharp W L 4
+LocalBounds.ordinary_corollary (s : ShortOK) (l : LongOK) :
+  (∀ (a : Nat), fullCount a 250002 ≤ 3) ∧
+    fullCount 0 250002 = 3 ∧ (∀ (a : Nat), fullCount a 9565940 ≤ 4) ∧ 3 ≤ fullCount 0 9565940
+LocalBounds.Sharp.nonzero {W L c : Nat} (h : Sharp W L c) (u : Adic) (hu : u.Nonzero) :
+  ∃ v, u.Order v ∧ ∀ (a : Nat), (u.passing v a W L).length ≤ c
+LocalBounds.minimal_small {W L : Nat} (hw : 50001 ≤ W) (hl : L < 63) : Frequent W L 4
+LocalBounds.minimal_short {W L : Nat} (hw : 250001 ≤ W) (hl : L < 85) : Frequent W L 4
+LocalBounds.minimal_long {W L : Nat} (hw : 9565939 ≤ W) (hl : L < 63) : Frequent W L 5
+LocalBounds.long_lower {W L : Nat} (hw : 9565939 ≤ W) (hl : L ≤ 101) : Frequent W L 4
+LocalBounds.check_sound {c : Case} {table : List Entry} (hk : c.k ≤ 18) (ok : check c table = true) : Covered c table
+'LocalBounds.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.ordinary_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.mem_hits_digits' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Adic.mem_passing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.tail_small' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_short' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_long_five' depends on axioms: [propext, Quot.sound]
+'LocalBounds.tail_long_four' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_three' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_four' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_five' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_small' depends on axioms: [propext, Quot.sound]
+'LocalBounds.witness_short' depends on axioms: [propext, Quot.sound]
+'LocalBounds.minimal_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.minimal_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.minimal_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.long_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.original_three' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Kernel.conclude' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Kernel.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalBounds.Certificates.short_census (h : ShortOK) : Certificates.ExactSeries 125000 4 57 Certificates.shortPages
+LocalBounds.Certificates.long_census (h : LongOK) : Certificates.ExactSeries 4782969 5 57 Certificates.longPages
+LocalBounds.Certificates.ExactPage.offsets {b m d : Nat} {xs : List Entry} (ok : Certificates.ExactPage b m d xs)
+  {e : Entry} (he : e ∈ xs) (t : Nat) : t ∈ e.offsets ↔ t ≤ b ∧ good d (e.x * 4 ^ t) = true
+LocalBounds.Certificates.ExactSeries.at_depth {b m : Nat} {pages : List (List Entry)}
+  (series : Certificates.ExactSeries b m 57 pages) {i n : Nat} (h : (List.map List.length pages)[i]? = some n) :
+  ∃ units, units.Nodup ∧ units.length = n ∧ ∀ (x : Nat), x ∈ units ↔ Certificates.Viable b m (57 + i) x
+'LocalBounds.Certificates.small_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.short_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.long_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.ExactPage.offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.ExactSeries.at_depth' depends on axioms: [propext]
+'LocalBounds.Certificates.small_counts' does not depend on any axioms
+'LocalBounds.Certificates.short_counts' does not depend on any axioms
+'LocalBounds.Certificates.long_counts' does not depend on any axioms
+'LocalBounds.Certificates.small_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.short_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.long_carries' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Certificates.blocked_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LocalBounds.Manuscript.span_criterion {k d b m z : Nat} (hz : z < 3 ^ d) :
+  Manuscript.LiveUnit k d b m z ↔ Manuscript.HasRun k d b m z
+LocalBounds.Manuscript.live_parent {k d e b m z : Nat} (de : d ≤ e) (h : Manuscript.LiveUnit k e b m z) :
+  Manuscript.LiveUnit k d b m (z % 3 ^ d)
+LocalBounds.Manuscript.equal_histories (k d n b m i : Nat) (nd : n ≤ d) (hi : i < 3 ^ n) :
+  (Manuscript.survivors d n i (Manuscript.LiveExponent k d b m)).length =
+    (Manuscript.survivors d n (Manuscript.label k n i) (Manuscript.LiveUnit k d b m)).length
+LocalBounds.Manuscript.small_initial : Manuscript.FullInterval 11 7 25000 4 0 2187
+LocalBounds.Manuscript.short_initial : Manuscript.FullInterval 11 7 125000 4 0 2187
+LocalBounds.Manuscript.long_initial : Manuscript.FullInterval 14 4 4782969 5 0 81
+LocalBounds.Manuscript.label_bijection (k d z : Nat) (hz : z < 3 ^ d) :
+  ∃ j, j < 3 ^ d ∧ Manuscript.label k d j = z ∧ ∀ (i : Nat), i < 3 ^ d → Manuscript.label k d i = z → i = j
+LocalBounds.Manuscript.label_parent {k d e j : Nat} (de : d ≤ e) :
+  Manuscript.label k e j % 3 ^ d = Manuscript.label k d (j % 3 ^ d)
+LocalBounds.Manuscript.multiplier_digits (k p i u : Nat) (hk : k ≤ 18) :
+  have a := 4 ^ p % 3 ^ 57;
+  have b := a * (1 + 3 ^ (k + 1) * i);
+  have q := b / 3 ^ 19 % 3 ^ 38;
+  have w := a % 3 ^ 38;
+  have x := (1 + 3 ^ (k + 1) * (i + 3 ^ (18 - k) * u)) * 4 ^ p;
+  w % 3 = 1 ∧ good 57 x = (good 19 b && good 38 (q + w * u))
+LocalBounds.Manuscript.exponent_digits (k p j r s : Nat) (hk : k ≤ 18) :
+  have V := 4 ^ (j * 3 ^ k + p);
+  have G := 4 ^ (3 ^ (18 - k) * 3 ^ k);
+  have a := V % Manuscript.block;
+  have b := V / Manuscript.block % Manuscript.block;
+  have c := V / Manuscript.block ^ 2 % Manuscript.block;
+  have l := G / Manuscript.block % Manuscript.block;
+  have h := G / Manuscript.block ^ 2 % Manuscript.block;
+  have w := a * l % Manuscript.block;
+  have X := 4 ^ ((j + 3 ^ (18 - k) * (r + Manuscript.block * s)) * 3 ^ k + p);
+  l % 3 = 1 ∧
+    w % 3 = 1 ∧
+      X % Manuscript.block = a ∧
+        X / Manuscript.block % Manuscript.block = (b + r * w) % Manuscript.block ∧
+          X / Manuscript.block ^ 2 % Manuscript.block =
+            (c + (b + r * w) / Manuscript.block + r * (a * l / Manuscript.block + b * l + a * h) +
+                  r * (r - 1) / 2 * w * l +
+                s * w) %
+              Manuscript.block
+LocalBounds.Manuscript.short_labels (ok : Certificates.ExactSeries 125000 4 57 Certificates.shortPages) :
+  Manuscript.LabelCensus 11 45 125000 4 260 Manuscript.shortCoords
+LocalBounds.Manuscript.long_labels (ok : Certificates.ExactSeries 4782969 5 57 Certificates.longPages) :
+  Manuscript.LabelCensus 14 42 4782969 5 620 Manuscript.longCoords
+LocalBounds.Adic.all_ordinary (a W : Nat) : (Adic.ofNat 1).allHits a W = fullHits a W
+LocalBounds.Sharp.all_digits {W L c : Nat} (h : Sharp W L c) (u : Adic) (hu : u.Nonzero) (a : Nat) :
+  (u.allHits a W).length ≤ c
+LocalBounds.Certificates.terminal_realizations :
+  (∀ (e : Entry), e ∈ Certificates.small62 → Certificates.Realized 62 e) ∧
+    (∀ (e : Entry), e ∈ Certificates.short84 → Certificates.Realized 84 e) ∧
+      ∀ (e : Entry), e ∈ Certificates.long62 → Certificates.Realized 62 e
+'LocalBounds.Manuscript.span_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.live_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.equal_histories' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.small_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.short_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.long_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.exact_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.code_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.code_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.label_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.label_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.live_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.multiplier_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.two_choices' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Manuscript.exponent_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.coverage_total' depends on axioms: [propext, Quot.sound]
+'LocalBounds.Manuscript.word_sizes' does not depend on any axioms
+'LocalBounds.Manuscript.lift_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.init_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.top_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.short_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Manuscript.long_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Adic.all_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.all_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Sharp.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.terminal_realizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.Certificates.shifted_carry' depends on axioms: [propext]
+PASS 9619 modules, 4193298 theorems, 5952424 declarations
+Transitive axioms #[propext, Quot.sound, Classical.choice]
+LocalBounds.Wide.Proof.range0_81 : Wide.Roots 0 81
+LocalBounds.Wide.covered (roots : Wide.Roots 0 81) : Covered long longTable
+LocalBounds.Wide.series (h : Wide.Roots 0 81) : Certificates.ExactSeries 4782969 5 57 Certificates.longPages
+LocalBounds.Wide.upper_five (h : Wide.Roots 0 81) (W L : Nat) (hw : W = 9565939 ∨ W = 9565940) (hd : 57 ≤ L ∧ L ≤ 62) :
+  Sharp W L 5
+LocalBounds.Wide.upper_four (h : Wide.Roots 0 81) (W L : Nat) (hw : W = 9565939 ∨ W = 9565940) (hd : 63 ≤ L ∧ L ≤ 101) :
+  Sharp W L 4
+LocalBounds.Wide.full (h : Wide.Roots 0 81) (W : Nat) (hw : W = 9565939 ∨ W = 9565940) :
+  (∀ (a : Nat), fullCount a W ≤ 4) ∧ 3 ≤ fullCount 0 W
+LocalBounds.Wide.Quick.batch_eq (n z stride : Nat) (xs : Wide.Data) (cs : List Nat) :
+  Wide.Quick.batch n z stride xs cs = Wide.batch n z stride xs cs
+LocalBounds.Wide.Quick.batch_sound {n z stride : Nat} {xs : Wide.Data} {codes : List Nat}
+  (h : Wide.Quick.batch n z stride xs codes = true) : Wide.Handles n z stride xs
+LocalBounds.first_two_rows :
+  (∀ (W : Nat), W = 50001 ∨ W = 50002 → Sharp W 63 3) ∧ ∀ (W : Nat), W = 250001 ∨ W = 250002 → Sharp W 85 3
+LocalBounds.short_all_digits (W : Nat) (hw : W = 250001 ∨ W = 250002) (u : Adic) (hu : u.Nonzero) (a : Nat) :
+  (u.allHits a W).length ≤ 3
+LocalBounds.after_prefix {n : Nat} (hn : n ≤ 81) (prefixDone : Wide.Roots 0 n) (tail : Wide.Roots n (81 - n)) :
+  PaperBounds ∧ OrdinaryCorollary ∧ Certificates.ExactSeries 4782969 5 57 Certificates.longPages
+LocalBounds.long_coverage : Covered long longTable
+LocalBounds.long_series : Certificates.ExactSeries 4782969 5 57 Certificates.longPages
+LocalBounds.long_labels_verified : Manuscript.LabelCensus 14 42 4782969 5 620 Manuscript.longCoords
+LocalBounds.short_labels_verified : Manuscript.LabelCensus 11 45 125000 4 260 Manuscript.shortCoords
+LocalBounds.theorem_one_verified :
+  (∀ (W : Nat), W = 50001 ∨ W = 50002 → Sharp W 63 3) ∧
+    (∀ (W : Nat), W = 250001 ∨ W = 250002 → Sharp W 85 3) ∧
+      (∀ (W L : Nat), W = 9565939 ∨ W = 9565940 → 57 ≤ L ∧ L ≤ 62 → Sharp W L 5) ∧
+        ∀ (W L : Nat), W = 9565939 ∨ W = 9565940 → 63 ≤ L ∧ L ≤ 101 → Sharp W L 4
+LocalBounds.ordinary_corollary_verified :
+  (∀ (a : Nat), fullCount a 250002 ≤ 3) ∧
+    fullCount 0 250002 = 3 ∧ (∀ (a : Nat), fullCount a 9565940 ≤ 4) ∧ 3 ≤ fullCount 0 9565940
+LocalBounds.all_digits_verified (u : Adic) (hu : u.Nonzero) (a : Nat) :
+  (u.allHits a 250002).length ≤ 3 ∧ (u.allHits a 9565940).length ≤ 4
+LocalBounds.censuses_verified :
+  Certificates.ExactSeries 25000 4 57 Certificates.smallPages ∧
+    Certificates.ExactSeries 125000 4 57 Certificates.shortPages ∧
+      Certificates.ExactSeries 4782969 5 57 Certificates.longPages
+LocalBounds.theorem_one_explicit (W L c : Nat)
+  (row :
+    (W = 50001 ∨ W = 50002) ∧ L = 63 ∧ c = 3 ∨
+      (W = 250001 ∨ W = 250002) ∧ L = 85 ∧ c = 3 ∨
+        (W = 9565939 ∨ W = 9565940) ∧ 57 ≤ L ∧ L ≤ 62 ∧ c = 5 ∨
+          (W = 9565939 ∨ W = 9565940) ∧ 63 ≤ L ∧ L ≤ 101 ∧ c = 4) :
+  (∀ (a : Nat),
+      (List.filter (fun n => (List.range L).all fun j => decide (2 ^ n / 3 ^ j % 3 ≤ 1)) (List.range' a W)).length ≤
+        c) ∧
+    (∀ (A : Nat),
+        ∃ a,
+          a ≥ A ∧
+            (List.filter (fun n => (List.range L).all fun j => decide (2 ^ n / 3 ^ j % 3 ≤ 1))
+                  (List.range' a W)).length =
+              c) ∧
+      ∀ (u : Nat → Nat),
+        (∀ (i : Nat), u i < 3 ^ i) →
+          (∀ (i j : Nat), i ≤ j → u j % 3 ^ i = u i) →
+            (∃ i, u i ≠ 0) →
+              ∃ v,
+                u v = 0 ∧
+                  u (v + 1) ≠ 0 ∧
+                    ∀ (a : Nat),
+                      (List.filter
+                            (fun n => (List.range L).all fun j => decide (u (v + j + 1) * 2 ^ n / 3 ^ (v + j) % 3 ≤ 1))
+                            (List.range' a W)).length ≤
+                        c
+LocalBounds.ordinary_corollary_explicit :
+  (∀ (a : Nat),
+      (List.filter (fun n => decide (∀ (j : Nat), 2 ^ n / 3 ^ j % 3 ≤ 1)) (List.range' a 250002)).length ≤ 3) ∧
+    (List.filter (fun n => decide (∀ (j : Nat), 2 ^ n / 3 ^ j % 3 ≤ 1)) (List.range' 0 250002)).length = 3 ∧
+      (∀ (a : Nat),
+          (List.filter (fun n => decide (∀ (j : Nat), 2 ^ n / 3 ^ j % 3 ≤ 1)) (List.range' a 9565940)).length ≤ 4) ∧
+        3 ≤ (List.filter (fun n => decide (∀ (j : Nat), 2 ^ n / 3 ^ j % 3 ≤ 1)) (List.range' 0 9565940)).length
+'LocalBounds.theorem_one_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.ordinary_corollary_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.all_digits_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalBounds.censuses_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS verified long roots [0,81), 6561 blocks
+Thu Dec 17 13:06:27 UTC 2026
+status=0

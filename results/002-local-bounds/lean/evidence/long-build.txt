@@ -1,0 +1,223 @@
+Kernel builds for the long search
+
+Selected log lines from the local runs. Times are UTC and elapsed seconds
+are relative to each run. The runs overlapped. Each root comprises
+one input proof, 81 block proofs and a closing theorem. The final audit
+makes a fresh join of all 81 roots. These logs record progress. To
+reproduce the mathematical evidence, generate the proofs from source
+with the commands in kernel/README.md and run kernel/wide/check.py.
+
+The initial root-0 process was intentionally interrupted to redistribute
+jobs. Its replacement resumed from local source and object digests.
+The first run had printed 34 progress lines at interruption. The resumed
+run found 38 completed items on disk, including its input proof.
+The runs for roots 0 to 5 use the original batch function. Roots 6 to 80
+use the equivalent specialization in Quick.lean.
+
+The excerpts retain all final root records, SHA-256 input keys, range
+joins and exit statuses. Repetitive intermediate counts and the traceback
+of the scheduling interruption are omitted.
+
+Initial run, later resumed
+Wed Dec 16 15:58:33 UTC 2026
+Search inputs SHA-256 aa6da20061827b4dab071edfcd15f28fd9266df94836a4416e549e655a9f1e6a
+Root 0 input and blocks 34/82, elapsed 1003.9s
+KeyboardInterrupt
+Wed Dec 16 16:17:21 UTC 2026
+status=130
+
+Range [0,1)
+Wed Dec 16 16:17:32 UTC 2026
+Search inputs SHA-256 aa6da20061827b4dab071edfcd15f28fd9266df94836a4416e549e655a9f1e6a
+Prepared 1024 mask constants, elapsed 5.0s
+Root 0 input and blocks 38/82, elapsed 5.4s
+Root 0 input and blocks 82/82, elapsed 6099.1s
+Root 0 complete, elapsed 6137.9s
+Kernel completed roots [0, 1), elapsed 6139.3s
+Wed Dec 16 17:59:51 UTC 2026
+status=0
+
+Range [1,4)
+Wed Dec 16 16:16:05 UTC 2026
+Search inputs SHA-256 aa6da20061827b4dab071edfcd15f28fd9266df94836a4416e549e655a9f1e6a
+Prepared 1024 mask constants, elapsed 4.4s
+Root 1 input and blocks 82/82, elapsed 3733.2s
+Root 1 complete, elapsed 3773.9s
+Root 2 input and blocks 82/82, elapsed 7250.2s
+Root 2 complete, elapsed 7282.1s
+Root 3 input and blocks 82/82, elapsed 10301.4s
+Root 3 complete, elapsed 10333.7s
+Kernel completed roots [1, 4), elapsed 10335.2s
+Wed Dec 16 19:08:20 UTC 2026
+status=0
+
+Range [4,6)
+Wed Dec 16 16:10:44 UTC 2026
+Search inputs SHA-256 aa6da20061827b4dab071edfcd15f28fd9266df94836a4416e549e655a9f1e6a
+Prepared 1024 mask constants, elapsed 4.4s
+Root 4 input and blocks 82/82, elapsed 3354.1s
+Root 4 complete, elapsed 3386.9s
+Root 5 input and blocks 82/82, elapsed 6616.6s
+Root 5 complete, elapsed 6645.3s
+Kernel completed roots [4, 6), elapsed 6647.1s
+Wed Dec 16 18:01:32 UTC 2026
+status=0
+
+Range [6,81)
+Wed Dec 16 16:49:15 UTC 2026
+Search inputs SHA-256 aa6da20061827b4dab071edfcd15f28fd9266df94836a4416e549e655a9f1e6a
+Specialized batch inputs SHA-256 685236b81fb9473cfaaf045e137ffb769e0c4c214de7d7048d26585a7bac7518
+Prepared 1024 mask constants, elapsed 6.7s
+Root 6 input and blocks 82/82, elapsed 5837.3s
+Root 6 complete, elapsed 5869.9s
+Root 7 input and blocks 82/82, elapsed 7460.7s
+Root 7 complete, elapsed 7493.5s
+Root 8 input and blocks 82/82, elapsed 8645.4s
+Root 8 complete, elapsed 8678.3s
+Root 9 input and blocks 82/82, elapsed 9556.8s
+Root 9 complete, elapsed 9589.1s
+Root 10 input and blocks 82/82, elapsed 10410.6s
+Root 10 complete, elapsed 10443.0s
+Root 11 input and blocks 82/82, elapsed 11290.0s
+Root 11 complete, elapsed 11322.0s
+Root 12 input and blocks 82/82, elapsed 12118.6s
+Root 12 complete, elapsed 12150.3s
+Root 13 input and blocks 82/82, elapsed 13021.0s
+Root 13 complete, elapsed 13053.6s
+Root 14 input and blocks 82/82, elapsed 13855.3s
+Root 14 complete, elapsed 13887.2s
+Root 15 input and blocks 82/82, elapsed 14777.2s
+Root 15 complete, elapsed 14810.1s
+Root 16 input and blocks 82/82, elapsed 15680.0s
+Root 16 complete, elapsed 15712.1s
+Root 17 input and blocks 82/82, elapsed 16584.0s
+Root 17 complete, elapsed 16617.0s
+Root 18 input and blocks 82/82, elapsed 17423.5s
+Root 18 complete, elapsed 17455.6s
+Root 19 input and blocks 82/82, elapsed 18323.9s
+Root 19 complete, elapsed 18357.0s
+Root 20 input and blocks 82/82, elapsed 19234.5s
+Root 20 complete, elapsed 19267.0s
+Root 21 input and blocks 82/82, elapsed 20070.9s
+Root 21 complete, elapsed 20102.8s
+Root 22 input and blocks 82/82, elapsed 20896.2s
+Root 22 complete, elapsed 20928.1s
+Root 23 input and blocks 82/82, elapsed 21797.6s
+Root 23 complete, elapsed 21832.1s
+Root 24 input and blocks 82/82, elapsed 22701.7s
+Root 24 complete, elapsed 22733.9s
+Root 25 input and blocks 82/82, elapsed 23582.9s
+Root 25 complete, elapsed 23614.9s
+Root 26 input and blocks 82/82, elapsed 24507.1s
+Root 26 complete, elapsed 24539.8s
+Root 27 input and blocks 82/82, elapsed 25333.9s
+Root 27 complete, elapsed 25366.6s
+Root 28 input and blocks 82/82, elapsed 26175.9s
+Root 28 complete, elapsed 26207.7s
+Root 29 input and blocks 82/82, elapsed 27057.4s
+Root 29 complete, elapsed 27089.6s
+Root 30 input and blocks 82/82, elapsed 27918.6s
+Root 30 complete, elapsed 27950.8s
+Root 31 input and blocks 82/82, elapsed 28795.5s
+Root 31 complete, elapsed 28829.3s
+Root 32 input and blocks 82/82, elapsed 29708.4s
+Root 32 complete, elapsed 29741.7s
+Root 33 input and blocks 82/82, elapsed 30627.2s
+Root 33 complete, elapsed 30659.6s
+Root 34 input and blocks 82/82, elapsed 31478.7s
+Root 34 complete, elapsed 31511.5s
+Root 35 input and blocks 82/82, elapsed 32389.7s
+Root 35 complete, elapsed 32422.7s
+Root 36 input and blocks 82/82, elapsed 33255.8s
+Root 36 complete, elapsed 33288.2s
+Root 37 input and blocks 82/82, elapsed 34064.6s
+Root 37 complete, elapsed 34096.2s
+Root 38 input and blocks 82/82, elapsed 34891.6s
+Root 38 complete, elapsed 34923.5s
+Root 39 input and blocks 82/82, elapsed 35773.6s
+Root 39 complete, elapsed 35805.7s
+Root 40 input and blocks 82/82, elapsed 36625.8s
+Root 40 complete, elapsed 36657.9s
+Root 41 input and blocks 82/82, elapsed 37517.4s
+Root 41 complete, elapsed 37550.3s
+Root 42 input and blocks 82/82, elapsed 38398.3s
+Root 42 complete, elapsed 38430.7s
+Root 43 input and blocks 82/82, elapsed 39260.6s
+Root 43 complete, elapsed 39293.1s
+Root 44 input and blocks 82/82, elapsed 40127.6s
+Root 44 complete, elapsed 40160.0s
+Root 45 input and blocks 82/82, elapsed 41047.9s
+Root 45 complete, elapsed 41080.2s
+Root 46 input and blocks 82/82, elapsed 41859.9s
+Root 46 complete, elapsed 41891.6s
+Root 47 input and blocks 82/82, elapsed 42728.1s
+Root 47 complete, elapsed 42760.0s
+Root 48 input and blocks 82/82, elapsed 43643.4s
+Root 48 complete, elapsed 43676.4s
+Root 49 input and blocks 82/82, elapsed 44518.1s
+Root 49 complete, elapsed 44550.2s
+Root 50 input and blocks 82/82, elapsed 45405.9s
+Root 50 complete, elapsed 45438.3s
+Root 51 input and blocks 82/82, elapsed 46307.2s
+Root 51 complete, elapsed 46339.9s
+Root 52 input and blocks 82/82, elapsed 47220.3s
+Root 52 complete, elapsed 47252.5s
+Root 53 input and blocks 82/82, elapsed 48081.3s
+Root 53 complete, elapsed 48113.5s
+Root 54 input and blocks 82/82, elapsed 49016.2s
+Root 54 complete, elapsed 49048.5s
+Root 55 input and blocks 82/82, elapsed 49831.8s
+Root 55 complete, elapsed 49863.2s
+Root 56 input and blocks 82/82, elapsed 50698.7s
+Root 56 complete, elapsed 50731.2s
+Root 57 input and blocks 82/82, elapsed 51568.9s
+Root 57 complete, elapsed 51601.6s
+Root 58 input and blocks 82/82, elapsed 52495.2s
+Root 58 complete, elapsed 52527.7s
+Root 59 input and blocks 82/82, elapsed 53351.1s
+Root 59 complete, elapsed 53383.7s
+Root 60 input and blocks 82/82, elapsed 54294.3s
+Root 60 complete, elapsed 54327.1s
+Root 61 input and blocks 82/82, elapsed 55194.7s
+Root 61 complete, elapsed 55226.8s
+Root 62 input and blocks 82/82, elapsed 56016.3s
+Root 62 complete, elapsed 56048.2s
+Root 63 input and blocks 82/82, elapsed 56889.1s
+Root 63 complete, elapsed 56921.3s
+Root 64 input and blocks 82/82, elapsed 57751.1s
+Root 64 complete, elapsed 57783.2s
+Root 65 input and blocks 82/82, elapsed 58608.0s
+Root 65 complete, elapsed 58640.1s
+Root 66 input and blocks 82/82, elapsed 59466.2s
+Root 66 complete, elapsed 59498.5s
+Root 67 input and blocks 82/82, elapsed 60360.8s
+Root 67 complete, elapsed 60393.5s
+Root 68 input and blocks 82/82, elapsed 61274.0s
+Root 68 complete, elapsed 61308.8s
+Root 69 input and blocks 82/82, elapsed 62199.5s
+Root 69 complete, elapsed 62233.0s
+Root 70 input and blocks 82/82, elapsed 63085.7s
+Root 70 complete, elapsed 63118.3s
+Root 71 input and blocks 82/82, elapsed 63949.2s
+Root 71 complete, elapsed 63982.0s
+Root 72 input and blocks 82/82, elapsed 64923.0s
+Root 72 complete, elapsed 64956.4s
+Root 73 input and blocks 82/82, elapsed 65832.7s
+Root 73 complete, elapsed 65865.3s
+Root 74 input and blocks 82/82, elapsed 66724.0s
+Root 74 complete, elapsed 66756.6s
+Root 75 input and blocks 82/82, elapsed 67604.0s
+Root 75 complete, elapsed 67635.9s
+Root 76 input and blocks 82/82, elapsed 68532.0s
+Root 76 complete, elapsed 68565.1s
+Root 77 input and blocks 82/82, elapsed 69359.9s
+Root 77 complete, elapsed 69391.7s
+Root 78 input and blocks 82/82, elapsed 70320.2s
+Root 78 complete, elapsed 70353.1s
+Root 79 input and blocks 82/82, elapsed 71141.6s
+Root 79 complete, elapsed 71173.8s
+Root 80 input and blocks 82/82, elapsed 72047.7s
+Root 80 complete, elapsed 72070.1s
+Kernel completed roots [6, 81), elapsed 72116.3s
+Thu Dec 17 12:51:11 UTC 2026
+status=0

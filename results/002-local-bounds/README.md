@@ -38,9 +38,9 @@ for i in offsets:
 
 The next digits are 1, 0, 2, 1, 2. Proving that **every** group of five fails at width 63 takes the exhaustive argument below.
 
-### Lean verification added after the paper
+### Lean verification added on 17 December 2026
 
-The [Lean supplement](lean/README.md) proves the [first two rows](lean/kernel/VerifiedShort.lean), including 250,001 and 250,002 exponents. The [combined audit](lean/evidence/long-prefix-audit.txt) covers 3 of 81 long roots and states exactly what remains. Both searches passed a [compiled Lean replay](lean/evidence/compiled-coverage.txt). The kernel also checked the common lifts, all five ordinary witnesses and nine boundary cases. The manuscript and original numerical certificates are preserved as submitted.
+The [Lean supplement](lean/README.md) proves **all four rows** of Theorem 1, their stated sharpness and the ordinary-power corollary. The [final file](lean/kernel/VerifiedWide.lean#L76-L116) gives the statements both in the paper’s terminology and directly in terms of digits, lists and natural numbers. The [full audit](lean/evidence/full-audit.txt) covers all 2,187 short and 81 long roots. No search hypotheses remain in these theorems. The kernel also checked the common lifts, all five ordinary witnesses and nine boundary cases. The manuscript and original numerical certificates are preserved as submitted.
 
 ### Check the result offline
 

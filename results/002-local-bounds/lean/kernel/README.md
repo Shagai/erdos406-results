@@ -2,7 +2,13 @@
 
 [Published verification status](../README.md) · [Original search](../LocalBounds/Engine.lean) · [Combined statements](Conclusions.lean)
 
-Run the commands below from the **`lean/` directory** of a fresh checkout. Use the pinned Lean toolchain, Python 3.10 or newer and, for the long proof, a C++17 compiler. No package downloads are needed after installing the toolchain. These computations can run for hours or days. Allow several GiB of memory per active Lean process. The combined long proof needs tens of GiB of disk and memory. The temporary files stay in `.lake/`.
+Run the commands below from the **`lean/` directory** of a fresh checkout. Use the pinned Lean toolchain, Python 3.10 or newer and, for the long proof, a C++17 compiler. No package downloads are needed after installing the toolchain. These computations can run for hours or days. The generated modules stay in `.lake/`. The public repository includes the generators, mathematical proofs, input data and audit records. It omits the large generated modules and local caches.
+
+### Resource use in the recorded run
+
+The long calculation used up to ten concurrent Lean jobs and took about 21 hours from the first block run to the last join. The proof builds overlapped. Their durations do not add to elapsed time. The [log](../evidence/long-build.txt) identifies the resumed job. The long proof directory occupied about 45 GiB, including 17 GiB of generated source. Allow extra space for the other searches and the build.
+
+The final audit took about 15 minutes on this machine and its largest process used about 30 GiB of resident memory. Lowering `--jobs` reduces peak memory during block generation. The final join still imports the complete proof. For a smaller check, try a single root.
 
 ## Rebuild
 
@@ -40,7 +46,7 @@ python3 -B kernel/wide/check.py
 
 One can instead run `python3 -B kernel/wide/run.py --jobs 3 --rebuild` for the specialization throughout. This changes the source digests for the first six roots. [Quick.batch_eq](wide/Quick.lean) proves equality on every input. Both paths use Lean's kernel.
 
-[wide/check.py](wide/check.py) rebuilds the range join from all individual root modules. For a prefix shorter than 81, add `--with-short` to combine it with the short theorem and show the precise remaining range. Only the whole interval `[0,81)` can build [VerifiedWide.lean](VerifiedWide.lean). The [status page](../README.md) distinguishes the available proofs from build targets.
+[wide/check.py](wide/check.py) rebuilds the range join from all individual root modules. For a prefix shorter than 81, add `--with-short` to combine it with the short theorem and show the precise remaining range. Only the whole interval `[0,81)` can build [VerifiedWide.lean](VerifiedWide.lean). The [full audit](../evidence/full-audit.txt) checks all 6,561 blocks, compares the sources and objects for 13 shared modules, and prints the final conclusions and their transitive axioms.
 
 ### Resuming and checking integrity
 
@@ -59,4 +65,4 @@ Use the build cache only for work you generated yourself. An `.ok` file records 
 
 The [Python](middle.py) and [C++](wide/codes.cpp) programs propose numbers. [Literal.lean](wide/Literal.lean) constructs ordinary Lean data from those numbers. The kernel checks the equalities and proof terms. There is no assumption that either generator, the original C++ searches or the compiled Lean replay returned the correct answer.
 
-[Adversarial tests](wide/Tests.lean) exercise an inclusive boundary, a reversed tie, a group wholly in the second period, incorrect or absent sparse indices, a missing fallback, altered masks, a wrong carry and an omitted input row.
+[Adversarial tests](wide/Tests.lean) exercise an inclusive boundary, a reversed tie, a group wholly in the second period, incorrect or absent sparse indices, a missing fallback, altered masks, a wrong carry and an omitted input row. [MidTests.lean](wide/MidTests.lean) and [LongTest.lean](wide/LongTest.lean) each check a real batch of 27 hints and reject a replacement of all 27 by zero.

@@ -165,8 +165,11 @@ def main():
     lines += ['#check LocalBounds.'+r for r in checks]
     # The project-wide Lean command above visits every imported declaration.
     # Also traverse the named mathematical conclusions individually.
-    ax = (['theorem_one_explicit', 'ordinary_corollary_explicit', 'all_digits_verified',
-           'censuses_verified', 'theorem_one_explicit', 'ordinary_corollary_explicit'] if full else [checks[0]]+([checks[-1]] if combine else []))
+    if full:
+        ax = ['theorem_one_explicit', 'ordinary_corollary_explicit',
+              'all_digits_verified', 'censuses_verified']
+    else:
+        ax = [checks[0]] + ([checks[-1]] if combine else [])
     lines += ['#print axioms LocalBounds.'+r for r in ax]
     audit.write_text('\n'.join(lines)+'\n',encoding='utf8')
     compile_src(audit)

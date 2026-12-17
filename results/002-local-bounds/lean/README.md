@@ -2,22 +2,22 @@
 
 [Paper](../paper.pdf) · [Search proofs](kernel/README.md) · [Axiom audit](Audit.lean) · [Compiled replay](evidence/compiled-coverage.txt)
 
-**The first two rows of Theorem 1 have kernel proofs.** The [short search](kernel/VerifiedShort.lean) covers all 2,187 roots. For the two longest rows the [combined audit](evidence/long-prefix-audit.txt) proves roots 0 through 2 and leaves the explicit hypothesis `Wide.Roots 3 78`. The remaining interval in this proof is `[3,81)`. A separate [range audit](evidence/long-prefix-audit.txt) also checked roots 4, 5 and 6, including the specialized reduction. The [final assembly file](kernel/VerifiedWide.lean) is a build target for the complete interval. It has yet to be checked on all 81 roots.
+**All four rows of Theorem 1 and its corollary have kernel proofs.** The [final theorems](kernel/VerifiedWide.lean) have no search hypotheses. Start with [`theorem_one_explicit`](kernel/VerifiedWide.lean#L76) and [`ordinary_corollary_explicit`](kernel/VerifiedWide.lean#L107) to see the interval, digits and quantifiers written with natural numbers, functions and lists. The [full audit](evidence/full-audit.txt#L257-L336) covers 9,619 modules and 5,952,424 declarations, including generated proof steps. The final lines give the statements and their transitive axioms.
 
 | Window lengths | Digits tested | Sharp maximum | Kernel coverage |
 |---|---|---|---|
 | 50,001 and 50,002 | 63 | 3 | [First proof](kernel/VerifiedSmall.lean) and [joint proof](kernel/VerifiedShort.lean) |
 | 250,001 and 250,002 | 85 | 3 | [Joint proof](kernel/VerifiedShort.lean) |
-| 9,565,939 and 9,565,940 | 57–62 | 5 | [3 of 81 roots in the combined proof](evidence/long-prefix-audit.txt) |
-| 9,565,939 and 9,565,940 | 63–101 | 4 | [3 of 81 roots in the combined proof](evidence/long-prefix-audit.txt) |
+| 9,565,939 and 9,565,940 | 57–62 | 5 | [Complete](kernel/VerifiedWide.lean) |
+| 9,565,939 and 9,565,940 | 63–101 | 4 | [Complete](kernel/VerifiedWide.lean) |
 
-The table concerns a finite number of digits. For the **entire** ordinary ternary expansion the maximum is three in a window of 250,002 exponents. In a window of 9,565,940 the [paper](../paper.tex) places it between three and four. The second upper bound still requires the remaining long roots. Finiteness in Erdős problem 406 remains open.
+The table concerns a finite number of digits. For the **entire** ordinary ternary expansion the maximum is three in a window of 250,002 exponents. In a window of 9,565,940 the [paper](../paper.tex) places it between three and four. Lean proves both statements. Finiteness in Erdős problem 406 remains open.
 
 ## What the statements mean
 
 - [Windows.lean](LocalBounds/Windows.lean) counts actual exponents in $[a,a+W)$. The theorem `mem_hits_digits` tests digit $j$ of $u2^n$ for every $j<L$. Half-offsets include $B$, so both $W=2B+1$ and $W=2B+2$ are covered.
 - [Multipliers.lean](LocalBounds/Multipliers.lean) represents 3-adic integers by coherent least residues. The lemmas `order_exists`, `order_unique` and `mem_passing` justify stripping exactly the initial zeroes. [Consequences.lean](Manuscript/Consequences.lean) covers all-digit upper bounds and ordinary realizations of the nine terminal configurations.
-- [Results.lean](LocalBounds/Results.lean) defines `Sharp W L c`. It gives an upper bound for every start and every normalized nonzero 3-adic multiplier, with equality for ordinary powers arbitrarily far out. Its generic `theorem_one` has two explicit computation hypotheses. The [kernel route](kernel/README.md) can instead establish coverage directly, without proving a particular implementation's Boolean result.
+- [Results.lean](LocalBounds/Results.lean) defines `Sharp W L c`. It gives an upper bound for every start and every normalized nonzero 3-adic multiplier, with equality for ordinary powers arbitrarily far out. Its generic `theorem_one` has two explicit computation hypotheses, `ShortOK` and `LongOK`. The [kernel proof](kernel/README.md) establishes the required mathematical coverage directly. The final theorems use neither Boolean premise.
 - [Witnesses.lean](LocalBounds/Witnesses.lean) proves the five ordinary examples. The theorems `minimal_small`, `minimal_short` and `minimal_long` rule out every smaller width for the three caps of 3, 3 and 4 respectively. No minimality is claimed for the cap of 5.
 
 ## Reproduce the checks
@@ -35,12 +35,13 @@ These commands build the shared mathematics, check the numerical inputs against 
 [**Build and audit the search proofs**](kernel/README.md) for the exhaustive computations up to width 57. Axiom reports and proof coverage answer different questions. A theorem can have a clean axiom list and still have an unproved hypothesis.
 
 - [Shared proof and fresh kernel replay](evidence/core-audit.txt)
+- [Clean rebuild from the public repository](evidence/public-replay.txt)
 - [First window](evidence/small-audit.txt)
 - [Both shorter windows](evidence/short-audit.txt)
 - [Long search inputs](evidence/long-input-audit.txt)
-- [Long roots 0 through 2 and exact remaining hypothesis](evidence/long-prefix-audit.txt)
+- [Long search build log](evidence/long-build.txt) and [complete proof and axiom audit](evidence/full-audit.txt)
 
-Each audit traverses all declarations in the imported project modules and rejects project axioms and any transitive axiom outside `propext`, `Classical.choice` and `Quot.sound`. The printed theorem types show which premises remain. Verification took place locally.
+Each audit traverses all declarations in the imported project modules and rejects project axioms and any transitive axiom outside `propext`, `Classical.choice` and `Quot.sound`. The printed theorem types display their premises. Earlier audit files show intermediate statements with open hypotheses. The [final audit](evidence/full-audit.txt) supersedes the [intermediate prefix check](evidence/long-prefix-audit.txt). Verification took place locally.
 
 ### Paper tables and saved transcripts
 
