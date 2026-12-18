@@ -1,0 +1,64 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checking Ternary.ScalePackingBasic
+Checking Ternary.Word
+Checking Ternary.Cuts
+Checking Ternary.Strips
+Checking Ternary.Blocks
+Checking Ternary.Local
+Checking Ternary.Prefix
+Checking Ternary.Distances
+Checking Ternary.Constants
+Checking Ternary.Forms
+Checking Ternary.Gap
+Checking Ternary.Weighted.Budget
+Checking Ternary.Adaptive.Thinning
+Checking Ternary.Adaptive.Trials
+Checking Ternary.Weighted.Color
+Checking Ternary.Weighted.Partition
+Checking Ternary.Weighted.Packing
+Checking Ternary.Adaptive.Bands
+Checking Ternary.Weighted.Moment
+Checking Ternary.Weighted.Schedule
+Checking Ternary.Weighted.Ratios
+Checking Ternary.Weighted.Reset
+Checking Ternary.Weighted.Step
+Checking Ternary.Growth
+Checking Ternary.Scales
+Checking Ternary.Sizes
+Checking Ternary.Long
+Checking Ternary.Weighted.Tenth
+Checking Ternary.Main
+Checking Ternary.Signed.Word
+Checking Ternary.Signed.Balanced
+Checking Ternary.Signed.Normalize
+Checking Ternary.Signed.Prefix
+Checking Ternary.Signed.Gap
+Checking Ternary.Signed.Cuts
+Checking Ternary.Signed.Blocks
+Checking Ternary.Signed.Long
+Checking Ternary.Signed.Scales
+Checking Ternary.Weighted.Integer
+Checking Ternary.Signed.Orbit
+Checking Ternary.Signed.Main
+Checking Ternary.Asymptotic
+Checking Ternary.Changes
+Checking Ternary.Shifted
+Checking Ternary.Runs
+Checking Ternary
+Checking Contracts
+Checking Audit
+CLOSURE 84441 kernel inputs 84438 axioms [Classical.choice, Quot.sound, propext] primitives [Quot, Quot.ind, Quot.lift, Quot.mk]
+VERIFIED 84441 constants at trust 0, matching exact types, levels, kinds and bodies
+PASS 769 safe declarations in 47 modules
+PASS 20 independent statement probes and printed axiom reports
+PASS rejected all 14 altered statements by type mismatch
+Export 15725579 lines, SHA-256 e376ecd48497e449e70c4a25476e7124dca59491f4dc7ae18f56ee1e11eafbdb
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 85340 declarations with no errors
+PASS nanoda_bin 0.4.17 on 20 statement proofs and both failure controls
+PASS exact charges, constants, 1024 positive tiers, 114814 signed inputs, 20475 clean-word shift tests and 1025 ordinary powers

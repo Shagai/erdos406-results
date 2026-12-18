@@ -1,0 +1,37 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker": "nanoda_bin 0.4.17",
+  "export_format": "3.1.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "proof_roots": [
+    "TenthProbes.asymptotic",
+    "TenthProbes.count",
+    "TenthProbes.cover",
+    "TenthProbes.edges",
+    "TenthProbes.finite",
+    "TenthProbes.minimum_ok",
+    "TenthProbes.positive",
+    "TenthProbes.runs_count",
+    "TenthProbes.runs_limit",
+    "TenthProbes.runs_series",
+    "TenthProbes.separated",
+    "TenthProbes.series",
+    "TenthProbes.shift_cover",
+    "TenthProbes.shift_series",
+    "TenthProbes.signed_count",
+    "TenthProbes.signed_cover",
+    "TenthProbes.signed_limit",
+    "TenthProbes.signed_series",
+    "TenthProbes.signed_width",
+    "TenthProbes.variable_shift"
+  ],
+  "rejected_controls": [
+    "type_as_proof",
+    "empty_axiom_allowlist"
+  ],
+  "result": "pass"
+}

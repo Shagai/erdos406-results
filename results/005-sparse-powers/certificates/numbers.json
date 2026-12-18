@@ -1,0 +1,43 @@
+{
+  "arithmetic": {
+    "c0_using_log3_le_1_2": "134/5",
+    "cn_using_e_lt_3": "955514880",
+    "coefficient": 260000000000,
+    "shell_factor": 274877906944
+  },
+  "charges": {
+    "head": "35475945050999937896940903991762418685807227328010183/35936318634813588659440630888014113479633920000000000",
+    "margin_to_99_percent": "29137760195887698586439325595525432071085631989817/35936318634813588659440630888014113479633920000000000",
+    "sampled_positive_tiers": 1024,
+    "tail_budget": "1/500",
+    "upper": "35547817688269565074259785253538446912766495168010183/35936318634813588659440630888014113479633920000000000"
+  },
+  "normalized_inputs": {
+    "1": {
+      "cancellations_to_zero": 397,
+      "repeated_position": 67053,
+      "tested": 91389
+    },
+    "2": {
+      "cancellations_to_zero": 79,
+      "repeated_position": 12375,
+      "tested": 23425
+    }
+  },
+  "ordinary_exponents_inclusive": [
+    0,
+    1024
+  ],
+  "sample_sha256": "3aba21894a6f69cc0c4501e1164ca1fb3228cb10e363b752716b83d8dd0da748",
+  "shift_controls": {
+    "clean_words": 4095,
+    "shift_tests": 20475,
+    "shifts": [
+      1,
+      2,
+      3,
+      5,
+      13
+    ]
+  }
+}
