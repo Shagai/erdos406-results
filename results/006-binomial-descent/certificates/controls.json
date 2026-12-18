@@ -1,0 +1,125 @@
+{
+  "contracts": [
+    {
+      "statement": "VIProbes.grid",
+      "original": "1 ≤ m",
+      "replacement": "0 ≤ m",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    },
+    {
+      "statement": "VIProbes.grid",
+      "original": "m < 16384",
+      "replacement": "m ≤ 16384",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    },
+    {
+      "statement": "VIProbes.grid",
+      "original": "2^(n-14)",
+      "replacement": "2^(n-15)",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    },
+    {
+      "statement": "VIProbes.grid",
+      "original": "8 < n",
+      "replacement": "8 ≤ n",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    },
+    {
+      "statement": "VIProbes.grid",
+      "original": "3 ∣",
+      "replacement": "9 ∣",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    },
+    {
+      "statement": "VIProbes.binary",
+      "original": "≤ 14",
+      "replacement": "≤ 15",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    },
+    {
+      "statement": "VIProbes.descent",
+      "original": "2^(n-8)",
+      "replacement": "2^(n-6)",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    },
+    {
+      "statement": "VIProbes.coverage",
+      "original": "m ≤ 8192",
+      "replacement": "m ≤ 8193",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    },
+    {
+      "statement": "VIProbes.subsum",
+      "original": "T ⊂ S",
+      "replacement": "T ⊆ S",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    },
+    {
+      "statement": "VIProbes.subsum",
+      "original": "2^(n-14)",
+      "replacement": "2^(n-15)",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    },
+    {
+      "statement": "VIProbes.digits",
+      "original": "[0, 1]",
+      "replacement": "[0, 2]",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    },
+    {
+      "statement": "VIProbes.valuation",
+      "original": "j ≤ 2^n",
+      "replacement": "j ≤ 2^n+1",
+      "matched": "accepted",
+      "altered": "type mismatch"
+    }
+  ],
+  "records": [
+    {
+      "m": 1,
+      "original": ".up [1,10923,3641]",
+      "replacement": ".up [1,10923]",
+      "original_result": true,
+      "altered_result": false
+    },
+    {
+      "m": 39,
+      "original": ".down [39,117,273,351,741,819,975,1053,2145,2223,2379,2457,2847,2925,3081,3159,6357,6435,6591,6669,7059,7137,7293,7371,8463,8541,8697,8775,9165,9243,9399,9477]",
+      "replacement": ".down [39]",
+      "original_result": true,
+      "altered_result": false
+    },
+    {
+      "m": 4096,
+      "original": ".block ⟨4, 1, [], [(4096,0),(12288,1)]⟩",
+      "replacement": ".block ⟨4, 1, [], [(4096,1),(12288,1)]⟩",
+      "original_result": true,
+      "altered_result": false
+    },
+    {
+      "m": 64,
+      "original": ".block ⟨256, 1, [11328,11072,3776], [(64,0),(192,1),(448,3),(1216,9),(3648,28),(10944,85)]⟩",
+      "replacement": ".block ⟨255, 1, [11328,11072,3776], [(64,0),(192,1),(448,3),(1216,9),(3648,28),(10944,85)]⟩",
+      "original_result": true,
+      "altered_result": false
+    },
+    {
+      "m": 606,
+      "original": ".block ⟨2932837113856, 358012343, [4862,4226,5026,1810,12598,1142,11526,15122,650,4246,3842,82,12338,566,10950,458,4054,3650,422,12274,410,15014,2,3686,5006,4646,1414,1010,11394,4202,3798,1670,1266,826,11198], [(606,0),(1818,1),(4242,3),(12726,10),(5410,31),(15018,93),(12286,280),(4090,841),(11058,2523),(406,7570),(6,22710),(18,68131),(54,204394),(162,613183),(486,1839550),(246,5518650),(738,16555951),(2214,49667854),(5430,149003562),(15078,447010686),(12466,1341032059),(4630,4023096178),(12678,12069288534),(5266,36207865603),(14586,108623596809),(10990,325870790428),(202,977612371285)]⟩",
+      "replacement": ".block ⟨2932837113856, 1, [4862,4226,5026,1810,12598,1142,11526,15122,650,4246,3842,82,12338,566,10950,458,4054,3650,422,12274,410,15014,2,3686,5006,4646,1414,1010,11394,4202,3798,1670,1266,826,11198], [(606,0),(1818,1),(4242,3),(12726,10),(5410,31),(15018,93),(12286,280),(4090,841),(11058,2523),(406,7570),(6,22710),(18,68131),(54,204394),(162,613183),(486,1839550),(246,5518650),(738,16555951),(2214,49667854),(5430,149003562),(15078,447010686),(12466,1341032059),(4630,4023096178),(12678,12069288534),(5266,36207865603),(14586,108623596809),(10990,325870790428),(202,977612371285)]⟩",
+      "original_result": true,
+      "altered_result": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+input 30d75aabb08161723d32778b1196319a9741a0afb8885a7af5db308f4837fd28 generator 18c51de98f8394860de6de8a5ab33b358ee12e8403fe841d4f4af5da46630521
+block 64 reduced 1 256 positive length 6 value 256 odd 1 nonreturning 3
+block 192 reduced 3 256 positive length 6 value 256 odd 1 nonreturning 8
+block 256 reduced 1 64 positive length 6 value 256 odd 1 nonreturning 6
+block 576 reduced 9 256 positive length 6 value 256 odd 1 nonreturning 35
+block 606 reduced 303 8192 positive length 27 value 2932837113856 odd 358012343 nonreturning 35
+block 640 reduced 5 128 positive length 6 value 256 odd 1 nonreturning 4
+block 768 reduced 3 64 positive length 6 value 256 odd 1 nonreturning 8
+block 832 reduced 13 256 positive length 6 value 256 odd 1 nonreturning 44
+block 2089 reduced 2089 16384 positive length 16 value 16678912 odd 509 nonreturning 61
+block 2263 reduced 2263 16384 positive length 16 value 16678912 odd 509 nonreturning 292
+block 4096 reduced 1 4 positive length 2 value 4 odd 1 nonreturning 0
+block 5184 reduced 81 256 positive length 17 value 62975488 odd 122999 nonreturning 61
+verified 256 consecutive intervals, 255 joins [('block', 12), ('down', 3114), ('up', 5066)]
+rejected six corrupted records
+regenerated table byte-identical 253793 30d75aabb08161723d32778b1196319a9741a0afb8885a7af5db308f4837fd28

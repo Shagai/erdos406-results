@@ -1,0 +1,120 @@
+{
+  "prebuilt_toolchain": {
+    "lean": {
+      "version": "Lean (version 4.12.0, arm64-apple-darwin23.6.0, commit dc2533473114, Release)",
+      "local_executable_sha256": "5c1fe58db7d10b1cd0ddff1a1cbc49db2396fff9c6c983cc3b49f1c5c1ae241b"
+    },
+    "lake": {
+      "version": "Lake version 5.0.0-dc25334 (Lean version 4.12.0)",
+      "local_executable_sha256": "2bf146b34bee3d58dcb025d4a361218a8891585f4bd6fba2418c14202448c71b"
+    }
+  },
+  "lean_githash": "dc2533473114eb8656439ff2b9335209784aa640",
+  "host": "Darwin arm64",
+  "compiler_and_bundled_libraries_rebuilt": false,
+  "python": "3.14.6",
+  "manifest_sha256": "b730d60eb1a58e67bbc8a0ce4080b6a72ee18a9cd1587dbb261c3a9784e21077",
+  "dependency_sources": [
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "4756e0fc48acce0cc808df0ad149de5973240df6",
+      "tree": "161bb45454e293bf9945d982eeb8b69c66cfa7d6",
+      "git_archive_tar_sha256": "8d208c986055d6539d2f6b227dcf70828385aa0182155c0849bd910033ffd2d4"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "2c8ae451ce9ffc83554322b14437159c1a9703f9",
+      "tree": "5892d57f101cf38279cacae6ddbbc8a32ac4dbf1",
+      "git_archive_tar_sha256": "ed28445b6e236b024c36ea35c27d7b61627b90c6e19e05a563b495d6e99d0e15"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "28fa80508edc97d96ed6342c9a771a67189e0baa",
+      "tree": "cb1be04e8de9f1cd57dcf5a22bdb3c58d61fec24",
+      "git_archive_tar_sha256": "19fc7309c5fba0b9d3834c46383a942f6458dfe80d745bcb9cb4eec856c8caa2"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "eb08eee94098fe530ccd6d8751a86fe405473d4c",
+      "tree": "f56f6b5984b9244b0a014c34247146915569c8b1",
+      "git_archive_tar_sha256": "d84f58d616af790473cc6c578b263868b81f5c93391247d6781438b836f2a9a8"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "2cf1030dc2ae6b3632c84a09350b675ef3e347d0",
+      "tree": "c56e0d45e3ed1fae3c7cbf9d5de115840049c7bd",
+      "git_archive_tar_sha256": "ff9a7c69202116299ac13b721276e525ff8d95b75310245261d0bbf3ef8b4cde"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "e285a7ade149c551c17a4b24f127e1ef782e4bb1",
+      "tree": "8d95b8f393ae7dd4c755e757ceb55c864859ab56",
+      "git_archive_tar_sha256": "ee31ddc9bc5ac51a02f60099d10660d4c990f42a9697b91dbb22a73231ed8f8e"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "2ba60fa2c384a94735454db11a2d523612eaabff",
+      "tree": "affc2e87445a9bdda44ecc9057d0a451abe92dbf",
+      "git_archive_tar_sha256": "f36c49f4f28adf94a06c36c3f3075e1c43efe198072bc84b3ed8cd14aa596d23"
+    },
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "rev": "809c3fb3b5c8f5d7dace56e200b426187516535a",
+      "tree": "aae34ff5760b998d0d7693c30d67f7c9f9023105",
+      "git_archive_tar_sha256": "845bc7d3bfad561d89e7870c4934d3c85d9cf7c1e8d5dff8030c9f04a5a62241"
+    }
+  ],
+  "javascript": {
+    "animatedHtml.js": "8fae7654cd169cca8799fd54243df28cc66df5a6df6771ad8d5efb6ef4917669",
+    "cancellable.js": "1fe9ff8a19369576cdb91fb71926694294e8a70d492193b03a877bc8334062e8",
+    "exprPresentation.js": "e3b095f901294fa0b924970d89a725e36207619e5aa2a3c2d703700f84c55779",
+    "filterDetails.js": "31e446fef2dd4a6153c219ebf91b59947aa9811e0a6cd7ce03b403ba0a3769cb",
+    "goalTypePanel.js": "3b300870f43723535d020dc7c21c92b8d287ca3a519983bc23f81e9d767980b9",
+    "htmlDisplay.js": "b9b11badb977c137953d652942a16b4a6a4d4d1f0549af9664d5430ebf2a2645",
+    "htmlDisplayPanel.js": "7dbe9fa6a6ca34efba86eb9cc3f3156111e616591bddcd2a9190c37105f8b183",
+    "interactiveExpr.js": "2f90d386b9207893de70dc589d8bdd375ea063d4d4e4f88371a9949cfa2f540e",
+    "interactiveSvg.js": "29de79351db3cc2ccc36bfe73a2ed7698d87a5b1339d558787caacd7b39f13a8",
+    "makeEditLink.js": "ad9b49e146566a1552956e89525ff3784660da014027d06e9e5eda6df88ceb4d",
+    "ofRpcMethod.js": "0dfe44a337580532de92f3815e13870a9e4d1a8ebd4cd292392ca7b4fbebe83a",
+    "penroseCanvas.js": "517d7c2b0127601316ca12cff145fb6f2969db47278512fc2996d5ab14ded8d4",
+    "penroseDisplay.js": "95ddae503e088a5a0558655c8f3cfc489711d41222cfd4c0db06d19274b6317c",
+    "presentSelection.js": "33e31ae2fc78210134c5712033746f115b7298601de7cd1452c8e74121a4aa7d",
+    "rbTree.js": "256e797d07dcd4780f03e13187e3a1f56b3d69b35b3b955a3a281c6b4a7db006",
+    "recharts.js": "322af8d849e575c66cf82faf621a4b45c1ccab6a91572db9ca18748361940d0e",
+    "rubiks.js": "6a8b72dc91d8296f2c80ebaacf3a88c891c70c90bc81dbfa82f8c610b07d4141"
+  },
+  "rebuild": {
+    "entrypoint": "checks/source.py",
+    "imports": [
+      "import Mathlib.Data.Nat.Choose.Lucas",
+      "import Mathlib.Data.Nat.Digits",
+      "import Mathlib.Data.Nat.Factorization.Basic",
+      "import Mathlib.Tactic.Ring"
+    ],
+    "isolated_lakefile_sha256": "e0a363586d0f20f665740d417ca7d8fb8ce9fdaf4277aeb6a2c6c1f7710e5a3a",
+    "objects_before_build": 0,
+    "object_counts_by_root": {
+      "Aesop": 109,
+      "Batteries": 82,
+      "ImportGraph": 2,
+      "Imports": 1,
+      "LeanSearchClient": 4,
+      "Mathlib": 994,
+      "ProofWidgets": 7,
+      "Qq": 11
+    },
+    "objects_with_import_aggregator": 1210,
+    "threads": 4,
+    "wall_seconds": 729.67,
+    "finished_by_utc": "2026-12-18T10:38:25Z",
+    "exit": 0
+  }
+}

@@ -1,0 +1,57 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,left=66bp,right=66bp,top=77bp,bottom=73bp]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{newpxtext,newpxmath}
+\usepackage[scaled=.95]{inconsolata}
+\usepackage{booktabs,array,microtype,graphicx,xcolor,eso-pic}
+\usepackage[shortlabels]{enumitem}
+\definecolor{ink}{HTML}{142E39}
+\definecolor{teal}{HTML}{00695E}
+\definecolor{muted}{HTML}{506A72}
+\definecolor{rust}{HTML}{AD4327}
+\definecolor{pale}{HTML}{E5F2EF}
+\definecolor{rulecolor}{HTML}{B6CAC9}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal,pdfencoding=auto,psdextra]{hyperref}
+\hypersetup{pdfauthor={Jorge Camarero Vera (research direction and supervision)},pdflang={en}}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\pagestyle{empty}
+\AddToShipoutPictureBG{\AtPageLowerLeft{\includegraphics[page=\thepage,width=\paperwidth,height=\paperheight]{pages.pdf}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.8pt plus .35pt minus .3pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1em}
+\setlist{nosep,leftmargin=1.5em,itemsep=4pt}
+\raggedbottom
+\AtBeginDocument{\color{ink}\linespread{1.035}\selectfont}
+\newcommand{\titleblock}[1]{{\raggedright\fontsize{24}{26.8}\selectfont\bfseries #1\par}
+  \vspace{2pt}{\sffamily\small\textbf{Jorge Camarero Vera}\quad\textcolor{muted}{Research direction and supervision}\par}
+  {\sffamily\small\color{muted}AI-assisted research, writing and Lean formalization\par}\vspace{5pt}}
+\newcommand{\secpage}[2]{\clearpage\pdfbookmark[1]{#2}{page#1}%
+{\sffamily\color{teal}\bfseries\small #1\quad\textcolor{rulecolor}{\rule[2.5pt]{2em}{0.8pt}}\par}
+{\fontsize{20}{23}\selectfont\bfseries\raggedright #2\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\color{teal}\large #1\par}\nobreak}
+\newcommand{\topic}[1]{\textbf{#1}\enspace}
+\newcommand{\punch}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{9pt}%
+\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\minor}[1]{\par{\small\color{muted}#1\par}}
+\newcommand{\tagline}[1]{{\sffamily\bfseries\small\color{teal}#1}}
+\newcommand{\file}[1]{\texttt{\small #1}}
+\newcommand{\link}[2]{\href{#1}{\textsf{#2}}}
+\newcommand{\bib}[2]{\par\begingroup\hangindent=2.1em\hangafter=1\noindent\makebox[2.1em][l]{\tagline{[#1]}}#2\par\endgroup}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\card}[1]{\lvert#1\rvert}
+\newcommand{\fl}[1]{\lfloor #1\rfloor}
+\newcommand{\cl}[1]{\lceil #1\rceil}
+\newcommand{\tabhead}[1]{\textcolor{teal}{\sffamily\bfseries\small #1}}
+\newcommand{\linebreakproof}{\par\noindent\textcolor{teal}{\rule{\linewidth}{.5pt}}\par}

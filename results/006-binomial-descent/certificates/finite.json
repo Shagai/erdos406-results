@@ -1,0 +1,78 @@
+{
+  "direct_eight_digit_comparison": true,
+  "direct_words": 6561,
+  "digits": 27,
+  "lower_width": 13,
+  "upper_width": 14,
+  "numerators": 8192,
+  "low_totals_per_numerator": 8192,
+  "high_totals_per_numerator": 16384,
+  "low_tests": 67108864,
+  "low_inclusions": 77088,
+  "high_inclusion_tests": 2933952,
+  "positive_half_grid_pairs": 320737,
+  "positive_cases": {
+    "64": {
+      "least_positive_U": 256,
+      "choice_A": 1,
+      "positive_pairs": 413
+    },
+    "192": {
+      "least_positive_U": 256,
+      "choice_A": 3,
+      "positive_pairs": 413
+    },
+    "256": {
+      "least_positive_U": 256,
+      "choice_A": 4,
+      "positive_pairs": 413
+    },
+    "576": {
+      "least_positive_U": 256,
+      "choice_A": 9,
+      "positive_pairs": 413
+    },
+    "606": {
+      "least_positive_U": 2932837113856,
+      "choice_A": 108477739929,
+      "positive_pairs": 1
+    },
+    "640": {
+      "least_positive_U": 256,
+      "choice_A": 10,
+      "positive_pairs": 413
+    },
+    "768": {
+      "least_positive_U": 256,
+      "choice_A": 12,
+      "positive_pairs": 413
+    },
+    "832": {
+      "least_positive_U": 256,
+      "choice_A": 13,
+      "positive_pairs": 413
+    },
+    "2089": {
+      "least_positive_U": 16678912,
+      "choice_A": 2126602,
+      "positive_pairs": 12
+    },
+    "2263": {
+      "least_positive_U": 16678912,
+      "choice_A": 2303734,
+      "positive_pairs": 12
+    },
+    "4096": {
+      "least_positive_U": 4,
+      "choice_A": 1,
+      "positive_pairs": 317810
+    },
+    "5184": {
+      "least_positive_U": 62975488,
+      "choice_A": 19925838,
+      "positive_pairs": 11
+    }
+  },
+  "match_with_index": true,
+  "scope": "Finite test only, including every allowed total of up to 27 ternary digits"
+}

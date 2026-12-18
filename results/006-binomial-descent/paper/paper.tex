@@ -1,0 +1,252 @@
+\input{style}
+\hypersetup{pdftitle={Binomial descent for powers of two with ternary digits 0 and 1},
+  pdfsubject={A necessary condition for a least new exponent in Erdos problem 406}}
+\newcommand{\clean}{\mathcal C}
+\newcommand{\ord}{\nu_2}
+\newcommand{\bin}[2]{\binom{#1}{#2}}
+\begin{document}
+\pdfbookmark[1]{Statement and scope}{page1}
+\titleblock{Binomial descent for powers of two\\with ternary digits 0 and 1}
+
+Call a nonnegative integer \emph{clean} if every digit in its ordinary base-three expansion is 0 or 1. Write $\clean$ for the set of clean integers, including zero.
+Among $2^0,\ldots,2^8$, direct expansion gives precisely three clean powers, $1$, $4$ and $256$. Erd\H{o}s problem 406
+asks whether only finitely many exponents have this property [1].
+
+We prove a restriction on how the powers of three in a possible fourth
+example can be split. Its proof uses 8,192 finite certificates, each valid
+for words of arbitrary length.
+
+\punch{\textbf{Theorem 1.} Suppose $n$ is the least integer greater than $8$ for which
+$2^n\in\clean$. Then $n>16$ and
+\[
+     3\mid \bin{2^n}{m\,2^{n-14}}
+       \qquad (1\le m<16\,384).
+\]
+Thus all 16,383 interior entries at this spacing in row $2^n$ of
+Pascal's triangle vanish modulo three.}
+
+\sub{What this says about the ternary expansion}
+Write $2^n=\sum_{i\in S}3^i$ with $S$ a finite set of distinct positions.
+Under the hypotheses of Theorem 1, every nonempty proper subset $T$ of $S$ satisfies
+\[
+       2^{n-14}\nmid \sum_{i\in T}3^i.
+\]
+In other words, one cannot select exactly $m/16\,384$ of the total value for
+any interior numerator $m$. The empty set and the full set have to be
+excluded. The two endpoint binomial coefficients both equal one.
+
+\sub{The descent behind the theorem}
+If a tested coefficient survives modulo three, the proof produces a
+smaller clean power by dividing by $4$ or by $256$. The descent itself requires only $n\ge8$.
+For example, $256$ has ternary expansion $100111_3$. Selecting just the units digit gives
+$\binom{256}{1}\equiv1\pmod 3$. Dividing by $4$ gives $64=2101_3$,
+which contains a 2, whereas dividing by $256$ gives $1$. This illustrates
+why the second quotient matters and why the argument needs a lower
+bound on $n$ before invoking minimality.
+
+\minor{The result is conditional on a least new exponent. We do not show that
+a surviving coefficient must exist or that 14 is the largest possible cutoff.
+The finiteness question remains open.}
+
+\secpage{2}{From binomial coefficients to descent}
+For a positive integer $b$, let $\ord(b)$ be the exponent of 2 in $b$.
+All positions start at zero at the units digit. Leading zeros may be
+appended without affecting any condition.
+
+\sub{Two digit tests}
+\topic{Lemma 2.} For $N\in\clean$ and $0\le A\le N$, the coefficient
+$\binom NA$ is nonzero modulo three exactly when the ternary digits of
+$A$ select a subset of the ones of $N$. Its residue is then one.
+
+\emph{Proof.} Write $d_i$ and $x_i$ for the digits of $N$ and $A$.
+Lucas's theorem [2] gives $\binom NA\equiv\prod_i\binom{d_i}{x_i}\pmod3$.
+Each factor equals one when $x_i\le d_i$ and zero otherwise.\hfill$\square$
+
+For the subset claim on page 1, summing distinct powers of three
+introduces no carries. A nonempty proper subset gives a sum $A$ with
+$0<A<2^n$ and $\binom{2^n}{A}\equiv1\pmod3$. If $2^{n-14}\mid A$,
+then $A=m2^{n-14}$ for some $1\le m<2^{14}$, contradicting Theorem 1.
+Conversely, Lemma 2 turns any surviving entry in that range into
+such a subset.
+
+\topic{Lemma 3.} For $0<A\le 2^n$,
+\[
+   \ord\!\left(\binom{2^n}{A}\right)+\ord(A)=n.
+\]
+\emph{Proof.} In $A\binom{2^n}{A}=2^n\binom{2^n-1}{A-1}$, the last
+coefficient is odd by Lucas's theorem in base two. All $n$ low binary
+digits of $2^n-1$ equal one. Taking valuations gives the claim.\hfill$\square$
+
+\sub{An assertion without minimality}
+\topic{Theorem 4 (descent).} Suppose $n\ge8$, $N=2^n\in\clean$ and
+$0<A<N$. If $3\nmid\binom NA$ and $\ord(\binom NA)\le14$, then
+\[
+                  2^{n-2}\in\clean\quad\text{or}\quad 2^{n-8}\in\clean .
+\]
+\emph{Reduction.} Set $Q=2^{14}=16\,384$. By Lemma 3, the valuation
+condition is equivalent to $N\mid QA$. Thus $QA=mN$ for some integer
+$0<m<Q$. If $m>Q/2$, replace $A$ by $N-A$ and $m$ by $Q-m$.
+Binomial symmetry preserves the nonzero residue. We need only
+$1\le m\le8192$. Pages 3 and 4 prove that these cases force descent.
+
+For $n\ge14$ the grid and valuation descriptions agree directly.
+The coefficient at $A=m2^{n-14}$ has valuation $14-\ord(m)$.
+Thus the grid includes every interior entry of valuation at most 14,
+including all odd numerators at the boundary value 14.
+
+\sub{Deduction of Theorem 1}
+For $n=9,10,\ldots,16$, the least positions of a ternary 2 in $2^n$ are,
+in order, $0,1,0,2,0,2,0,1$. Hence a least new $n$ exceeds 16.
+Every $A=m2^{n-14}$ in the stated range is interior and satisfies $N\mid QA$.
+If its coefficient were nonzero modulo three, Theorem 4 would give a
+clean power with exponent at least $n-8>8$ and strictly below $n$.
+This contradicts minimality.\hfill$\square$
+
+\secpage{3}{A finite check for words of any length}
+Fix $1\le m\le8192$. Suppose $U$ is clean, $A$ selects some of its
+ones and $QA=mU$. We will use the same proof even for totals $U$ that
+are not powers of two.
+
+\sub{The state and its transitions}
+As the digits are removed from the right, reuse $U,A$ for the remaining
+integers. Start at $z=m$ and preserve
+\[
+          0<z<Q,\qquad z+2QA=m+2mU.                       \tag{1}
+\]
+Write $U=3U'+d$ and $A=3A'+x$. Substitution in (1) gives
+\[
+          3z'=z+2r,\qquad r=m(1-d)+Qx.
+\]
+The possible digit pairs give exactly three rules.
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\tabhead{Action} & \tabhead{Total $d$} & \tabhead{Choice $x$} & \tabhead{Value of $r$}\\
+\midrule
+Read a zero & 0 & 0 & $m$\\
+Skip an occupied place & 1 & 0 & 0\\
+Take an occupied place & 1 & 1 & $Q$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Equation (1) forces $z+2r$ to be divisible by three. It lies strictly
+between 0 and $3Q$, so $z'$ is an allowed state. The same equation holds
+for $(z',U',A')$. At the empty word $U'=A'=0$ it forces $z'=m$.
+Every finite solution therefore traces a path from $m$ back to $m$.
+
+\includegraphics[width=\linewidth]{walk.pdf}
+\minor{For $U=4=11_3$ and $A=1$, read the units digit first. The steps
+are $(4096+2Q)/3=12\,288$ and $12\,288/3=4096$.}
+
+\sub{Why the word length drops out}
+A certificate gives an assertion $P(z,U)$. It checks $P(m,0)$ and,
+for every allowed edge $z\to z'$ with total digit $d$, the implication
+$P(z',U')\Rightarrow P(z,3U'+d)$. Induction from the empty word proves
+$P(m,U)$ for the original total. The induction has no bound on the
+number of digits. Only the edge checks are finite.
+
+\secpage{4}{What the certificates prove}
+\topic{Lemma 5.} Let $1\le m\le8192$, let $A$ select ones of a clean
+integer $U$ and suppose $16\,384A=mU$. Then either $U=4V$ or $U=256V$
+for some $V\in\clean$, or an odd integer greater than one divides $U$.
+
+\sub{Certificates that rule out a positive return}
+For \textbf{5,066} numerators the certificate lists states containing $m$
+and closed under all forward edges. Within the list the only edge into
+$m$ is its zero loop. Reading any returning path backwards forces every
+edge to be that loop. For \textbf{3,114} numerators the list is closed
+under predecessors, and the only edge out of $m$ within the list is
+the zero loop. Read the path forwards instead. Both cases give $U=0$,
+which satisfies the lemma with $V=0$.
+
+\emph{Example.} At $m=1$ the forward list is $\{1,10\,923,3641\}$.
+Besides the zero loop at $1$, the only edges are $1\to10\,923$
+and $10\,923\to3641$. No edge leaves $3641$. This rules out the
+fraction $1/16\,384$ for every positive clean total.
+
+\sub{Certificates that allow a positive return}
+For each remaining numerator the certificate supplies a factor $F$,
+a forward-closed set of dead states excluding $m$, and pairs $(z,w)$
+including $(m,0)$. Every listed pair at $m$ has $w=0$. No returning
+path can enter the dead set. For every other possible step from a
+listed pair, there is a listed $(z',w')$ with
+\[
+                       3w'+d=w \quad\text{or}\quad 3w'+d=w+F .
+\]
+Inductively, for every such pair the remaining value has the form $U'=w'+FV'$ with $V'$
+clean. Thus $3U'+d=w+FV$ where $V=3V'$ or $3V'+1$ is clean.
+The empty word starts this induction with $w=V=0$. At the initial
+state, $U=FV$. The table groups all twelve numerators by factor.
+\begin{center}
+\begin{tabular}{@{}lrl@{}}
+\toprule
+\tabhead{Numerators $m$} & \tabhead{Factor $F$} & \tabhead{Conclusion}\\
+\midrule
+$4096$ & $4$ & Clean quotient\\
+$64,192,256,576,640,768,832$ & $256$ & Clean quotient\\
+$2089,2263$ & $16\,678\,912$ & $509\mid U$\\
+$5184$ & $62\,975\,488$ & $122\,999\mid U$\\
+$606$ & $2\,932\,837\,113\,856$ & $358\,012\,343\mid U$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The third alternative matters. For $m=606$, take $U=F$ from the last
+row and $A=108\,477\,739\,929$. The digits of $A$ select ones of $U$ and
+$QA=606U$, yet both $U/4$ and $U/256$ contain a 2.
+
+\topic{Completing the proof.} The 256 consecutive groups of 32 records
+cover $1\le m\le8192$, which proves Lemma 5. For $U=2^n$ the odd
+divisor is impossible. The two clean quotients are precisely those in
+Theorem 4.\hfill$\square$
+
+\secpage{5}{Verification and context}
+\sub{How to check the result}
+The standalone package includes the source, the generated table and
+a reproducible verifier. The following declarations in
+\file{lean/Contracts.lean} give the statements in ordinary notation.
+\begin{center}
+\begin{tabular}{@{}lp{.665\linewidth}@{}}
+\toprule
+\tabhead{Declaration} & \tabhead{Claim checked}\\
+\midrule
+\file{small}, \file{grid} & Both conclusions of Theorem 1, including $1\le m<16\,384$.\\
+\file{binary}, \file{divisible} & Vanishing for the valuation and divisibility conditions.\\
+\file{expansion}, \file{subsum} & Existence of a finite support and the restriction on every nonempty proper subset.\\
+\file{digits}, \file{selection} & The quotient test, the digit list and the binomial criterion in Lemma 2.\\
+\file{valuation}, \file{levels} & The valuation identity and its divisibility form.\\
+\file{descent}, \file{coverage} & Theorem 4 and the complete half-range in Lemma 5.\\
+\bottomrule
+\end{tabular}
+\end{center}
+Lean 4.12.0 checks the listed invariants by reduction. Their generator
+is outside the proof. A separate Python calculation enumerates reduced
+fractions using a signed carry, compares the states and checks the
+returning blocks by long division. The two calculations use different
+representations of the same arithmetic.
+
+The full verifier compiles the local sources in an empty build directory,
+checks transitive axioms and replays the proof dependencies at trust
+level zero. The allowed axioms are \file{propext}, \file{Classical.choice}
+and \file{Quot.sound}. See \file{VERIFICATION.md} for the precise commands
+and \file{certificates/RUN.md} for the recorded environment.
+
+\sub{Relation to earlier work}
+The classical test [3] concerns $\binom{2^{n+1}}{2^n}$, which is nonzero
+modulo three exactly when $2^n$ is clean. Saye [4] and Ullberg [5]
+exclude solutions through finite ranges. Ullberg also studies integers
+sharing the binary carries of a power of two at a fixed cut. Here the
+indices in row $2^n$ encode subsets of the ternary ones of $2^n$.
+The descent applies at arbitrary exponent size. We make no priority claim.
+
+\sub{References}
+\begingroup\small
+\bib{1}{\link{https://erdosproblemaday.com/problem/406}{Erd\H{o}s problem 406}, statement and
+\link{https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/406.lean}{Formal Conjectures formulation}.}
+\bib{2}{R. Me\v{s}trovi\'c, \link{https://arxiv.org/abs/1409.3820}{Lucas' theorem, its generalizations, extensions and applications}, \S2.1.}
+\bib{3}{J. C. Lagarias, \link{https://websites.umich.edu/lagarias/TALK-SLIDES/jmm-sanantonio-2015jan.pdf\#page=7}{A Totally Disconnected Thread}, Joint Mathematics Meetings, 2015, slide 6.}
+\bib{4}{R. I. Saye, \link{https://arxiv.org/abs/2202.13256}{On two conjectures concerning the ternary digits of powers of two}, 2022.}
+\bib{5}{P. Ullberg, \link{https://aixiv.online/abs/2612.01791}{Verified intervals and restrictions on exceptional exponents for powers of two in base three}, aiXiv 2612.01791, v4, 17 December 2026.}
+\endgroup
+
+\minor{Jorge Camarero Vera directed and supervised this work. AI systems developed the mathematics, Lean proofs, software and manuscript and ran the checks. No personal verification by Jorge or external review of this paper is claimed.}
+\end{document}
