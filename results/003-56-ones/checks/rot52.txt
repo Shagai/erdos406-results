@@ -1,0 +1,9 @@
+cap 52, n>=31, H=1062882, final period 1372407555178746823234680
+low13 4096 clean classes
+K72 tested 272097280 retained 30465
+K78 tested 688722255 single 10916 retained 682
+K54 tested 1062556 single 235456 retained 8916
+low19 tested 6499764 clean 570624 single 82136 retained 28923
+K108 tested 21894711 retained 0
+minimum among K108 tests 64 at 273385802915334028466088
+No class survives cap 52.

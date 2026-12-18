@@ -1,0 +1,273 @@
+% Standalone manuscript. See ../VERIFICATION.md for the build and audit.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=26mm,bottom=25mm,headheight=25pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}
+\usepackage[scale=0.94]{sourcesanspro}
+\usepackage[scaled=0.93]{inconsolata}
+\usepackage{microtype,booktabs,array,xcolor,fancyhdr,hyperref}
+\definecolor{Ink}{HTML}{182C3A}
+\definecolor{Sea}{HTML}{05665D}
+\definecolor{Mute}{HTML}{4F6269}
+\definecolor{Rule}{HTML}{ADCAC5}
+\definecolor{Wash}{HTML}{EDF6F4}
+\hypersetup{colorlinks=true,linkcolor=Sea,urlcolor=Sea,citecolor=Sea,
+ pdftitle={At least 56 ones in any further power of two omitting the ternary digit 2},
+ pdfauthor={Jorge Camarero Vera (research direction and supervision)},
+ pdfsubject={Erdos problem 406. Submission III. A partial result.}}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\urlstyle{same}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\small\color{Sea} ERD\H OS PROBLEM 406 \quad\textcolor{Rule}{/}\quad SUBMISSION III}
+\fancyhead[R]{\sffamily\small\color{Mute} Ordinary ternary digit sums}
+\fancyfoot[L]{\sffamily\small\color{Mute} 18 December 2026 \quad\textcolor{Rule}{/}\quad Jorge Camarero Vera}
+\fancyfoot[R]{\sffamily\small\bfseries\color{Sea}\thepage\enspace\textcolor{Rule}{/}\enspace\pageref*{last}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{Rule}\leaders\hrule height 0.5pt\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+\linespread{1.07}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 0.4pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\emergencystretch}{1em}
+\newcommand{\head}[2]{\par\pdfbookmark[1]{#2}{sec#1}%
+  {\sffamily\bfseries\fontsize{19}{22}\selectfont\color{Ink}{\color{Sea}#1}\quad #2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\large\color{Sea}#1\par}\nopagebreak}
+\newcommand{\key}[1]{\textcolor{Sea}{\sffamily\bfseries #1}}
+\newcommand{\panel}[1]{\par\vspace{3pt}\begingroup\setlength{\fboxsep}{10pt}%
+  \colorbox{Wash}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}#1\end{minipage}}\endgroup\par\vspace{2pt}}
+\newcommand{\Lean}[1]{\textcolor{Sea}{\texttt{#1}}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\remd}{\mathbin{\mathrm{mod}}}
+\newcommand{\s}{s_3}
+\newcommand{\Kcal}{\mathcal K}
+\newcommand{\refno}[1]{\hyperlink{r#1}{[#1]}}
+\newcommand{\refitem}[2]{\par\hangindent=2.3em\hangafter=1\hypertarget{r#1}{\makebox[2.3em][l]{\key{[#1]}}}#2\par}
+\begin{document}
+\color{Ink}
+\pdfbookmark[1]{Statement and scope}{start}
+{\sffamily\bfseries\fontsize{25}{28}\selectfont
+At least 56 ones in any further power\\
+of two omitting the ternary digit 2\par}
+\vspace{4pt}
+{\sffamily\large\bfseries Jorge Camarero Vera}\quad
+{\sffamily\color{Mute}Research direction and supervision}\par
+{\small\sffamily\color{Mute}December 2026 \quad\textcolor{Rule}{/}\quad AI contributions and verification details on page~\pageref{last}}
+\vspace{4pt}
+
+A power of two with no digit 2 in base three is a sum of distinct powers of three. The known examples are
+\[
+  2^0=1,\qquad 2^2=3+1,\qquad 2^8=3^5+3^2+3+1.
+\]
+How many summands would another example require? We give a lower bound by examining the low digits and comparing several reductions of the remaining integer. The computation ranges over exponent classes, so there is no upper cutoff on the exponent.
+
+For $x\in\N$ write $a_i(x)=\lfloor x/3^i\rfloor\remd 3$, with the units digit at $i=0$. Let $\s(x)=\sum_{i\ge0} a_i(x)$. Leading zeros do not change this sum. We call a block of digits \emph{clean} if it contains no 2.
+\panel{\key{Theorem 1.}\quad Let $n>8$ be an integer. If $a_i(2^n)\ne 2$ for $0\le i<19$, then
+\[
+                       \s(2^n)\ \ge\ 56.
+\]
+Digits beyond this prefix are unrestricted. Each occurrence of 2 there contributes two to the sum.}
+
+\key{Corollary 2.}\quad If $2^n$ is a sum of at most 55 distinct nonnegative integral powers of three, then $n\in\{0,2,8\}$. Equivalently, any further power of two whose ternary expansion omits 2 has at least 56 ones.
+
+\emph{Proof of the corollary.} In a sum of distinct powers each occupied position has digit 1. There are no carries. Theorem~1 handles $n>8$, and direct inspection gives the three examples for $0\le n\le8$. The displayed expansions also prove the converse. \hfill$\square$
+
+\sub{What changes}
+Dimitrov and Howe \refno{1}, Theorem~1.2, classified sums of at most 25 distinct powers of three. Corollary~2 extends that cutoff to 55. Their method also uses successive modular restrictions. Here the decisive comparison uses several periodic weightings of the \emph{same} tail.
+
+A reduction modulo $3^K-1$ identifies positions that are $K$ places apart. Carries can then hide some of the original digit sum. Different lengths hide different positions. By giving the positions unequal weights and cycling the starting point, we can use whichever length gives the best information at each step. The example on page~3 illustrates this gain.
+
+Recent restrictions of Ullberg \refno{2} and Audric \refno{3} concern the balanced ternary weight of the exponent $n$. Theorem~1 concerns the ordinary digit sum of the value $2^n$. These bounds measure different quantities. We make no claim of priority.
+
+Erd\H os problem \href{https://www.erdosproblems.com/406}{\#406} asks for finiteness. The bound leaves open the possibility of infinitely many solutions with large digit sum.
+
+\newpage
+\head{1}{A cyclic lower bound for a positive tail}
+Fix $x=2^n$ and cut after $h$ low trits. Write
+\[
+ b=x\remd 3^h,\qquad V=x-b,\qquad s=\s(b),\qquad m=\s(V).
+\]
+The supports of $b$ and $V$ are disjoint, so $\s(x)=s+m$. We will use $h=13$ or $19$ and $n\ge31$, which ensures $V>0$ since $2^{31}>3^{19}$.
+
+For a length $K>0$ put $M_K=3^K-1$. Use the \emph{positive} representative
+\[
+ R_K(V)=1+((V-1)\remd M_K),\qquad 1\le R_K(V)<3^K.
+\]
+If $M_K$ divides $V$, this is the word of $K$ twos. This convention retains information that the usual zero representative would lose. For instance $R_2(8)=8=(22)_3$.
+
+\sub{A price for each position}
+Give a trit at position $i$ a nonnegative price $p_i$. Assume $p_{i+K}=p_i$ and $p_{i+1}\le 3p_i$. A carry replaces three copies at $i$ by one at $i+1$, so it cannot increase the price. Periodicity allows carries across the end of the word. The next lemma makes this argument precise without assuming that a cyclic carry algorithm terminates.
+
+\key{Lemma 3.}\quad Under these conditions, for $V>0$,
+\begin{equation}
+ \sum_{i<K} a_i(R_K(V))p_i\ \le\ \sum_{i\ge0}a_i(V)p_i . \label{eq:cyc}
+\end{equation}
+
+\emph{Proof.} Charge the quotient after $N$ places at the price of position $N$, defining
+\[
+ C_N(y)=\sum_{i<N}a_i(y)p_i+\lfloor y/3^N\rfloor p_N .
+\]
+By division with remainder,
+\[
+ C_N(y)-C_{N+1}(y)=
+ \lfloor y/3^{N+1}\rfloor(3p_N-p_{N+1})\ge0 .
+\]
+The saving on $y+z$ is at least the sum of the two individual savings because the floor of a sum is at least the sum of the floors. Since $C_0$ is additive, induction gives $C_N(y+z)\le C_N(y)+C_N(z)$.
+
+Put $q=\lfloor(V-1)/M_K\rfloor$ and $R=R_K(V)$. The key identity is
+\[
+                  V+q=R+3^Kq.
+\]
+For any $N$ with $V<3^N$, the first $K$ digits on the right are those of $R$, and the remainder has the original prices by periodicity. Hence
+\begin{align*}
+ \sum_{i<K}a_i(R)p_i+C_N(q)
+   &= C_{K+N}(V+q)\\
+   &\le C_{K+N}(V)+C_{K+N}(q)\ \le\ C_N(V)+C_N(q).
+\end{align*}
+Cancel $C_N(q)$. The quotient in $C_N(V)$ is zero, proving~\eqref{eq:cyc}. \hfill$\square$
+
+For the constant price $p_i=1$, this gives the individual test $\s(R_K(V))\le m$.
+
+\newpage
+\head{2}{Why combining rotations helps}
+Let $\Kcal$ be a finite nonempty set of positive lengths divisible by a common integer $d\ge1$. For each phase $0\le j<d$ use the periodic prices
+\[
+ p_i^{(j)}=3^{(i+j)\bmod d},\qquad
+ Q_{K,j}=\sum_{i<K}a_i(R_K(V))p_i^{(j)},\qquad
+ G_d=\sum_{j<d}3^j=\frac{3^d-1}{2}.
+\]
+For each step the price triples or drops back to 1. Every $K\in\Kcal$ is a period. Thus Lemma~3 bounds each $Q_{K,j}$ by the same price of $V$ at phase $j$.
+
+\panel{\key{Lemma 4.}\quad For a fixed positive $V$ and the above lengths,
+\begin{equation}
+ \sum_{j=0}^{d-1}\max_{K\in\Kcal} Q_{K,j}\ \le\ G_d\,\s(V). \label{eq:joint}
+\end{equation}
+The maximizing length can be different at each phase.}
+
+\emph{Proof.} Take the largest lower bound at each phase and then sum. Each position $i$ receives each price $1,3,\ldots,3^{d-1}$ once. Its total price is $G_d$, independently of $i$. Summing over the digits of $V$ proves the inequality. \hfill$\square$
+
+\sub{A two-phase example}
+Take $V=3660=(12000120)_3$, $d=2$ and lengths 4 and 6. The moduli are 80 and 728. Both representatives have digit sum 4, but they concentrate their mass on opposite parities of positions.
+\begin{center}
+\begin{tabular*}{0.90\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Length & Representative & Ternary word & $Q_{K,0}$ & $Q_{K,1}$\\
+\midrule
+4 & 60 & $\mathtt{2020}$   & $\mathbf{12}$ & 4\\
+6 & 20 & $\mathtt{000202}$ & 4 & $\mathbf{12}$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The two individual tests give only $m\ge4$. The phase maxima give $4m\ge12+12$, hence $m\ge6$. This attains the actual digit sum. Taking the maximum \emph{after} summing the phases would miss the gain.
+
+\sub{Evaluating a phase without enumerating trits}
+For $K=(k+1)d$ and $u=d-j$, read $u$ low trits, then $k$ consecutive blocks of width $d$, then $j$ remaining trits. If $R=R_K(V)$ and $[R]_{\ell,t}=\lfloor R/3^\ell\rfloor\bmod 3^t$, the price is
+\[
+ Q_{K,j}=3^j[R]_{0,u}+\sum_{r=0}^{k-1}[R]_{u+rd,d}+[R]_{u+kd,j}.
+\]
+The last term is zero for $j=0$. Each full block starts with price 1. This is the formula proved in \Lean{Ones.phase\_eq}. The search uses $G_6=364$ and $G_{18}=193\,710\,244$. Comparing the two sides of~\eqref{eq:joint} as integers requires no rounding or divisibility assumption.
+
+\newpage
+\head{3}{A finite cover of all exponents}
+For $0\le n<31$, direct evaluation of the first 19 trits leaves just $0,2,8$. For $n\ge31$, the digit sum has the parity of $2^n$, since $3\equiv1\pmod2$. A counterexample to Theorem~1 therefore has $\s(2^n)\le54$. For every prefix cut the remaining allowance is $54-s$.
+
+\sub{Sufficient periods}
+Each row gives a modulus $M$, a step $S$ for the exponent and the factor by which the preceding step grows. The last step is denoted by $F$.
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+\toprule
+Stage & $M$ & Step $S$ & Factor\\
+\midrule
+Low 13 & $3^{13}$     & $H=1\,062\,882$ & ---\\
+$K=72$ & $3^{72}-1$   & $A=70\,607\,251\,260$ & $66\,430$\\
+$K=78$ & $3^{78}-1$   & $B=1\,596\,218\,129\,234\,820$ & $22\,607$\\
+$K=54$ & $3^{54}-1$   & $C=2\,486\,907\,845\,347\,849\,560$ & $1\,558$\\
+Low 19 & $3^{19}$     & $D=1\,812\,955\,819\,258\,582\,329\,240$ & $729$\\
+$K=108$ & $3^{108}-1$ & $F=1\,372\,407\,555\,178\,746\,823\,234\,680$ & $757$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Repeated squaring gives $2^{8+S}\equiv 2^8\pmod M$ in every row. Multiplication by $2^{n-8}$ proves periodicity for $n\ge8$ without inverting 2. Suppose $T$ is a later step, or $S$ itself, and $a=n\bmod T$. As $S\mid T\mid F$, the exponents $a+F$ and $n+F$ are congruent modulo $S$ and both are at least 8. Thus $2^{a+F}\equiv2^n\pmod M$. Using $a$ alone could give a wrong answer at a small representative.
+
+\sub{The test at each lift}
+A class $a$ modulo $S$ splits into exactly $t$ classes $a+iS$ modulo $tS$, with $0\le i<t$. Within such a progression, modular powers advance by multiplication by $2^S$. Start with all $H$ residues and retain the clean low-13 prefixes. For the following stages, keep only classes that pass the specified tests.
+\begin{enumerate}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\item At $K=72$, require $\s(R_{72})\le54-s$.
+\item At $K=78$, add the individual test and apply~\eqref{eq:joint} to $\{72,78\}$ at $d=6$.
+\item At $K=54$, add the individual test and use $\{72,78,54\}$ at $d=6$ and $\{72,54\}$ at $d=18$.
+\item At 19 low trits, enforce the longer clean prefix. Replace $b$ and $s$, recompute all three representatives for the new tail, and repeat the individual and both joint tests.
+\item At $K=108$, use the longer prefix and the individual test for $K=108$.
+\end{enumerate}
+At a joint test the left side of~\eqref{eq:joint} must be at most $G_d(54-s)$. All these conditions are necessary for a counterexample. When $r=2^n\bmod M_K$, the representative used in each test is
+\[
+                      1+((r+M_K-1-b)\bmod M_K).
+\]
+Here $b<M_K$, so natural subtraction is safe.
+
+\newpage
+\head{4}{Exhaustion and certification}
+The columns count exponent classes at the current step. The middle count applies the clean-prefix condition, when present, and the individual tests. The last column includes the joint tests on page~4.
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Stage & Examined & After individual tests & Retained\\
+\midrule
+Low 13 & $1\,062\,882$ & $4\,096$ & $4\,096$\\
+$K=72$ & $272\,097\,280$ & $91\,411$ & $91\,411$\\
+$K=78$ & $2\,066\,528\,477$ & $100\,026$ & $7\,514$\\
+$K=54$ & $11\,706\,812$ & $3\,711\,502$ & $188\,043$\\
+Low 19 & $137\,083\,347$ & $2\,053\,767$ & $643\,050$\\
+$K=108$ & $486\,788\,850$ & $0$ & $\mathbf{0}$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+At the 19-trit stage, $12\,034\,752$ classes pass the clean-prefix condition before the individual tests. This is $64$ per input class. Indeed $2^C\equiv 1+668\cdot3^{13}\pmod{3^{19}}$. The low residue is a unit modulo 3 and $3\nmid668$. Consequently multiplication by $(2^C)^i\equiv1+668i\cdot3^{13}$ visits each of the $729$ six-trit extensions once. Exactly $2^6$ extensions are clean.
+
+\key{Completion of the proof.}\quad Every possible counterexample has a starting residue. At each lift it must reach a retained class by Lemmas~3 and~4. The final row has none. This excludes sums at most 54 for $n\ge31$ and completes the proof of Theorem~1 by parity and the small-exponent check. \hfill$\square$
+
+\sub{What the kernel checks}
+Lean uses an upper cover at each node. For every lift, it must either prove a sufficient exclusion or find the lift in the supplied child list. A second proof must exclude every child. A missing necessary child makes the local computation fail. An extra child needs its own proof. The final test has no child list.
+
+The initial cover consists of $1\,458$ adjacent intervals of length $729$. The proof joins them to cover $[0,H)$. Two longer progressions use $130\cdot511=66\,430$ and $47\cdot481=22\,607$ steps. The lemmas \Lean{walk\_pass} and \Lean{blocks\_pass} prove that each exponent lies in the tested progression. Lookup tables for six trits are checked on all $729$ inputs. Repeated squaring is justified for all exponents below $2^{86}$, which covers every initial exponent $a+F$ used in these tests.
+
+\sub{Checking a terminal class}
+The residue $a=152\,028\,316\,788\,367\,329\,473\,058$ modulo $F$ has $b=1$ at both cuts. The digit sums of $R_{72},R_{78},R_{54},R_{108}$ are $49,49,41,61$. The two joint scores at the third length, divided by $G_6$ and $G_{18}$ respectively, both equal 53. The prefix contributes 1, so the joint total is 54. The last test gives $1+61=62$ and excludes this class.
+
+\panel{\key{Scope of the numerical evidence.}\quad Lean proves coverage and exclusion. Separate arithmetic replays give the intermediate counts and the final minimum of 62. That minimum is conditional on passing earlier tests at allowance 54. It cannot replace 56 in Theorem~1.}
+
+\newpage
+\head{5}{Verification and references}
+\label{last}
+\sub{Reading the formal statements}
+The core development uses Lean 4.28.0 with its standard initial environment. In \Lean{lean/Ones/Main.lean}, \Lean{prefix\_sum} works for every width $L$ with $2^n<3^L$. The theorem \Lean{fifty\_six\_ones} counts the ones among the first $n+1$ trits, a sufficient width because $2^n<3^{n+1}$. Theorems \Lean{small\_weight\_iff} and \Lean{distinct\_powers} give the classification and the lower bound for lists of distinct summands.
+
+The optional file \Lean{lean/Bridge.lean} states the same bound with Mathlib's \Lean{Nat.digits}. Its hypothesis is that this list for $2^n$ in base three is a subset of $[0,1]$. The bridge identifies each digit by division and proves equality of the full lists at the canonical length.
+
+\sub{Reproduction}
+From a fresh copy of the accompanying package, use an empty scratch directory and the pinned Lean toolchain. The full command regenerates the Lean modules from the compressed tree, builds them from source, verifies the theorem types and checks the transitive axiom reports.
+\begin{quote}\ttfamily\small
+python3 -IB verify.py quick\\
+python3 -IB verify.py full ./scratch --jobs 4
+\end{quote}
+The first command verifies integrity only. The second is computationally substantial. The guide \Lean{VERIFICATION.md} gives the smaller checks, the separate Mathlib command, and the hardware and timing of the recorded run.
+
+Every numerical exclusion in the proof is reduced in the kernel using \Lean{decide +kernel}. The only permitted logical axioms are \Lean{propext}, \Lean{Classical.choice} and \Lean{Quot.sound}. The proof does not assume the correctness of the C++ programs or the Python generator.
+
+For a separate arithmetic check, the first program uses cyclic products of short words and a recurrence for prices. A second implementation uses GMP integer remainders and prices the trits directly. Both emit the survivor tree in the same order, permitting a byte-for-byte comparison.
+
+\sub{Contributions and status}
+Jorge Camarero Vera directed and supervised the research. AI agents developed the mathematical arguments, search programs and checks. OpenAI Codex (GPT-6 family) prepared this formalization, arithmetic replay and manuscript. A detailed disclosure accompanies the package. No personal verification by the director or independent referee verdict is claimed.
+
+\sub{References}
+{\small
+\refitem{1}{V.\,S. Dimitrov and E.\,W. Howe. \href{https://arxiv.org/pdf/2105.06440\#page=3}{Powers of 3 with few nonzero bits and a conjecture of Erd\H os}. \emph{Rocky Mountain Journal of Mathematics} \textbf{55} (2025), 45--61. Theorem 1.2.}
+\refitem{2}{P. Ullberg. \href{https://github.com/hmzakat-byte/erdos-406-research/blob/7be82e763a766700fe0e9aa1a08b0996bc4027d2/updates/2026-12-17/paper/intervals.tex\#L241-L303}{Verified intervals and restrictions on exceptional exponents for powers of two in base three}. Research manuscript, 17 December 2026, section on restrictions on the exponent.}
+\refitem{3}{M. Audric. \href{https://aixiv.online/pdf/2612.05536\#page=1}{A balanced ternary weight bound for exceptional exponents in the Erd\H os ternary-digit problem}. Revised preprint, 16 December 2026, Theorem 1.}
+}
+\end{document}

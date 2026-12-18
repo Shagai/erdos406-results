@@ -1,0 +1,5 @@
+PASS four public type contracts
+REJECT threshold (56 ≤ changed to 57 ≤)
+REJECT prefix (j < 19 changed to j < 18)
+REJECT cutoff (n > 8 changed to n ≥ 8)
+REJECT classification (≤ 55 changed to ≤ 54)

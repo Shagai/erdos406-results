@@ -1,0 +1,16 @@
+PASS rotations.cpp
+PASS controls.py
+PASS probe.cpp
+PASS rot52.txt
+PASS rot54.txt
+PASS controls.txt
+PASS terminal counters
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+Python 3.14.6
+PASS UBSan adapter and 4565 controls
+PASS four-length cap 52
+PASS four-length cap 54
+PASS entire certificate 9c0d24ff43f71fa9e9286946078395575ad57865b58c1435b3b983c42600188b
+GMP 6.3.0
+PASS GMP survivor tree db27ac69687395a2a9f19fd86ad29a6e511cf31269e9fcaa2ea3e72acec470fb
+PASS GMP independent counts and minimum

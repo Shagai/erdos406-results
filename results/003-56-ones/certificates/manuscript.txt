@@ -1,0 +1,4 @@
+PASS six periods, factors, 19-trit extension and bit bound
+PASS all six rows and 1034140 tree events
+PASS two-phase example
+PASS terminal example 152028316788367329473058 two joint totals 54, final cost 62

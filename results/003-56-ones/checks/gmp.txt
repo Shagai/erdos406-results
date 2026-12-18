@@ -1,0 +1,7 @@
+start 1062882 retained 4096
+72 visited 272097280 retained 91411
+78 visited 2066528477 single 100026 retained 7514
+54 visited 11706812 single 3711502 retained 188043
+19 visited 137083347 clean 12034752 single 2053767 retained 643050
+108 visited 486788850 retained 0
+conditional minimum 62 at 152028316788367329473058

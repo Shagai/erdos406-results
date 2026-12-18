@@ -1,0 +1,6 @@
+small n, periods, lcm, clean prefixes passed 1372407555178746823234680
+witness 52 prefix 13 739 costs incl. prefix 52 50 64
+witness 52 prefix 19 4783708 costs incl. prefix 52 50 64
+witness 54 prefix 13 1 costs incl. prefix 54 54 62
+witness 54 prefix 19 1 costs incl. prefix 54 54 62
+rotations, products, positive subtraction, powers and masses passed 4565

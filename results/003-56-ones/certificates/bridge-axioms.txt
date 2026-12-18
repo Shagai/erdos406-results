@@ -1,0 +1,6 @@
+'Ones.digit_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ones.word_eq_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ones.clean_iff_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ones.digits_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ones.digits_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ones.digits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

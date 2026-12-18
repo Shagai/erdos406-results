@@ -1,0 +1,5 @@
+'Ones.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ones.prefix_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ones.fifty_six_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ones.small_weight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ones.distinct_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
