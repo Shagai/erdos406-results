@@ -1,0 +1,12 @@
+theorem adic (x : ℤ_[3]) (hx : x ≠ 0) (B N : ℕ) (hn : 0 < N) :
+    (((Ico B (B+N)).filter fun e =>
+      Clean (2^e*x) ∧ Clean (2^(e+2)*x) ∧ Clean (2^(e+8)*x)).card : ℝ) ≤
+    min (((N+158750992637)/158750992638 : ℕ) : ℝ)
+      ((((N+1)/2 : ℕ) : ℝ) ^ ((228391397608:ℝ)/10^12))
+
+theorem digits (m B N : ℕ) (hm : 0 < m) (hn : 0 < N) :
+    (((Ico B (B+N)).filter fun e =>
+      Nat.digits 3 (m * 2^e) ⊆ [0,1] ∧ Nat.digits 3 (m * 2^(e+2)) ⊆ [0,1] ∧
+      Nat.digits 3 (m * 2^(e+8)) ⊆ [0,1]).card : ℝ) ≤
+    min (((N+158750992637)/158750992638 : ℕ) : ℝ)
+      ((((N+1)/2 : ℕ) : ℝ) ^ ((228391397608:ℝ)/10^12))

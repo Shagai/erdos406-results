@@ -1,0 +1,2199 @@
+MODULE Boundary declarations 24 compiler names 2
+MODULE Cantor declarations 0 compiler names 0
+MODULE Cantor.AllStarts declarations 4 compiler names 0
+MODULE Cantor.Attainment declarations 21 compiler names 0
+MODULE Cantor.Blocks declarations 26 compiler names 1
+MODULE Cantor.Charge declarations 17 compiler names 0
+MODULE Cantor.Combined declarations 11 compiler names 0
+MODULE Cantor.Component declarations 11 compiler names 0
+MODULE Cantor.Consecutive declarations 18 compiler names 0
+MODULE Cantor.Convergence declarations 7 compiler names 0
+MODULE Cantor.Corners declarations 5 compiler names 0
+MODULE Cantor.Correlations declarations 8 compiler names 0
+MODULE Cantor.Covers declarations 7 compiler names 0
+MODULE Cantor.Cubic declarations 3 compiler names 0
+MODULE Cantor.Decimal declarations 7 compiler names 0
+MODULE Cantor.Deficit declarations 15 compiler names 0
+MODULE Cantor.Digits declarations 28 compiler names 0
+MODULE Cantor.Dimension declarations 10 compiler names 0
+MODULE Cantor.Even declarations 16 compiler names 0
+MODULE Cantor.Explicit declarations 4 compiler names 0
+MODULE Cantor.ExtraCost declarations 76 compiler names 4
+MODULE Cantor.Fork declarations 32 compiler names 0
+MODULE Cantor.FourSharp declarations 9 compiler names 0
+MODULE Cantor.FourSteps declarations 5 compiler names 0
+MODULE Cantor.FourVisits declarations 7 compiler names 0
+MODULE Cantor.FourWeights declarations 51 compiler names 7
+MODULE Cantor.FourthLevel declarations 5 compiler names 0
+MODULE Cantor.Infinite declarations 13 compiler names 0
+MODULE Cantor.Isolation declarations 4 compiler names 0
+MODULE Cantor.Leading declarations 19 compiler names 0
+MODULE Cantor.Limit declarations 10 compiler names 0
+MODULE Cantor.Mask declarations 22 compiler names 5
+MODULE Cantor.Mass declarations 5 compiler names 0
+MODULE Cantor.Metric declarations 16 compiler names 0
+MODULE Cantor.Normalization declarations 5 compiler names 0
+MODULE Cantor.Orbit declarations 27 compiler names 0
+MODULE Cantor.Orientation declarations 10 compiler names 0
+MODULE Cantor.Packing declarations 4 compiler names 0
+MODULE Cantor.Padded declarations 2 compiler names 0
+MODULE Cantor.Paired declarations 14 compiler names 0
+MODULE Cantor.Paths declarations 7 compiler names 0
+MODULE Cantor.Patterns declarations 15 compiler names 1
+MODULE Cantor.Payments declarations 20 compiler names 0
+MODULE Cantor.PowerGap declarations 7 compiler names 0
+MODULE Cantor.Powers declarations 14 compiler names 0
+MODULE Cantor.Prescribed declarations 8 compiler names 0
+MODULE Cantor.Quartets declarations 13 compiler names 0
+MODULE Cantor.Ratio declarations 9 compiler names 1
+MODULE Cantor.Recoding declarations 11 compiler names 0
+MODULE Cantor.Rectangle declarations 14 compiler names 0
+MODULE Cantor.Recurrence declarations 15 compiler names 0
+MODULE Cantor.Refined declarations 2 compiler names 0
+MODULE Cantor.Repair declarations 34 compiler names 1
+MODULE Cantor.Repeated declarations 3 compiler names 0
+MODULE Cantor.Residual declarations 57 compiler names 0
+MODULE Cantor.Residues declarations 5 compiler names 0
+MODULE Cantor.Root4 declarations 2 compiler names 0
+MODULE Cantor.Root5 declarations 2 compiler names 0
+MODULE Cantor.Rows declarations 27 compiler names 2
+MODULE Cantor.Saving declarations 17 compiler names 0
+MODULE Cantor.ShiftSaving declarations 12 compiler names 0
+MODULE Cantor.Signs declarations 35 compiler names 0
+MODULE Cantor.SixSharp declarations 8 compiler names 0
+MODULE Cantor.Slopes declarations 12 compiler names 0
+MODULE Cantor.Special declarations 14 compiler names 0
+MODULE Cantor.Spectra declarations 17 compiler names 0
+MODULE Cantor.Starts declarations 13 compiler names 0
+MODULE Cantor.Telescope declarations 25 compiler names 0
+MODULE Cantor.Templates declarations 10 compiler names 0
+MODULE Cantor.Thirteen declarations 13 compiler names 0
+MODULE Cantor.ThreeDistances declarations 6 compiler names 0
+MODULE Cantor.Upper declarations 18 compiler names 0
+MODULE Cantor.Visits declarations 15 compiler names 1
+MODULE Cantor.Words declarations 13 compiler names 0
+MODULE CombinedBound declarations 3 compiler names 0
+MODULE Contracts declarations 78 compiler names 0
+MODULE Erdos406Lab.Pressure.Bipartite declarations 9 compiler names 0
+MODULE Erdos406Lab.Pressure.Cost declarations 33 compiler names 0
+MODULE Erdos406Lab.Pressure.Cover declarations 28 compiler names 0
+MODULE Erdos406Lab.Pressure.Distances declarations 8 compiler names 0
+MODULE Erdos406Lab.Pressure.Offsets declarations 24 compiler names 0
+MODULE Erdos406Lab.Pressure.Pairs declarations 6 compiler names 0
+MODULE Erdos406Lab.Pressure.Progression declarations 10 compiler names 0
+MODULE Erdos406Lab.Pressure.Roots declarations 5 compiler names 0
+MODULE Erdos406Lab.Pressure.Sharp declarations 11 compiler names 0
+MODULE Erdos406Lab.Pressure.Tree declarations 9 compiler names 0
+MODULE Erdos406Lab.Pressure.Word declarations 15 compiler names 0
+MODULE Maximum declarations 1 compiler names 0
+MODULE Readback declarations 10 compiler names 0
+MODULE Spacing declarations 65 compiler names 7
+MODULE SpacingResult declarations 7 compiler names 0
+MODULE SpacingTable declarations 257 compiler names 0
+MODULE Strict declarations 4 compiler names 0
+ROOT Boundary Boundary.cannot theorem [Classical.choice,Quot.sound,propext]
+ROOT Boundary Boundary.clears definition [propext]
+ROOT Boundary Boundary.clears.eq_1 theorem [propext]
+ROOT Boundary Boundary.clears_of_clean theorem [Classical.choice,Quot.sound,propext]
+ROOT Boundary Boundary.last theorem [propext]
+ROOT Boundary Boundary.live definition [propext]
+ROOT Boundary Boundary.live._sunfold definition [propext]
+ROOT Boundary Boundary.live.eq_1 theorem [propext]
+ROOT Boundary Boundary.live.eq_2 theorem [propext]
+ROOT Boundary Boundary.live.match_1 definition []
+ROOT Boundary Boundary.modular theorem [Quot.sound,propext]
+ROOT Boundary Boundary.ok definition [propext]
+ROOT Boundary Boundary.ok.eq_1 theorem [propext]
+ROOT Boundary Boundary.ok_of_pair theorem [Classical.choice,Quot.sound,propext]
+ROOT Boundary Boundary.periodic theorem [propext]
+ROOT Boundary Boundary.power_mod theorem [Quot.sound,propext]
+ROOT Boundary Boundary.survives theorem [Classical.choice,Quot.sound,propext]
+ROOT Boundary _private.Boundary.0.Boundary.live.match_1.eq_1 theorem []
+ROOT Boundary _private.Boundary.0.Boundary.live.match_1.eq_2 theorem []
+ROOT Boundary _private.Boundary.0.Boundary.live.match_1.splitter definition []
+ROOT Cantor.AllStarts Cantor.AllStarts._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.AllStarts TritCantor.Delay.all_intervals theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.AllStarts TritCantor.Delay.even_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.AllStarts TritCantor.Delay.strict_count theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment Cantor.Attainment._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment Cantor.Attainment._auxLemma.2 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment Cantor.Attainment._auxLemma.3 theorem [Quot.sound,propext]
+ROOT Cantor.Attainment Cantor.Attainment._auxLemma.4 theorem [Quot.sound,propext]
+ROOT Cantor.Attainment Cantor.Attainment._auxLemma.5 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.Thick definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.id_gap theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.identityForm definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.identityForm.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.identityForm.proof_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.odds_two theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.plusForm definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.plusForm.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.plusForm.proof_1 theorem []
+ROOT Cantor.Attainment TritCantor.plus_unit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.shape.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.shape_three theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.shape_upper theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.sharp_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.three_norm theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Attainment TritCantor.triple_sharp theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.X definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.X.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.X.proof_1 theorem []
+ROOT Cantor.Blocks TritCantor.Blocks.X.proof_2 theorem []
+ROOT Cantor.Blocks TritCantor.Blocks.alternatives theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.clean_mul theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.clear_above theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.clear_join theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.contains_zero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.forced theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.high theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.inside theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.isCompact theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.join_pre theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.low theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.low_test theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.one theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.remove theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.sixBits definition []
+ROOT Cantor.Blocks TritCantor.Blocks.sixBits.eq_1 theorem []
+ROOT Cantor.Blocks TritCantor.Blocks.table theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Blocks TritCantor.Blocks.zero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge Cantor.Charge._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Cantor.Charge Cantor.Charge._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.Charge Cantor.Charge._auxLemma.3 theorem [propext]
+ROOT Cantor.Charge TritCantor.Delay.Common definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.Common.eq theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.Sys.credit definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.Sys.debit definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.Sys.faults definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.Sys.free definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.Valid.after theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.Valid.before theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.Valid.charge theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.Valid.coincide theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.Valid.debit_pair theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.Valid.total_charge theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.fork definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Charge TritCantor.Delay.previous theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Combined TritCantor.Delay.Valid.growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Combined TritCantor.Delay.Valid.sample theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Combined TritCantor.Delay.base_lt theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Combined TritCantor.Delay.both_prices theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Combined TritCantor.Delay.high theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Combined TritCantor.Delay.low theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Combined TritCantor.Delay.overhead definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Combined TritCantor.Delay.overhead.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Combined TritCantor.Delay.overhead.proof_1 theorem []
+ROOT Cantor.Combined TritCantor.Delay.overhead.proof_2 theorem []
+ROOT Cantor.Combined TritCantor.Delay.overhead_pos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Component TritCantor.Blocks.Rate definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Component TritCantor.Blocks.bounds theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Component TritCantor.Blocks.dimensions theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Component TritCantor.Blocks.exponent_bracket theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Component TritCantor.Blocks.increasing theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Component TritCantor.Blocks.interval theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Component TritCantor.Blocks.optimal theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Component TritCantor.Blocks.rate theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Component TritCantor.Blocks.root theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Component TritCantor.Blocks.unique theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Component TritCantor.Blocks.within theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.bit definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.bit.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.bit_add theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.bit_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.bit_mono theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.chain definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.chain_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.chain_move theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.chain_rule theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.cubic theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.double_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.higher theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.pair definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.pair_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.pair_inc theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.pair_two theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.roll theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Consecutive TritCantor.Paired.stay theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Convergence TritCantor.rate_excess theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Convergence TritCantor.root_gap theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Convergence TritCantor.upperValue definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Convergence TritCantor.upperValue.proof_1 theorem []
+ROOT Cantor.Convergence TritCantor.upperValue.proof_2 theorem []
+ROOT Cantor.Convergence TritCantor.upperValue.proof_3 theorem []
+ROOT Cantor.Convergence TritCantor.visits_estimate theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Corners TritCantor.Gap.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Corners TritCantor.Residues.agrees theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Corners TritCantor.Residues.corner theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Corners TritCantor.Residues.rectangle theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Corners TritCantor.Residues.same_time theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Correlations TritCantor.Extra.corr definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Correlations TritCantor.Extra.corr.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Correlations TritCantor.Extra.corr_ne theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Correlations TritCantor.Extra.corr_one theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Correlations TritCantor.Extra.pair_le theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Correlations TritCantor.Extra.pair_prod theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Correlations TritCantor.Extra.shift theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Correlations TritCantor.Extra.single_prod theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Covers TritCantor.countable_cost theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Covers TritCantor.cylinder_cost theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Covers TritCantor.exact_dimension theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Covers TritCantor.measure_lower theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Covers TritCantor.refinement theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Covers TritCantor.round_cover theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Covers TritCantor.thin_cylinder theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Cubic TritCantor.Paired.bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Cubic TritCantor.Paired.decimal theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Cubic TritCantor.Paired.inc theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Decimal TritCantor.Bracket definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Decimal TritCantor.Bracket.proof_1 theorem []
+ROOT Cantor.Decimal TritCantor.decimal_step theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Decimal TritCantor.exponent_bracket theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Decimal TritCantor.polynomial_inc theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Decimal TritCantor.precise_root theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Decimal TritCantor.rounded_starts theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit Cantor.Deficit._auxLemma.1 theorem []
+ROOT Cantor.Deficit Cantor.Deficit._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.bump definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.bump.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.bump.proof_1 theorem []
+ROOT Cantor.Deficit TritCantor.Saving.bump_past theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.bump_pos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.bump_product theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.bumped_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.costIdentities theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.countBad definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.deficit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.inflate theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.reversal definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Deficit TritCantor.Saving.reversal.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.Clean definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.Z3 definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.cantorSet definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.crossed theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.digit_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.level theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.next_lt theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.norm_scale theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.pre definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.pre_eq theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.pre_lt theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.pre_succ theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.pre_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.pre_zero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.rad definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.rad.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.rad.proof_1 theorem []
+ROOT Cantor.Digits TritCantor.rad_add theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.rad_decreasing theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.rad_pos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.rad_zero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.short theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.split_iff theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.trit definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.trit.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Digits TritCantor.trit_eq theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Dimension TritCantor.Admissible definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Dimension TritCantor.affine_dimension theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Dimension TritCantor.example_admissible theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Dimension TritCantor.homogeneous definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Dimension TritCantor.main_result theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Dimension TritCantor.maximum_three theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Dimension TritCantor.odd_dimension theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Dimension TritCantor.polynomial theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Dimension TritCantor.root_bracket theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Dimension TritCantor.spectrum definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.core definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.evenSet definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.even_both theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.even_core theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.even_dimension theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.even_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.even_in_shape theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.even_lower theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.even_thick theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.even_zero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.sqrt_gt_one theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Even TritCantor.twice definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Explicit Cantor.Explicit._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Cantor.Explicit Cantor.Explicit._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.Explicit Cantor.Explicit._auxLemma.3 theorem [propext]
+ROOT Cantor.Explicit TritCantor.Normalized.prefactor theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.L definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.L.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.L.proof_1 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.L.proof_2 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.P definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.P.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.P.proof_1 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.P.proof_2 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.P.proof_3 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.P.proof_4 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan inductive [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan._sizeOf_1 definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan._sizeOf_inst definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.casesOn definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.hk theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.hr theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.hs theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.hu theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.hv theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.k definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.m definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.middle theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.mk constructor [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.mk.inj theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.mk.injEq theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.mk.sizeOf_spec theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.near theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.noConfusion definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.noConfusionType definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.outer theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.pairs theorem [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.r definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.rec recursor [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.recOn definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.s definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.u definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Plan.v definition [propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Q definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Q.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.Q.proof_1 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.Q.proof_2 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.Q.proof_3 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.Q.proof_4 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.U definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.U.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.U.proof_1 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.U.proof_2 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.W definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.bad definition []
+ROOT Cantor.ExtraCost TritCantor.Extra.bad.eq_1 theorem []
+ROOT Cantor.ExtraCost TritCantor.Extra.bit definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.bit.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.bpos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.cost definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.cost.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.fork theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.hit definition [Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.hit.eq_1 theorem [Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.hit_insert theorem [Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.lpos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.nonneg theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.past theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.ppos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.qpos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.raw definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.raw.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.split_cost theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.total theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ExtraCost TritCantor.Extra.upos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork Cantor.Fork._auxLemma.1 theorem []
+ROOT Cantor.Fork TritCantor.Block definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Both definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form inductive [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form._sizeOf_1 definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form._sizeOf_inst definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.atPoint definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.atPoint.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.casesOn definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.iso theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.mk constructor [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.mk.inj theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.mk.injEq theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.mk.sizeOf_spec theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.noConfusion definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.noConfusionType definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.offset definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.rec recursor [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.recOn definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.slope definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Form.unit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Gap definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.Works definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.block_pair theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.both_triple theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.change theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.cross_dist theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.forced_equal theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.instCoeFunFormForallZ3 definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.mem_triple theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.triple definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Fork TritCantor.triple.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourSharp Cantor.FourSharp._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Cantor.FourSharp Cantor.FourSharp._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.FourSharp Cantor.FourSharp._auxLemma.3 theorem [propext]
+ROOT Cantor.FourSharp TritCantor.Paired.affine_four theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourSharp TritCantor.Paired.arrange theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourSharp TritCantor.Paired.four_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourSharp TritCantor.Paired.other_rows theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourSharp TritCantor.Paired.two_pairs theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourSharp TritCantor.Paired.visits_four theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourSteps TritCantor.Paired.distinct_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourSteps TritCantor.Paired.moved theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourSteps TritCantor.Paired.one_step theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourSteps TritCantor.Paired.terminal definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourSteps TritCantor.Paired.two_step theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourVisits Cantor.FourVisits._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Cantor.FourVisits Cantor.FourVisits._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.FourVisits Cantor.FourVisits._auxLemma.3 theorem [propext]
+ROOT Cantor.FourVisits TritCantor.Delay.family_four theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourVisits TritCantor.Delay.fourth_pack theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourVisits TritCantor.Delay.fourth_strict theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourVisits TritCantor.exponent.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.A definition []
+ROOT Cantor.FourWeights TritCantor.Paired.B definition []
+ROOT Cantor.FourWeights TritCantor.Paired.C definition []
+ROOT Cantor.FourWeights TritCantor.Paired.D definition []
+ROOT Cantor.FourWeights TritCantor.Paired.E definition []
+ROOT Cantor.FourWeights TritCantor.Paired.Scorer definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.aScore definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.bScore definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.bounds theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.cScore definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.dScore definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.double theorem [Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.eScore definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.finish theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.goodA theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.goodB theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.goodC theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.goodD theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.goodE theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.increasing definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.left_end theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.mono_one theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.next definition []
+ROOT Cantor.FourWeights TritCantor.Paired.old definition []
+ROOT Cantor.FourWeights TritCantor.Paired.rest definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.rest_mono theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.rest_pos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.right_end theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.seg definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.seg.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.seg_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.seg_mono theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.seg_pos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.single theorem [Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.start theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.valid definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourWeights TritCantor.Paired.weight definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourthLevel TritCantor.Delay.High.exclude theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourthLevel TritCantor.Delay.extra_level theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourthLevel TritCantor.Delay.mixed_fixes theorem [Quot.sound,propext]
+ROOT Cantor.FourthLevel TritCantor.Delay.parallel theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.FourthLevel TritCantor.Delay.shifted_zero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Infinite TritCantor.Growth.subset theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Infinite TritCantor.directions definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Infinite TritCantor.directions_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Infinite TritCantor.directions_infinite theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Infinite TritCantor.even_example theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Infinite TritCantor.infiniteExample definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Infinite TritCantor.infiniteExample.proof_1 theorem [Quot.sound,propext]
+ROOT Cantor.Infinite TritCantor.infinite_affine theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Infinite TritCantor.infinite_sharp theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Infinite TritCantor.infinite_slopes theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Infinite TritCantor.intersection definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Isolation TritCantor.Delay.gap_theorem theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Isolation TritCantor.Delay.isolation theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Isolation TritCantor.Delay.system_exists theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Isolation TritCantor.Delay.triangular theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.Lead definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.Lead.add theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.Lead.proof_1 theorem []
+ROOT Cantor.Leading TritCantor.Delay.Lead.shift theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.Lead.sub theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.Lead.zero_iff theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.approx theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.below_zero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.digit definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.digit_lead theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.digit_ne theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.digit_same theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.pref definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.pref.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.pref_error theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.pref_succ theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.pref_zero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.sub_lt theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Leading TritCantor.Delay.sub_small theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Limit TritCantor.even_exceptional theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Limit TritCantor.exceptional definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Limit TritCantor.exceptional_dimension theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Limit TritCantor.exceptional_visits theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Limit TritCantor.first_nonzero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Limit TritCantor.leading_unit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Limit TritCantor.upper_tendsto theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Limit TritCantor.visit_limit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Mask TritCantor.Delay.Bits definition []
+ROOT Cantor.Mask TritCantor.Delay.U definition []
+ROOT Cantor.Mask TritCantor.Delay.W definition []
+ROOT Cantor.Mask TritCantor.Delay.fee definition []
+ROOT Cantor.Mask TritCantor.Delay.freeRow definition []
+ROOT Cantor.Mask TritCantor.Delay.move definition []
+ROOT Cantor.Mask TritCantor.Delay.oneRow definition []
+ROOT Cantor.Mask TritCantor.Delay.pair_check theorem [Quot.sound,propext]
+ROOT Cantor.Mask TritCantor.Delay.scales theorem [Quot.sound,propext]
+ROOT Cantor.Mask TritCantor.Delay.single_check theorem [Quot.sound,propext]
+ROOT Cantor.Mask TritCantor.Delay.stepCost definition []
+ROOT Cantor.Mask TritCantor.Delay.twoRows definition []
+ROOT Cantor.Mass TritCantor.Delay.Within definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Mass TritCantor.Delay.Within.mono theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Mass TritCantor.Delay.mass theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Mass TritCantor.Delay.of_spans theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Mass TritCantor.Delay.weighted_part theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric Cantor.Metric._auxLemma.1 theorem [propext]
+ROOT Cantor.Metric Cantor.Metric._auxLemma.2 theorem [propext]
+ROOT Cantor.Metric Cantor.Metric._auxLemma.3 theorem [propext]
+ROOT Cantor.Metric TritCantor.Growth.dimension theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric TritCantor.Growth.measure_le theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric TritCantor.cantorSet.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric TritCantor.closed_clean theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric TritCantor.compact_shape theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric TritCantor.diam_cylinder theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric TritCantor.exponent definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric TritCantor.exponent.proof_1 theorem []
+ROOT Cantor.Metric TritCantor.global_measure_le theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric TritCantor.open_cylinder theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric TritCantor.rad_tendsto theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric TritCantor.rate_one theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Metric TritCantor.scale_cost theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Normalization TritCantor.Normalized.ceiling_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Normalization TritCantor.Normalized.floor_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Normalization TritCantor.Normalized.lower theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Normalization TritCantor.Normalized.promote theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Normalization TritCantor.Normalized.sharper theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit Cantor.Orbit._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.atTime definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.atTime.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.atTime.proof_1 theorem []
+ROOT Cantor.Orbit TritCantor.Orbit.cover theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.different theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.dyadic definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.dyadic_pack theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.enters theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.even theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.fixed theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.indices definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.inj theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.nonzero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.pull theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.sampled theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.scales theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.size theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.start_prefix theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.step theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.step4 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.target definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.target.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.uniform theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orbit TritCantor.Orbit.unit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orientation TritCantor.Delay.Aligned definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orientation TritCantor.Delay.Anchored definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orientation TritCantor.Delay.Lead.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orientation TritCantor.Delay.Possible definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orientation TritCantor.Delay.cancel_sign theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orientation TritCantor.Delay.choose_base theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orientation TritCantor.Delay.from_order theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orientation TritCantor.Delay.gap_rev theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orientation TritCantor.Delay.residual.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Orientation TritCantor.Delay.unit_digit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Packing TritCantor.Residues.clean_count theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Packing TritCantor.Residues.key definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Packing TritCantor.Residues.pack theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Packing TritCantor.Residues.product_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Padded TritCantor.Extra.allowed theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Padded TritCantor.Extra.padded theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired Cantor.Paired._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.Coupled definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.Cross definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.Cross.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.Cross.rev theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.available theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.coupled theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.live definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.live.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.no_both theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.split theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.trim theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.weight_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paired TritCantor.Paired.witness theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paths TritCantor.half_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paths TritCantor.half_to_real theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paths TritCantor.path definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paths TritCantor.path_drop theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paths TritCantor.path_half theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paths TritCantor.path_mono theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Paths TritCantor.tree_capacity theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Patterns Erdos406Lab.Pressure.avoids.eq_1 theorem [Quot.sound,propext]
+ROOT Cantor.Patterns TritCantor.Realized definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Patterns TritCantor.Spans definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Patterns TritCantor.common_pattern theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Patterns TritCantor.idx definition []
+ROOT Cantor.Patterns TritCantor.larger_pattern theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Patterns TritCantor.marking theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Patterns TritCantor.mem_patterns theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Patterns TritCantor.partition_sample theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Patterns TritCantor.patterns definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Patterns TritCantor.patterns.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Patterns TritCantor.sample_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Patterns TritCantor.singleton_case theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.Sys.credit.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.Sys.first definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.Sys.second definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.Valid.first_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.Valid.second_pair theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.Valid.second_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.pay definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.pay.proof_1 theorem []
+ROOT Cantor.Payments TritCantor.Delay.pay.proof_2 theorem []
+ROOT Cantor.Payments TritCantor.Delay.pay.proof_3 theorem []
+ROOT Cantor.Payments TritCantor.Delay.posU theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.posW theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.price definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.price.proof_1 theorem []
+ROOT Cantor.Payments TritCantor.Delay.price.proof_2 theorem []
+ROOT Cantor.Payments TritCantor.Delay.price.proof_3 theorem []
+ROOT Cantor.Payments TritCantor.Delay.price.proof_4 theorem []
+ROOT Cantor.Payments TritCantor.Delay.price.proof_5 theorem []
+ROOT Cantor.Payments TritCantor.Delay.price_pair theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Payments TritCantor.Delay.price_single theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.PowerGap TritCantor.Admissible.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.PowerGap TritCantor.Delay.all_powers theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.PowerGap TritCantor.Delay.no_align theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.PowerGap TritCantor.Delay.no_anchor theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.PowerGap TritCantor.Delay.power_dimension theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.PowerGap TritCantor.Delay.power_ne theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.PowerGap TritCantor.Delay.sep_abs theorem [Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.Clean.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.digit_bridge theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.four_dist theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.four_injective theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.four_lte theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.four_pre theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.four_unit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.nat_pre theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.nat_trit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.norm_nat_le theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.norm_nat_val theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.powerForm definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Powers TritCantor.powerForm.proof_1 theorem []
+ROOT Cantor.Powers TritCantor.pre.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Prescribed TritCantor.Prescribed.dyadic theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Prescribed TritCantor.Prescribed.fixed theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Prescribed TritCantor.Prescribed.reduce_times theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Prescribed TritCantor.Prescribed.scales theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Prescribed TritCantor.Prescribed.starts definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Prescribed TritCantor.Prescribed.times definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Prescribed TritCantor.Prescribed.to_form theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Prescribed TritCantor.Prescribed.uniform theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Quartets Cantor.Quartets._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Cantor.Quartets Cantor.Quartets._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.Quartets TritCantor.Quartets.dyadic_pack theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Quartets TritCantor.Quartets.enters theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Quartets TritCantor.Quartets.fixed theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Quartets TritCantor.Quartets.indices definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Quartets TritCantor.Quartets.sampled theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Quartets TritCantor.Quartets.scales theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Quartets TritCantor.Quartets.target definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Quartets TritCantor.Quartets.uniform theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Quartets TritCantor.Quartets.visits4 definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Ratio TritCantor.no_quotient theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Ratio TritCantor.power_ratio theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Ratio TritCantor.sep definition []
+ROOT Cantor.Ratio TritCantor.sep.eq_1 theorem []
+ROOT Cantor.Ratio TritCantor.sep_ordered theorem [Quot.sound,propext]
+ROOT Cantor.Ratio TritCantor.sep_symm theorem []
+ROOT Cantor.Ratio TritCantor.val_sep theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recoding TritCantor.Delay.Sys.extra definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recoding TritCantor.Delay.Sys.extra.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recoding TritCantor.Delay.Sys.faults.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recoding TritCantor.Delay.Valid.common theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recoding TritCantor.Delay.Valid.extra_iff theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recoding TritCantor.Delay.Valid.record_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recoding TritCantor.Delay.aggregate theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recoding TritCantor.Delay.catalog definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recoding TritCantor.Delay.catalog.proof_1 theorem []
+ROOT Cantor.Recoding TritCantor.Delay.recordRate definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recoding TritCantor.Delay.recordRate.proof_1 theorem []
+ROOT Cantor.Rectangle TritCantor.Delay.High definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rectangle TritCantor.Delay.High.more theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rectangle TritCantor.Delay.High.near theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rectangle TritCantor.Delay.High.no_equal theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rectangle TritCantor.Delay.High.no_wider theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rectangle TritCantor.Delay.High.proof_1 theorem []
+ROOT Cantor.Rectangle TritCantor.Delay.High.proof_2 theorem []
+ROOT Cantor.Rectangle TritCantor.Delay.High.rectangle theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rectangle TritCantor.Delay.High.three theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rectangle TritCantor.Delay.cross_gap theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rectangle TritCantor.Delay.gap_unique theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rectangle TritCantor.Delay.growth_sub theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rectangle TritCantor.Delay.mono_assouad theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rectangle TritCantor.Delay.scaled_eq theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence Cantor.Recurrence._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence Cantor.Recurrence._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.F definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.F.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.base theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.base.match_1 definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.below theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.head theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.left_pre theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.pad theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.recurrence theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.right_pre theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.small theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.split theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Recurrence TritCantor.Blocks.tail theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Refined TritCantor.Residues.fibers theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Refined TritCantor.Residues.single_class theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair Cantor.Repair._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair Cantor.Repair._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.Repair Cantor.Repair._auxLemma.3 theorem [Quot.sound,propext]
+ROOT Cantor.Repair Cantor.Repair._auxLemma.4 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair Cantor.Repair._auxLemma.5 theorem [Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.balance theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.changeAt definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.changeAt.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.edits definition [Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.edits.eq_1 theorem [Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.edits_card theorem [Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.exp_average theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.four definition [Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.four.eq_1 theorem [Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.four_card theorem [Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.half_total theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.make_bad theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.mean_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.mult definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.mult.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.mult.proof_1 theorem []
+ROOT Cantor.Repair TritCantor.Saving.mult_change theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.mult_nonneg theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.occupancy theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.offsets4 definition []
+ROOT Cantor.Repair TritCantor.Saving.offsets4.eq_1 theorem []
+ROOT Cantor.Repair TritCantor.Saving.offsets_these theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.one_site theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.shift_count theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.sorted4 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.symmetric theorem [Quot.sound,propext]
+ROOT Cantor.Repair TritCantor.Saving.weighted_embedding theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repeated TritCantor.Extra.Repeated definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repeated TritCantor.Extra.few theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Repeated TritCantor.Extra.repeated theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys inductive [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.L definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.P definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.Q definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.R definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys._sizeOf_1 definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys._sizeOf_inst definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.casesOn definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.f definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.g definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.h definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.k definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.m definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.mk constructor [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.mk.inj theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.mk.injEq theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.mk.sizeOf_spec theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.noConfusion definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.noConfusionType definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.partialSum definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.partialSum.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.partialSum.proof_1 theorem []
+ROOT Cantor.Residual TritCantor.Delay.Sys.r definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.rec recursor [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.recOn definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Sys.s definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid inductive [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.advance theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.casesOn definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.congruent theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.f theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.g theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.gf theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.h theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.hf theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.k theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.lock theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.m theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.mk constructor [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.noConfusion definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.noConfusionType definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.order theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.predict theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.r_range theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.r_start theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.rec recursor [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.recOn definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.sign theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.through theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.tie theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.Valid.tied theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.large definition []
+ROOT Cantor.Residual TritCantor.Delay.residual definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.residual.proof_1 theorem []
+ROOT Cantor.Residual TritCantor.Delay.sum_error theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.sum_lead theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residual TritCantor.Delay.sum_step theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residues TritCantor.Residues.classes theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residues TritCantor.Residues.interval theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residues TritCantor.Residues.mult theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residues TritCantor.Residues.reduced definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Residues TritCantor.Residues.scales theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Root4 TritCantor.Extra.decimal4 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Root4 TritCantor.Extra.root4 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Root5 TritCantor.Extra.decimal5 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Root5 TritCantor.Extra.root5 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows Cantor.Rows._auxLemma.1 theorem [propext]
+ROOT Cantor.Rows Cantor.Rows._auxLemma.2 theorem [propext]
+ROOT Cantor.Rows Cantor.Rows._auxLemma.3 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Sys.L.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Sys.mask definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Sys.mask.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Sys.ok definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Sys.ok.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Sys.r.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Sys.row definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Sys.row.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Valid.both theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Valid.one theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Valid.open_at theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Valid.ranges theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Valid.same theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.Valid.two theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.digit.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.nz definition []
+ROOT Cantor.Rows TritCantor.Delay.nz.eq_1 theorem []
+ROOT Cantor.Rows TritCantor.Delay.nz_f theorem [propext]
+ROOT Cantor.Rows TritCantor.Delay.nz_t theorem [propext]
+ROOT Cantor.Rows TritCantor.Delay.row_ok theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Rows TritCantor.Delay.step_mask theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Saving Cantor.Saving._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Cantor.Saving Cantor.Saving._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.Saving Cantor.Saving._auxLemma.3 theorem [propext]
+ROOT Cantor.Saving Cantor.Saving._auxLemma.4 theorem [propext]
+ROOT Cantor.Saving Cantor.Saving._auxLemma.5 theorem [propext]
+ROOT Cantor.Saving TritCantor.Saving.double definition [Quot.sound,propext]
+ROOT Cantor.Saving TritCantor.Saving.double.eq_1 theorem [Quot.sound,propext]
+ROOT Cantor.Saving TritCantor.Saving.gap_dimension theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Saving TritCantor.Saving.gap_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Saving TritCantor.Saving.improved definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Saving TritCantor.Saving.improved.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Saving TritCantor.Saving.improved.proof_1 theorem []
+ROOT Cantor.Saving TritCantor.Saving.improved_exponent theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Saving TritCantor.Saving.improved_gt_one theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Saving TritCantor.Saving.saved_pairs theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Saving TritCantor.Saving.saved_single theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Saving TritCantor.Saving.two_levels theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ShiftSaving Cantor.ShiftSaving._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ShiftSaving TritCantor.Saving.improved_lower theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ShiftSaving TritCantor.Saving.known_template theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ShiftSaving TritCantor.Saving.power_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ShiftSaving TritCantor.Saving.rounded_strict theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ShiftSaving TritCantor.Saving.shallow definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ShiftSaving TritCantor.Saving.shallow.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ShiftSaving TritCantor.Saving.starts_strict theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ShiftSaving TritCantor.Saving.triple_strict theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ShiftSaving TritCantor.depth.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs Cantor.Signs._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs Cantor.Signs._auxLemma.2 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs Cantor.Signs._auxLemma.3 theorem []
+ROOT Cantor.Signs Cantor.Signs._auxLemma.4 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs Cantor.Signs._auxLemma.5 theorem [propext]
+ROOT Cantor.Signs Cantor.Signs._auxLemma.6 theorem [propext]
+ROOT Cantor.Signs Cantor.Signs._auxLemma.7 theorem [propext]
+ROOT Cantor.Signs TritCantor.Distinct definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.Form.orient definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.Form.orient.proof_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.Form.orient_clean theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.Form.orient_ne theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.Form.orient_pre theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.Form.orient_sign theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.all_ones_exists theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.all_unit_maxima theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.clean_reflect theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.complementForm definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.complementForm.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.complementForm.proof_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.complement_witness theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.fullSpectrum definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.neg_residue theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.ones definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.ones.proof_1 theorem []
+ROOT Cantor.Signs TritCantor.ones_eq theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.ones_pre theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.opposite_zero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.orient_triple theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.pair_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.reflect_iff theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.signed_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.unit_residue theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.unrestricted_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Signs TritCantor.unrestricted_hom theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.SixSharp Cantor.SixSharp._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Cantor.SixSharp Cantor.SixSharp._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.SixSharp Cantor.SixSharp._auxLemma.3 theorem [propext]
+ROOT Cantor.SixSharp TritCantor.Extra.affine theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.SixSharp TritCantor.Extra.exact_visits theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.SixSharp TritCantor.Extra.many theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.SixSharp TritCantor.Extra.reused_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.SixSharp TritCantor.Extra.sharp_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.Levels definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.Spread definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.Trident definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.Valid definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.arbitrary_family theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.binary_leaves theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.family definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.family_dimension theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.level_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.level_data theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.trident_growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Slopes TritCantor.works_family theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special Cantor.Special._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.Blocks.absorb theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.Blocks.exact_count theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.Blocks.explicit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.Blocks.multiple theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.Blocks.ordinary theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.Blocks.residue theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.Blocks.rounded theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.Blocks.scales theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.Blocks.spacing theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.Blocks.visit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.Orbit.indices.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.hit.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Special TritCantor.starts.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.Growth.assouad theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.assouadDim definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.boxDim definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.box_assouad theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.exceptional_packing theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.haus_box theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.haus_pack theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.packDim definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.pack_box theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.pack_estimate theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.pack_limit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.pack_mono theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.pack_three theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.pack_upper theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.same_dimensions theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.sharp_all theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Spectra TritCantor.three_assouad theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Starts Cantor.Starts._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Starts TritCantor.depth definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Starts TritCantor.gap_power theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Starts TritCantor.hit definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Starts TritCantor.hit_even theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Starts TritCantor.hit_four theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Starts TritCantor.period_injection theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Starts TritCantor.powerForm.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Starts TritCantor.starts definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Starts TritCantor.starts_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Starts TritCantor.starts_even_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.G definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.G.proof_1 theorem []
+ROOT Cantor.Telescope TritCantor.Delay.G.proof_2 theorem []
+ROOT Cantor.Telescope TritCantor.Delay.K definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.K.proof_1 theorem []
+ROOT Cantor.Telescope TritCantor.Delay.K.proof_2 theorem []
+ROOT Cantor.Telescope TritCantor.Delay.Valid.fault_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.Valid.fixed_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.Valid.second_path theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.apos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.charge_cost theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.first_eq theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.first_path theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.gain definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.gain.proof_1 theorem []
+ROOT Cantor.Telescope TritCantor.Delay.gain.proof_2 theorem []
+ROOT Cantor.Telescope TritCantor.Delay.gpos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.kpos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.lle theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.loss definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.loss.proof_1 theorem []
+ROOT Cantor.Telescope TritCantor.Delay.loss.proof_2 theorem []
+ROOT Cantor.Telescope TritCantor.Delay.lpos theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.second_eq theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Telescope TritCantor.Delay.telescope theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Templates Cantor.Templates._auxLemma.1 theorem []
+ROOT Cantor.Templates TritCantor.clean_zero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Templates TritCantor.no_arithmetic_progression theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Templates TritCantor.no_nonzero theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Templates TritCantor.power_valid theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Templates TritCantor.same_depth_empty theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Templates TritCantor.template definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Templates TritCantor.template_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Templates TritCantor.template_boxes theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Templates TritCantor.template_mem theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Thirteen TritCantor.Thirteen.Y definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Thirteen TritCantor.Thirteen.Y.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Thirteen TritCantor.Thirteen.Y.proof_1 theorem []
+ROOT Cantor.Thirteen TritCantor.Thirteen.Y.proof_2 theorem []
+ROOT Cantor.Thirteen TritCantor.Thirteen.Y.proof_3 theorem []
+ROOT Cantor.Thirteen TritCantor.Thirteen.dimensions theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Thirteen TritCantor.Thirteen.growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Thirteen TritCantor.Thirteen.left theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Thirteen TritCantor.Thirteen.lower theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Thirteen TritCantor.Thirteen.right theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Thirteen TritCantor.Thirteen.thick theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ThreeDistances Cantor.ThreeDistances._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Cantor.ThreeDistances Cantor.ThreeDistances._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.ThreeDistances TritCantor.Extra.count theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ThreeDistances TritCantor.Extra.growth theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ThreeDistances TritCantor.Extra.higher theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.ThreeDistances TritCantor.Extra.place theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper Cantor.Upper._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Cantor.Upper Cantor.Upper._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.Growth definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.Growth.global_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.boxes definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.boxes.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.cylinder definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.cylinder.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.gap_exists theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.growth_of_samples theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.idx.eq_1 theorem []
+ROOT Cantor.Upper TritCantor.many_upper theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.mem_boxes theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.representatives theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.span_of_prefix theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.three_forms theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.triple_upper theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Upper TritCantor.two_gaps theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Visits TritCantor.integerForm definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Visits TritCantor.integerForm.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Visits TritCantor.integer_valid theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Visits TritCantor.nat_unit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Visits TritCantor.odd_visits theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Visits TritCantor.special definition [propext]
+ROOT Cantor.Visits TritCantor.special.eq_1 theorem [propext]
+ROOT Cantor.Visits TritCantor.special_inj theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Visits TritCantor.visits definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Visits TritCantor.visits_lower theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Visits TritCantor.visits_three theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Visits TritCantor.visits_two theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Visits TritCantor.visits_upper theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Words TritCantor.digits_of_pre theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Words TritCantor.shape definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Words TritCantor.shape.proof_1 theorem []
+ROOT Cantor.Words TritCantor.shape_lower theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Words TritCantor.shift_word theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Words TritCantor.single_clean theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Words TritCantor.single_trit theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Words TritCantor.word definition [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Words TritCantor.word.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Words TritCantor.word.proof_1 theorem []
+ROOT Cantor.Words TritCantor.word_digits theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Words TritCantor.word_injection theorem [Classical.choice,Quot.sound,propext]
+ROOT Cantor.Words TritCantor.word_mem theorem [Classical.choice,Quot.sound,propext]
+ROOT CombinedBound CombinedBound._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT CombinedBound CombinedBound.adic theorem [Classical.choice,Quot.sound,propext]
+ROOT CombinedBound CombinedBound.digits theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts Contracts._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Contracts Contracts._auxLemma.2 theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.affine theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.allShifts theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.attaining theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.bounds56 theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.calibrated theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.complement theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.component theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.coupling theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.cubic theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.cylinders theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.digits theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.dyadic theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.estimate theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.exactFifth theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.exactFourth theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.exactSixth theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.explicitConstant theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.extraGap theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.fourBound theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.fourDyadic theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.fourForms theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.fourPowers theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.fourScales theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.fourShifts theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.fourth theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.infinite theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.infiniteAttained theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.knownShifts theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.levels theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.limiting theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.many theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.margin theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.maximum theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.multiDyadic theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.multiPowers theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.multiScales theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.multiShifts theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.multiple theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.multipliers theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.oddFamily theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.offRatio theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.orbitExact theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.orbitScales theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.orbitSpacing theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.orbitSpecial theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.patterns theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.powerAffine theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.powerScales theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.pricedTree theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.progression theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.ratios theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.recurrence theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.refined theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.repeatedLevel theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.residueProduct theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.root theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.rounded theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.separatedInterval theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.separatedPowers theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.separatedScales theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.sextic theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.shortExample theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.signed theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.signedException theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.singleClass theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.sixResidues theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.special theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.strictDim theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.strictFinite theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.strictStarts theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.thirdDistance theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.threeVisits theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.timeRectangle theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.triples theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.uniform theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts VIIProbes.units theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Bipartite Erdos406Lab.Pressure.Bipartite._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Bipartite Erdos406Lab.Pressure.Bipartite._auxLemma.2 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Bipartite Erdos406Lab.Pressure.Bipartite._auxLemma.3 theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Bipartite Erdos406Lab.Pressure.TwoColors definition [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Bipartite Erdos406Lab.Pressure.TwoColors.parts theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Bipartite Erdos406Lab.Pressure.avoids_side theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Bipartite Erdos406Lab.Pressure.bipartite_cover theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Bipartite Erdos406Lab.Pressure.pairs.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Bipartite Erdos406Lab.Pressure.reverse_exchange theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate inductive [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.branch_invariant theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.branch_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.casesOn definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.cost definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.cost_gt theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.cost_last theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.cost_lt theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.cost_mul theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.cost_pos theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.cost_rec theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.cost_step theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.cost_zero theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.den definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.den.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.eq theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.gt_one theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.large theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.mk constructor [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.noConfusion definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.noConfusionType definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.num definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.num.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.pos theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.potential definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.potential.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.potential_pos theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.potential_rec theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.rec recursor [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.recOn definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.x_pos theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.y_pos theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cost Erdos406Lab.Pressure.Rate.zero_branch theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover._auxLemma.1 theorem [propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover._auxLemma.2 theorem [propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover._auxLemma.3 theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover._auxLemma.4 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover._auxLemma.5 theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover._auxLemma.6 theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover._auxLemma.7 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover._auxLemma.8 theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.avoids_exchange theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.card_exchange theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.diff definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.diff.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.double_cover_directed theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.exchange definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.exchange.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.exchange_mem theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.exchange_twice theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.inter_exchange theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.part definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.part.proof_1 theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.part_spec theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.union_exchange theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.Cover.weight_le theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.avoids definition [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.double_cover theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.pairs definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.single definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Cover Erdos406Lab.Pressure.single.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Distances Erdos406Lab.Pressure.Distances._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Distances Erdos406Lab.Pressure.avoids_signed theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Distances Erdos406Lab.Pressure.distance_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Distances Erdos406Lab.Pressure.signedDistances definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Distances Erdos406Lab.Pressure.signedDistances.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Distances Erdos406Lab.Pressure.signed_card theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Distances Erdos406Lab.Pressure.single_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Distances Erdos406Lab.Pressure.single_signed theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Offsets._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Offsets._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Offsets._auxLemma.3 theorem [propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted inductive []
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted.bounded theorem []
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted.casesOn definition []
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted.count_absent theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted.increasing theorem []
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted.mk constructor []
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted.noConfusion definition []
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted.noConfusionType definition []
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted.past theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted.prod_free theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted.rec recursor []
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.Sorted.recOn definition []
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.available_le theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.blocked definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.blocked.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.mem_blocked theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.mem_offsets theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.next_free theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.offsets definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.offsets.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Offsets Erdos406Lab.Pressure.sort_offsets theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Pairs Erdos406Lab.Pressure.Rate.swap theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Pairs Erdos406Lab.Pressure.available theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Pairs Erdos406Lab.Pressure.pairs_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Pairs Erdos406Lab.Pressure.pairs_right theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Pairs Erdos406Lab.Pressure.pairs_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Pairs Erdos406Lab.Pressure.pairs_swap theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Progression Erdos406Lab.Pressure.Progression definition []
+ROOT Erdos406Lab.Pressure.Progression Erdos406Lab.Pressure.Progression._auxLemma.1 theorem []
+ROOT Erdos406Lab.Pressure.Progression Erdos406Lab.Pressure.Progression._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Progression Erdos406Lab.Pressure.Rate.den_le_num theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Progression Erdos406Lab.Pressure.Rate.exact_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Progression Erdos406Lab.Pressure.Rate.num_full theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Progression Erdos406Lab.Pressure.prefix_le theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Progression Erdos406Lab.Pressure.prefix_sum theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Progression Erdos406Lab.Pressure.progression_lower theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Progression Erdos406Lab.Pressure.tests_initial theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Roots Erdos406Lab.Pressure.DistanceRate definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Roots Erdos406Lab.Pressure.Rate.le theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Roots Erdos406Lab.Pressure.square_rate theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Roots Erdos406Lab.Pressure.unique_distance_rate theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Roots Erdos406Lab.Pressure.unique_rate theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Sharp Erdos406Lab.Pressure.balanced definition []
+ROOT Erdos406Lab.Pressure.Sharp Erdos406Lab.Pressure.balanced_prog theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Sharp Erdos406Lab.Pressure.balanced_sorted theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Sharp Erdos406Lab.Pressure.odds definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Sharp Erdos406Lab.Pressure.odds.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Sharp Erdos406Lab.Pressure.odds_card theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Sharp Erdos406Lab.Pressure.odds_colored theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Sharp Erdos406Lab.Pressure.odds_valid theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Sharp Erdos406Lab.Pressure.sharp_odds theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Sharp Erdos406Lab.Pressure.signed_neg theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Sharp Erdos406Lab.Pressure.signed_odds theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Tree Erdos406Lab.Pressure.Tree._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Tree Erdos406Lab.Pressure.Tree._auxLemma.2 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Tree Erdos406Lab.Pressure.bound_tree theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Tree Erdos406Lab.Pressure.card_sites theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Tree Erdos406Lab.Pressure.mem_sites theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Tree Erdos406Lab.Pressure.sites definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Tree Erdos406Lab.Pressure.sites.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Tree Erdos406Lab.Pressure.sites_succ theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Tree Erdos406Lab.Pressure.sum_fork theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.Word._auxLemma.1 theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.Word._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.Word._auxLemma.3 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.den_insert theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.sum_weights theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.tests definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.tests.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.tests_insert theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.top definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.top.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.top_eq theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.weight definition [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.weight.eq_1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.weight_insert theorem [Classical.choice,Quot.sound,propext]
+ROOT Erdos406Lab.Pressure.Word Erdos406Lab.Pressure.word_product theorem [Classical.choice,Quot.sound,propext]
+ROOT Maximum Maximum.sharp theorem [Classical.choice,Quot.sound,propext]
+ROOT Readback Readback._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Readback Readback._auxLemma.2 theorem [Classical.choice,Quot.sound,propext]
+ROOT Readback Readback._auxLemma.3 theorem [propext]
+ROOT Readback Readback.example28 theorem [Classical.choice,Quot.sound,propext]
+ROOT Readback Readback.integers theorem [Classical.choice,Quot.sound,propext]
+ROOT Readback Readback.largeInterval theorem [Classical.choice,Quot.sound,propext]
+ROOT Readback Readback.ordinaryProduct theorem [Classical.choice,Quot.sound,propext]
+ROOT Readback Readback.six theorem [Classical.choice,Quot.sound,propext]
+ROOT Readback Readback.sixDimension theorem [Classical.choice,Quot.sound,propext]
+ROOT Readback Readback.sixPowers theorem [Classical.choice,Quot.sound,propext]
+ROOT Spacing Spacing._auxLemma.1 theorem [propext]
+ROOT Spacing Spacing._auxLemma.2 theorem [Quot.sound,propext]
+ROOT Spacing Spacing._auxLemma.3 theorem [propext]
+ROOT Spacing TritCantor.Spacing.Segment definition [Classical.choice,Quot.sound,propext]
+ROOT Spacing TritCantor.Spacing.Segment.proof_1 theorem []
+ROOT Spacing TritCantor.Spacing.check definition [propext]
+ROOT Spacing TritCantor.Spacing.check._sunfold definition [propext]
+ROOT Spacing TritCantor.Spacing.check.eq_1 theorem [propext]
+ROOT Spacing TritCantor.Spacing.check.eq_2 theorem [propext]
+ROOT Spacing TritCantor.Spacing.check.match_1 definition []
+ROOT Spacing TritCantor.Spacing.checked theorem [Classical.choice,Quot.sound,propext]
+ROOT Spacing TritCantor.Spacing.exhaust theorem [Classical.choice,Quot.sound,propext]
+ROOT Spacing TritCantor.Spacing.gap theorem [Classical.choice,Quot.sound,propext]
+ROOT Spacing TritCantor.Spacing.glue theorem [Classical.choice,Quot.sound,propext]
+ROOT Spacing TritCantor.Spacing.power definition []
+ROOT Spacing TritCantor.Spacing.power._sunfold definition []
+ROOT Spacing TritCantor.Spacing.power.eq_1 theorem []
+ROOT Spacing TritCantor.Spacing.power.eq_2 theorem []
+ROOT Spacing TritCantor.Spacing.power.match_1 definition []
+ROOT Spacing TritCantor.Spacing.power_spec theorem [Quot.sound,propext]
+ROOT Spacing TritCantor.Spacing.sparse definition []
+ROOT Spacing TritCantor.Spacing.sparse._sunfold definition []
+ROOT Spacing TritCantor.Spacing.sparse.eq_1 theorem []
+ROOT Spacing TritCantor.Spacing.sparse.eq_2 theorem []
+ROOT Spacing TritCantor.Spacing.sparse.match_1 definition []
+ROOT Spacing TritCantor.Spacing.sparse_mem theorem [Classical.choice,Quot.sound,propext]
+ROOT Spacing TritCantor.Spacing.strip theorem [Classical.choice,Quot.sound,propext]
+ROOT Spacing TritCantor.Spacing.test definition [propext]
+ROOT Spacing TritCantor.Spacing.test_sound theorem [Classical.choice,Quot.sound,propext]
+ROOT Spacing TritCantor.Spacing.total definition []
+ROOT Spacing TritCantor.Spacing.total._sunfold definition []
+ROOT Spacing TritCantor.Spacing.total.eq_1 theorem []
+ROOT Spacing TritCantor.Spacing.total.eq_2 theorem []
+ROOT Spacing TritCantor.Spacing.total.eq_3 theorem []
+ROOT Spacing TritCantor.Spacing.total.match_1 definition []
+ROOT Spacing TritCantor.Spacing.total_eq theorem [Classical.choice,Quot.sound,propext]
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.check.match_1.eq_1 theorem []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.check.match_1.eq_2 theorem []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.check.match_1.splitter definition []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.power.match_1.eq_1 theorem []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.power.match_1.eq_2 theorem []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.power.match_1.splitter definition []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.sparse.match_1.eq_1 theorem []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.sparse.match_1.eq_2 theorem []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.sparse.match_1.splitter definition []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.total.match_1.eq_1 theorem []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.total.match_1.eq_2 theorem []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.total.match_1.eq_3 theorem []
+ROOT Spacing _private.Spacing.0.TritCantor.Spacing.total.match_1.splitter definition []
+ROOT SpacingResult SpacingResult._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingResult VIIInterval.achieved theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingResult VIIInterval.boundary theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingResult VIIInterval.interval theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingResult VIIInterval.natural theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingResult VIIInterval.ordinary theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingResult VIIInterval.separation theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_0_102 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_0_1639 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_0_204 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_0_3279 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_0_409 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_0_51 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_0_6558 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_0_819 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1024_1075 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1024_1126 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1024_1229 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_102_153 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_102_204 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1075_1126 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1126_1177 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1126_1229 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1177_1229 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1229_1280 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1229_1331 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1229_1434 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1229_1639 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1280_1331 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1331_1382 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1331_1434 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1382_1434 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1434_1485 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1434_1536 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1434_1639 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1485_1536 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1536_1587 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1536_1639 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_153_204 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1587_1639 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1639_1690 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1639_1741 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1639_1844 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1639_2049 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1639_2459 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1639_3279 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1690_1741 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1741_1792 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1741_1844 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1792_1844 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1844_1895 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1844_1946 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1844_2049 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1895_1946 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1946_1997 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1946_2049 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_1997_2049 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2049_2100 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2049_2151 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2049_2254 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2049_2459 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_204_255 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_204_306 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_204_409 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2100_2151 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2151_2202 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2151_2254 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2202_2254 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2254_2305 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2254_2356 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2254_2459 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2305_2356 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2356_2407 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2356_2459 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2407_2459 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2459_2510 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2459_2561 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2459_2664 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2459_2869 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2459_3279 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2510_2561 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_255_306 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2561_2612 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2561_2664 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2612_2664 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2664_2715 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2664_2766 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2664_2869 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2715_2766 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2766_2817 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2766_2869 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2817_2869 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2869_2920 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2869_2971 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2869_3074 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2869_3279 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2920_2971 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2971_3022 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_2971_3074 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3022_3074 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_306_357 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_306_409 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3074_3125 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3074_3176 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3074_3279 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3125_3176 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3176_3227 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3176_3279 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3227_3279 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3279_3330 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3279_3381 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3279_3483 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3279_3688 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3279_4098 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3279_4918 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3279_6558 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3330_3381 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3381_3432 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3381_3483 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3432_3483 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3483_3534 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3483_3585 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3483_3688 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3534_3585 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_357_409 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3585_3636 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3585_3688 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3636_3688 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3688_3739 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3688_3790 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3688_3893 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3688_4098 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3739_3790 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3790_3841 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3790_3893 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3841_3893 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3893_3944 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3893_3995 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3893_4098 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3944_3995 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3995_4046 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_3995_4098 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4046_4098 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4098_4149 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4098_4200 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4098_4303 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4098_4508 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4098_4918 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_409_460 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_409_511 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_409_614 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_409_819 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4149_4200 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4200_4251 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4200_4303 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4251_4303 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4303_4354 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4303_4405 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4303_4508 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4354_4405 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4405_4456 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4405_4508 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4456_4508 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4508_4559 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4508_4610 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4508_4713 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4508_4918 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4559_4610 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_460_511 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4610_4661 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4610_4713 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4661_4713 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4713_4764 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4713_4815 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4713_4918 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4764_4815 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4815_4866 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4815_4918 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4866_4918 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4918_4969 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4918_5020 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4918_5123 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4918_5328 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4918_5738 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4918_6558 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_4969_5020 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5020_5071 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5020_5123 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5071_5123 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_511_562 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_511_614 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5123_5174 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5123_5225 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5123_5328 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5174_5225 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_51_102 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5225_5276 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5225_5328 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5276_5328 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5328_5379 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5328_5430 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5328_5533 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5328_5738 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5379_5430 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5430_5481 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5430_5533 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5481_5533 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5533_5584 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5533_5635 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5533_5738 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5584_5635 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_562_614 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5635_5686 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5635_5738 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5686_5738 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5738_5789 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5738_5840 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5738_5943 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5738_6148 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5738_6558 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5789_5840 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5840_5891 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5840_5943 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5891_5943 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5943_5994 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5943_6045 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5943_6148 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_5994_6045 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6045_6096 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6045_6148 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6096_6148 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6148_6199 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6148_6250 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6148_6353 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6148_6558 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_614_665 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_614_716 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_614_819 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6199_6250 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6250_6301 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6250_6353 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6301_6353 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6353_6404 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6353_6455 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6353_6558 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6404_6455 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6455_6506 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6455_6558 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_6506_6558 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_665_716 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_716_767 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_716_819 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_767_819 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_819_1024 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_819_1229 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_819_1639 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_819_870 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_819_921 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_870_921 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_921_1024 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_921_972 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.batch_972_1024 theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.certified theorem [Classical.choice,Quot.sound,propext]
+ROOT SpacingTable TritCantor.Spacing.expected theorem []
+ROOT Strict Strict._auxLemma.1 theorem [Classical.choice,Quot.sound,propext]
+ROOT Strict Strict.digits theorem [Classical.choice,Quot.sound,propext]
+ROOT Strict Strict.gap theorem [Classical.choice,Quot.sound,propext]
+ROOT Strict Strict.interval theorem [Classical.choice,Quot.sound,propext]
+COMPILER Boundary Boundary.live.match_1._cstage1 unsafe
+COMPILER Boundary _private.Boundary.0.Boundary.live.match_1.splitter._cstage1 unsafe
+COMPILER Boundary _private.Boundary.0.Boundary.live.match_1.splitter._cstage2 unsafe
+COMPILER Boundary _private.Boundary.0.Boundary.live.match_1.splitter._rarg._cstage2 unsafe
+COMPILER Cantor.Blocks TritCantor.Blocks.X._cstage1 unsafe
+COMPILER Cantor.Blocks TritCantor.Blocks.X._cstage2 unsafe
+COMPILER Cantor.Blocks TritCantor.Blocks.sixBits._cstage1 unsafe
+COMPILER Cantor.Blocks TritCantor.Blocks.sixBits._cstage2 unsafe
+COMPILER Cantor.Digits TritCantor.cantorSet._cstage1 unsafe
+COMPILER Cantor.Digits TritCantor.cantorSet._cstage2 unsafe
+COMPILER Cantor.Even TritCantor.core._cstage1 unsafe
+COMPILER Cantor.Even TritCantor.core._cstage2 unsafe
+COMPILER Cantor.Even TritCantor.evenSet._cstage1 unsafe
+COMPILER Cantor.Even TritCantor.evenSet._cstage2 unsafe
+COMPILER Cantor.ExtraCost TritCantor.Extra.bad._cstage1 unsafe
+COMPILER Cantor.ExtraCost TritCantor.Extra.bad._cstage2 unsafe
+COMPILER Cantor.ExtraCost TritCantor.Extra.bit._cstage1 unsafe
+COMPILER Cantor.ExtraCost TritCantor.Extra.bit._cstage2 unsafe
+COMPILER Cantor.ExtraCost TritCantor.Extra.hit._closed_1._cstage2 unsafe
+COMPILER Cantor.ExtraCost TritCantor.Extra.hit._cstage1 unsafe
+COMPILER Cantor.ExtraCost TritCantor.Extra.hit._cstage2 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.A._cstage1 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.A._cstage2 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.B._cstage1 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.B._cstage2 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.C._cstage1 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.C._cstage2 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.D._cstage1 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.D._cstage2 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.E._cstage1 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.E._cstage2 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.next._cstage1 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.next._cstage2 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.old._cstage1 unsafe
+COMPILER Cantor.FourWeights TritCantor.Paired.old._cstage2 unsafe
+COMPILER Cantor.Infinite TritCantor.infiniteExample._cstage1 unsafe
+COMPILER Cantor.Infinite TritCantor.infiniteExample._cstage2 unsafe
+COMPILER Cantor.Limit TritCantor.exceptional._cstage1 unsafe
+COMPILER Cantor.Limit TritCantor.exceptional._cstage2 unsafe
+COMPILER Cantor.Mask TritCantor.Delay.U._cstage1 unsafe
+COMPILER Cantor.Mask TritCantor.Delay.U._cstage2 unsafe
+COMPILER Cantor.Mask TritCantor.Delay.W._cstage1 unsafe
+COMPILER Cantor.Mask TritCantor.Delay.W._cstage2 unsafe
+COMPILER Cantor.Mask TritCantor.Delay.fee._cstage1 unsafe
+COMPILER Cantor.Mask TritCantor.Delay.fee._cstage2 unsafe
+COMPILER Cantor.Mask TritCantor.Delay.move._cstage1 unsafe
+COMPILER Cantor.Mask TritCantor.Delay.move._cstage2 unsafe
+COMPILER Cantor.Mask TritCantor.Delay.stepCost._cstage1 unsafe
+COMPILER Cantor.Mask TritCantor.Delay.stepCost._cstage2 unsafe
+COMPILER Cantor.Orbit TritCantor.Orbit.dyadic._cstage1 unsafe
+COMPILER Cantor.Orbit TritCantor.Orbit.dyadic._cstage2 unsafe
+COMPILER Cantor.Patterns TritCantor.idx._cstage1 unsafe
+COMPILER Cantor.Patterns TritCantor.idx._cstage2 unsafe
+COMPILER Cantor.Quartets TritCantor.Quartets.visits4._cstage1 unsafe
+COMPILER Cantor.Quartets TritCantor.Quartets.visits4._cstage2 unsafe
+COMPILER Cantor.Ratio TritCantor.sep._cstage1 unsafe
+COMPILER Cantor.Ratio TritCantor.sep._cstage2 unsafe
+COMPILER Cantor.Repair TritCantor.Saving.offsets4._cstage1 unsafe
+COMPILER Cantor.Repair TritCantor.Saving.offsets4._cstage2 unsafe
+COMPILER Cantor.Rows TritCantor.Delay.nz._closed_1._cstage2 unsafe
+COMPILER Cantor.Rows TritCantor.Delay.nz._cstage1 unsafe
+COMPILER Cantor.Rows TritCantor.Delay.nz._cstage2 unsafe
+COMPILER Cantor.ShiftSaving TritCantor.Saving.shallow._cstage1 unsafe
+COMPILER Cantor.ShiftSaving TritCantor.Saving.shallow._cstage2 unsafe
+COMPILER Cantor.Starts TritCantor.depth._cstage1 unsafe
+COMPILER Cantor.Starts TritCantor.depth._cstage2 unsafe
+COMPILER Cantor.Thirteen TritCantor.Thirteen.Y._cstage1 unsafe
+COMPILER Cantor.Thirteen TritCantor.Thirteen.Y._cstage2 unsafe
+COMPILER Cantor.Visits TritCantor.special._cstage1 unsafe
+COMPILER Cantor.Visits TritCantor.special._cstage2 unsafe
+COMPILER Spacing TritCantor.Spacing.check.match_1._cstage1 unsafe
+COMPILER Spacing TritCantor.Spacing.power.match_1._cstage1 unsafe
+COMPILER Spacing TritCantor.Spacing.sparse.match_1._cstage1 unsafe
+COMPILER Spacing TritCantor.Spacing.total.match_1._cstage1 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.check.match_1.splitter._cstage1 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.check.match_1.splitter._cstage2 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.check.match_1.splitter._rarg._cstage2 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.power.match_1.splitter._cstage1 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.power.match_1.splitter._cstage2 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.power.match_1.splitter._rarg._cstage2 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.sparse.match_1.splitter._cstage1 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.sparse.match_1.splitter._cstage2 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.sparse.match_1.splitter._rarg._cstage2 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.total.match_1.splitter._cstage1 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.total.match_1.splitter._cstage2 unsafe
+COMPILER Spacing _private.Spacing.0.TritCantor.Spacing.total.match_1.splitter._rarg._cstage2 unsafe
+LINK Boundary.cannot Boundary.clears
+LINK Boundary.cannot Boundary.clears_of_clean
+LINK Boundary.cannot Boundary.last
+LINK Boundary.cannot Boundary.live
+LINK Boundary.cannot Boundary.modular
+LINK Boundary.cannot Boundary.ok
+LINK Boundary.cannot Boundary.ok_of_pair
+LINK Boundary.cannot Boundary.periodic
+LINK Boundary.cannot Boundary.power_mod
+LINK Boundary.cannot Boundary.survives
+LINK Boundary.cannot TritCantor.Blocks.visit
+LINK Boundary.cannot TritCantor.Spacing.power_spec
+LINK Boundary.cannot TritCantor.Spacing.strip
+LINK Boundary.cannot TritCantor.pre_succ
+LINK CombinedBound.digits CombinedBound.adic
+LINK CombinedBound.digits Nat.digits
+LINK CombinedBound.digits TritCantor.Blocks.rounded
+LINK CombinedBound.digits TritCantor.Spacing.certified
+LINK CombinedBound.digits TritCantor.Spacing.exhaust
+LINK CombinedBound.digits TritCantor.digit_bridge
+LINK CombinedBound.digits VIIInterval.separation
+LINK CombinedBound.digits VIIProbes.orbitSpecial
+LINK Maximum.sharp Erdos406Lab.Pressure.sharp_odds
+LINK Maximum.sharp Erdos406Lab.Pressure.unique_distance_rate
+LINK Maximum.sharp TritCantor.Extra.count
+LINK Maximum.sharp TritCantor.Growth.dimension
+LINK Maximum.sharp TritCantor.Normalized.prefactor
+LINK Maximum.sharp TritCantor.Paired.coupled
+LINK Maximum.sharp TritCantor.exact_dimension
+LINK Maximum.sharp TritCantor.level_bound
+LINK Maximum.sharp TritCantor.marking
+LINK Maximum.sharp TritCantor.odd_dimension
+LINK Readback.largeInterval TritCantor.digit_bridge
+LINK Readback.largeInterval VIIProbes.refined
+LINK Readback.sixPowers Readback.six
+LINK Readback.sixPowers VIIProbes.digits
+LINK Readback.sixPowers VIIProbes.orbitExact
+LINK Strict.digits Boundary.cannot
+LINK Strict.digits Boundary.last
+LINK Strict.digits Nat.digits
+LINK Strict.digits Strict.gap
+LINK Strict.digits Strict.interval
+LINK Strict.digits TritCantor.Blocks.spacing
+LINK Strict.digits TritCantor.Spacing.certified
+LINK Strict.digits TritCantor.digit_bridge
+LINK Strict.digits VIIInterval.separation
+LINK VIIInterval.achieved VIIInterval.ordinary
+LINK VIIInterval.boundary TritCantor.Spacing.power_spec
+LINK VIIInterval.boundary TritCantor.Spacing.test_sound
+LINK VIIInterval.ordinary Nat.digits
+LINK VIIInterval.ordinary TritCantor.Blocks.below
+LINK VIIInterval.ordinary TritCantor.Blocks.forced
+LINK VIIInterval.ordinary TritCantor.Blocks.recurrence
+LINK VIIInterval.ordinary TritCantor.Blocks.table
+LINK VIIInterval.ordinary TritCantor.Blocks.visit
+LINK VIIInterval.ordinary TritCantor.Orbit.even
+LINK VIIInterval.ordinary TritCantor.Spacing.certified
+LINK VIIInterval.ordinary TritCantor.Spacing.checked
+LINK VIIInterval.ordinary TritCantor.Spacing.exhaust
+LINK VIIInterval.ordinary TritCantor.Spacing.expected
+LINK VIIInterval.ordinary TritCantor.Spacing.gap
+LINK VIIInterval.ordinary TritCantor.Spacing.glue
+LINK VIIInterval.ordinary TritCantor.Spacing.power_spec
+LINK VIIInterval.ordinary TritCantor.Spacing.sparse_mem
+LINK VIIInterval.ordinary TritCantor.Spacing.strip
+LINK VIIInterval.ordinary TritCantor.Spacing.test_sound
+LINK VIIInterval.ordinary TritCantor.Spacing.total_eq
+LINK VIIInterval.ordinary TritCantor.digit_bridge
+LINK VIIInterval.ordinary TritCantor.four_injective
+LINK VIIInterval.ordinary VIIInterval.interval
+LINK VIIInterval.ordinary VIIInterval.natural
+LINK VIIInterval.ordinary VIIInterval.separation
+LINK VIIProbes.affine TritCantor.affine_dimension
+LINK VIIProbes.affine TritCantor.block_pair
+LINK VIIProbes.affine TritCantor.both_triple
+LINK VIIProbes.affine TritCantor.three_forms
+LINK VIIProbes.affine TritCantor.triple_upper
+LINK VIIProbes.allShifts TritCantor.Delay.Valid.lock
+LINK VIIProbes.allShifts TritCantor.Delay.Valid.sample
+LINK VIIProbes.allShifts TritCantor.Delay.Valid.tied
+LINK VIIProbes.allShifts TritCantor.Delay.choose_base
+LINK VIIProbes.allShifts TritCantor.Delay.pair_check
+LINK VIIProbes.allShifts TritCantor.Delay.strict_count
+LINK VIIProbes.allShifts TritCantor.Saving.improved_exponent
+LINK VIIProbes.allShifts TritCantor.Saving.mean_bound
+LINK VIIProbes.allShifts TritCantor.digit_bridge
+LINK VIIProbes.allShifts TritCantor.period_injection
+LINK VIIProbes.allShifts TritCantor.power_ratio
+LINK VIIProbes.bounds56 TritCantor.Extra.affine
+LINK VIIProbes.bounds56 TritCantor.Extra.fork
+LINK VIIProbes.bounds56 TritCantor.Extra.higher
+LINK VIIProbes.bounds56 TritCantor.Extra.reused_growth
+LINK VIIProbes.bounds56 TritCantor.Extra.sharp_growth
+LINK VIIProbes.bounds56 TritCantor.Paired.coupled
+LINK VIIProbes.bounds56 TritCantor.level_bound
+LINK VIIProbes.bounds56 TritCantor.trident_growth
+LINK VIIProbes.calibrated TritCantor.decimal_step
+LINK VIIProbes.calibrated TritCantor.exponent_bracket
+LINK VIIProbes.calibrated TritCantor.precise_root
+LINK VIIProbes.complement TritCantor.clean_reflect
+LINK VIIProbes.complement TritCantor.ones_eq
+LINK VIIProbes.complement TritCantor.ones_pre
+LINK VIIProbes.component TritCantor.Blocks.bounds
+LINK VIIProbes.component TritCantor.Blocks.dimensions
+LINK VIIProbes.component TritCantor.Blocks.interval
+LINK VIIProbes.component TritCantor.Blocks.recurrence
+LINK VIIProbes.component TritCantor.Blocks.table
+LINK VIIProbes.component TritCantor.Blocks.within
+LINK VIIProbes.component TritCantor.exact_dimension
+LINK VIIProbes.coupling TritCantor.Delay.below_zero
+LINK VIIProbes.coupling TritCantor.Delay.digit_ne
+LINK VIIProbes.coupling TritCantor.Delay.mixed_fixes
+LINK VIIProbes.coupling TritCantor.Paired.coupled
+LINK VIIProbes.coupling TritCantor.forced_equal
+LINK VIIProbes.cubic TritCantor.Paired.bound
+LINK VIIProbes.cubic TritCantor.Paired.cubic
+LINK VIIProbes.cubic TritCantor.Paired.decimal
+LINK VIIProbes.cubic TritCantor.decimal_step
+LINK VIIProbes.dyadic TritCantor.Delay.all_powers
+LINK VIIProbes.dyadic TritCantor.Orbit.dyadic_pack
+LINK VIIProbes.dyadic TritCantor.Orbit.pull
+LINK VIIProbes.dyadic TritCantor.Orbit.sampled
+LINK VIIProbes.dyadic TritCantor.visits_three
+LINK VIIProbes.estimate TritCantor.rate_excess
+LINK VIIProbes.estimate TritCantor.root_gap
+LINK VIIProbes.exactFifth TritCantor.Extra.count
+LINK VIIProbes.exactFifth TritCantor.Extra.decimal4
+LINK VIIProbes.exactFifth TritCantor.Extra.exact_visits
+LINK VIIProbes.exactFifth TritCantor.Extra.repeated
+LINK VIIProbes.exactFifth TritCantor.Extra.root4
+LINK VIIProbes.exactFifth TritCantor.Extra.sharp_growth
+LINK VIIProbes.exactFifth TritCantor.haus_pack
+LINK VIIProbes.exactFifth TritCantor.odd_dimension
+LINK VIIProbes.exactFifth TritCantor.visits_lower
+LINK VIIProbes.exactFourth TritCantor.Paired.coupled
+LINK VIIProbes.exactFourth TritCantor.Paired.double
+LINK VIIProbes.exactFourth TritCantor.Paired.four_growth
+LINK VIIProbes.exactFourth TritCantor.Paired.pair_two
+LINK VIIProbes.exactFourth TritCantor.Paired.visits_four
+LINK VIIProbes.exactFourth TritCantor.haus_pack
+LINK VIIProbes.exactFourth TritCantor.odd_dimension
+LINK VIIProbes.exactFourth TritCantor.visits_lower
+LINK VIIProbes.exactSixth TritCantor.Extra.decimal5
+LINK VIIProbes.exactSixth TritCantor.Extra.exact_visits
+LINK VIIProbes.exactSixth TritCantor.Extra.growth
+LINK VIIProbes.exactSixth TritCantor.Extra.padded
+LINK VIIProbes.exactSixth TritCantor.Extra.root5
+LINK VIIProbes.exactSixth TritCantor.Extra.sharp_growth
+LINK VIIProbes.exactSixth TritCantor.haus_pack
+LINK VIIProbes.exactSixth TritCantor.odd_dimension
+LINK VIIProbes.exactSixth TritCantor.visits_lower
+LINK VIIProbes.explicitConstant TritCantor.Extra.count
+LINK VIIProbes.explicitConstant TritCantor.Normalized.ceiling_bound
+LINK VIIProbes.explicitConstant TritCantor.Normalized.floor_bound
+LINK VIIProbes.explicitConstant TritCantor.Normalized.prefactor
+LINK VIIProbes.explicitConstant TritCantor.Normalized.promote
+LINK VIIProbes.explicitConstant TritCantor.Normalized.sharper
+LINK VIIProbes.explicitConstant TritCantor.Paired.double_growth
+LINK VIIProbes.explicitConstant TritCantor.Paired.two_step
+LINK VIIProbes.explicitConstant TritCantor.level_bound
+LINK VIIProbes.extraGap TritCantor.Delay.mixed_fixes
+LINK VIIProbes.extraGap TritCantor.Delay.parallel
+LINK VIIProbes.extraGap TritCantor.Delay.shifted_zero
+LINK VIIProbes.fourBound TritCantor.Paired.affine_four
+LINK VIIProbes.fourBound TritCantor.Paired.arrange
+LINK VIIProbes.fourBound TritCantor.Paired.coupled
+LINK VIIProbes.fourBound TritCantor.Paired.distinct_growth
+LINK VIIProbes.fourBound TritCantor.Paired.double
+LINK VIIProbes.fourBound TritCantor.Paired.double_growth
+LINK VIIProbes.fourBound TritCantor.Paired.four_growth
+LINK VIIProbes.fourBound TritCantor.Paired.no_both
+LINK VIIProbes.fourBound TritCantor.Paired.pair_two
+LINK VIIProbes.fourBound TritCantor.Paired.single
+LINK VIIProbes.fourBound TritCantor.Paired.two_pairs
+LINK VIIProbes.fourBound TritCantor.Paired.two_step
+LINK VIIProbes.fourBound TritCantor.Paired.weight_growth
+LINK VIIProbes.fourBound TritCantor.level_bound
+LINK VIIProbes.fourBound TritCantor.trident_growth
+LINK VIIProbes.fourDyadic TritCantor.Orbit.pull
+LINK VIIProbes.fourDyadic TritCantor.Paired.four_growth
+LINK VIIProbes.fourDyadic TritCantor.Quartets.dyadic_pack
+LINK VIIProbes.fourDyadic TritCantor.Quartets.sampled
+LINK VIIProbes.fourForms TritCantor.Delay.High.exclude
+LINK VIIProbes.fourForms TritCantor.Delay.High.no_wider
+LINK VIIProbes.fourForms TritCantor.Delay.High.rectangle
+LINK VIIProbes.fourForms TritCantor.Delay.extra_level
+LINK VIIProbes.fourForms TritCantor.Delay.isolation
+LINK VIIProbes.fourForms TritCantor.Saving.two_levels
+LINK VIIProbes.fourPowers TritCantor.Orbit.even
+LINK VIIProbes.fourPowers TritCantor.Paired.pair_two
+LINK VIIProbes.fourPowers TritCantor.Paired.two_step
+LINK VIIProbes.fourPowers TritCantor.Quartets.uniform
+LINK VIIProbes.fourPowers TritCantor.digit_bridge
+LINK VIIProbes.fourScales TritCantor.Orbit.inj
+LINK VIIProbes.fourScales TritCantor.Orbit.start_prefix
+LINK VIIProbes.fourScales TritCantor.Paired.four_growth
+LINK VIIProbes.fourScales TritCantor.Quartets.enters
+LINK VIIProbes.fourScales TritCantor.Quartets.fixed
+LINK VIIProbes.fourScales TritCantor.Quartets.scales
+LINK VIIProbes.fourShifts TritCantor.Paired.arrange
+LINK VIIProbes.fourShifts TritCantor.Paired.decimal
+LINK VIIProbes.fourShifts TritCantor.Paired.distinct_growth
+LINK VIIProbes.fourShifts TritCantor.Paired.double_growth
+LINK VIIProbes.fourShifts TritCantor.Quartets.uniform
+LINK VIIProbes.fourth TritCantor.Delay.High.rectangle
+LINK VIIProbes.fourth TritCantor.Delay.Valid.tied
+LINK VIIProbes.fourth TritCantor.Delay.family_four
+LINK VIIProbes.fourth TritCantor.Delay.fourth_pack
+LINK VIIProbes.fourth TritCantor.Delay.pair_check
+LINK VIIProbes.fourth TritCantor.Saving.occupancy
+LINK VIIProbes.fourth TritCantor.exponent_bracket
+LINK VIIProbes.fourth TritCantor.visits_three
+LINK VIIProbes.infinite TritCantor.directions_growth
+LINK VIIProbes.infinite TritCantor.directions_infinite
+LINK VIIProbes.infinite TritCantor.infinite_affine
+LINK VIIProbes.infinite TritCantor.rate_excess
+LINK VIIProbes.infiniteAttained TritCantor.even_example
+LINK VIIProbes.infiniteAttained TritCantor.infinite_sharp
+LINK VIIProbes.infiniteAttained TritCantor.infinite_slopes
+LINK VIIProbes.knownShifts TritCantor.Saving.rounded_strict
+LINK VIIProbes.knownShifts TritCantor.digit_bridge
+LINK VIIProbes.limiting TritCantor.even_dimension
+LINK VIIProbes.limiting TritCantor.exceptional_visits
+LINK VIIProbes.margin TritCantor.Saving.improved_exponent
+LINK VIIProbes.margin TritCantor.exponent_bracket
+LINK VIIProbes.maximum Erdos406Lab.Pressure.distance_bound
+LINK VIIProbes.maximum Erdos406Lab.Pressure.sharp_odds
+LINK VIIProbes.maximum TritCantor.block_pair
+LINK VIIProbes.maximum TritCantor.countable_cost
+LINK VIIProbes.maximum TritCantor.exact_dimension
+LINK VIIProbes.maximum TritCantor.global_measure_le
+LINK VIIProbes.maximum TritCantor.main_result
+LINK VIIProbes.maximum TritCantor.marking
+LINK VIIProbes.maximum TritCantor.path_half
+LINK VIIProbes.multiDyadic TritCantor.Extra.few
+LINK VIIProbes.multiDyadic TritCantor.Orbit.pull
+LINK VIIProbes.multiDyadic TritCantor.Paired.four_growth
+LINK VIIProbes.multiDyadic TritCantor.Prescribed.dyadic
+LINK VIIProbes.multiDyadic TritCantor.Prescribed.fixed
+LINK VIIProbes.multiDyadic TritCantor.Prescribed.reduce_times
+LINK VIIProbes.multiPowers TritCantor.Extra.growth
+LINK VIIProbes.multiPowers TritCantor.Orbit.inj
+LINK VIIProbes.multiPowers TritCantor.Paired.double_growth
+LINK VIIProbes.multiPowers TritCantor.Prescribed.fixed
+LINK VIIProbes.multiPowers TritCantor.Prescribed.uniform
+LINK VIIProbes.multiPowers TritCantor.digit_bridge
+LINK VIIProbes.multiScales TritCantor.Extra.sharp_growth
+LINK VIIProbes.multiScales TritCantor.Orbit.inj
+LINK VIIProbes.multiScales TritCantor.Orbit.start_prefix
+LINK VIIProbes.multiScales TritCantor.Paired.four_growth
+LINK VIIProbes.multiScales TritCantor.Prescribed.fixed
+LINK VIIProbes.multiScales TritCantor.Prescribed.scales
+LINK VIIProbes.multiScales TritCantor.Prescribed.to_form
+LINK VIIProbes.multiShifts TritCantor.Extra.count
+LINK VIIProbes.multiShifts TritCantor.Orbit.even
+LINK VIIProbes.multiShifts TritCantor.Paired.coupled
+LINK VIIProbes.multiShifts TritCantor.Prescribed.scales
+LINK VIIProbes.multiShifts TritCantor.Prescribed.uniform
+LINK VIIProbes.multiple TritCantor.Blocks.spacing
+LINK VIIProbes.multiple TritCantor.Blocks.visit
+LINK VIIProbes.multiple TritCantor.digit_bridge
+LINK VIIProbes.multipliers TritCantor.Delay.Valid.sample
+LINK VIIProbes.multipliers TritCantor.Orbit.inj
+LINK VIIProbes.multipliers TritCantor.Orbit.uniform
+LINK VIIProbes.multipliers TritCantor.Saving.improved_exponent
+LINK VIIProbes.multipliers TritCantor.leading_unit
+LINK VIIProbes.multipliers TritCantor.power_ratio
+LINK VIIProbes.offRatio Erdos406Lab.Pressure.Cover.double_cover_directed
+LINK VIIProbes.offRatio TritCantor.Saving.balance
+LINK VIIProbes.offRatio TritCantor.Saving.bumped_sum
+LINK VIIProbes.offRatio TritCantor.Saving.deficit
+LINK VIIProbes.offRatio TritCantor.Saving.exp_average
+LINK VIIProbes.offRatio TritCantor.Saving.half_total
+LINK VIIProbes.offRatio TritCantor.Saving.make_bad
+LINK VIIProbes.offRatio TritCantor.Saving.mult_change
+LINK VIIProbes.offRatio TritCantor.Saving.occupancy
+LINK VIIProbes.offRatio TritCantor.Saving.one_site
+LINK VIIProbes.offRatio TritCantor.Saving.saved_pairs
+LINK VIIProbes.offRatio TritCantor.Saving.weighted_embedding
+LINK VIIProbes.orbitExact TritCantor.Blocks.below
+LINK VIIProbes.orbitExact TritCantor.Blocks.tail
+LINK VIIProbes.orbitExact TritCantor.Orbit.inj
+LINK VIIProbes.orbitScales TritCantor.Orbit.different
+LINK VIIProbes.orbitScales TritCantor.Orbit.even
+LINK VIIProbes.orbitScales TritCantor.Orbit.scales
+LINK VIIProbes.orbitScales TritCantor.Orbit.start_prefix
+LINK VIIProbes.orbitScales TritCantor.four_injective
+LINK VIIProbes.orbitSpacing TritCantor.Blocks.forced
+LINK VIIProbes.orbitSpacing TritCantor.Blocks.residue
+LINK VIIProbes.orbitSpacing TritCantor.four_dist
+LINK VIIProbes.orbitSpecial TritCantor.Blocks.absorb
+LINK VIIProbes.orbitSpecial TritCantor.Blocks.residue
+LINK VIIProbes.orbitSpecial TritCantor.Blocks.rounded
+LINK VIIProbes.patterns TritCantor.arbitrary_family
+LINK VIIProbes.patterns TritCantor.binary_leaves
+LINK VIIProbes.patterns TritCantor.template_bound
+LINK VIIProbes.patterns TritCantor.template_boxes
+LINK VIIProbes.powerAffine TritCantor.Delay.all_powers
+LINK VIIProbes.powerAffine TritCantor.Delay.no_anchor
+LINK VIIProbes.powerAffine TritCantor.Delay.power_dimension
+LINK VIIProbes.powerAffine TritCantor.power_ratio
+LINK VIIProbes.powerScales TritCantor.Delay.Valid.growth
+LINK VIIProbes.powerScales TritCantor.Delay.all_intervals
+LINK VIIProbes.powerScales TritCantor.Delay.even_bound
+LINK VIIProbes.powerScales TritCantor.Saving.saved_single
+LINK VIIProbes.powerScales TritCantor.digit_bridge
+LINK VIIProbes.powerScales TritCantor.period_injection
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.after
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.before
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.both
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.coincide
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.congruent
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.first_sum
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.lock
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.predict
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.record_sum
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.sample
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.second_sum
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.tied
+LINK VIIProbes.pricedTree TritCantor.Delay.Valid.total_charge
+LINK VIIProbes.pricedTree TritCantor.Delay.both_prices
+LINK VIIProbes.pricedTree TritCantor.Delay.mass
+LINK VIIProbes.pricedTree TritCantor.Delay.pair_check
+LINK VIIProbes.pricedTree TritCantor.Delay.single_check
+LINK VIIProbes.progression TritCantor.hit_even
+LINK VIIProbes.progression TritCantor.no_nonzero
+LINK VIIProbes.ratios TritCantor.no_quotient
+LINK VIIProbes.ratios TritCantor.power_ratio
+LINK VIIProbes.recurrence TritCantor.Blocks.alternatives
+LINK VIIProbes.recurrence TritCantor.Blocks.right_pre
+LINK VIIProbes.recurrence TritCantor.Blocks.split
+LINK VIIProbes.refined TritCantor.Normalized.prefactor
+LINK VIIProbes.refined TritCantor.Orbit.inj
+LINK VIIProbes.refined TritCantor.Residues.agrees
+LINK VIIProbes.refined TritCantor.Residues.classes
+LINK VIIProbes.refined TritCantor.Residues.fibers
+LINK VIIProbes.refined TritCantor.Residues.pack
+LINK VIIProbes.repeatedLevel TritCantor.Extra.count
+LINK VIIProbes.repeatedLevel TritCantor.Extra.few
+LINK VIIProbes.repeatedLevel TritCantor.Extra.growth
+LINK VIIProbes.repeatedLevel TritCantor.Extra.repeated
+LINK VIIProbes.repeatedLevel TritCantor.Extra.reused_growth
+LINK VIIProbes.repeatedLevel TritCantor.Paired.coupled
+LINK VIIProbes.repeatedLevel TritCantor.Paired.distinct_growth
+LINK VIIProbes.repeatedLevel TritCantor.Paired.double
+LINK VIIProbes.repeatedLevel TritCantor.marking
+LINK VIIProbes.residueProduct TritCantor.Residues.clean_count
+LINK VIIProbes.residueProduct TritCantor.Residues.pack
+LINK VIIProbes.residueProduct TritCantor.Residues.product_bound
+LINK VIIProbes.residueProduct TritCantor.Residues.rectangle
+LINK VIIProbes.residueProduct TritCantor.marking
+LINK VIIProbes.residueProduct TritCantor.span_of_prefix
+LINK VIIProbes.rounded TritCantor.exponent_bracket
+LINK VIIProbes.rounded TritCantor.rounded_starts
+LINK VIIProbes.rounded TritCantor.starts_bound
+LINK VIIProbes.separatedInterval TritCantor.Extra.padded
+LINK VIIProbes.separatedInterval TritCantor.Paired.coupled
+LINK VIIProbes.separatedInterval TritCantor.Residues.classes
+LINK VIIProbes.separatedInterval TritCantor.Residues.interval
+LINK VIIProbes.separatedInterval TritCantor.Residues.scales
+LINK VIIProbes.separatedPowers TritCantor.Normalized.sharper
+LINK VIIProbes.separatedPowers TritCantor.Orbit.even
+LINK VIIProbes.separatedPowers TritCantor.Residues.scales
+LINK VIIProbes.separatedPowers TritCantor.digit_bridge
+LINK VIIProbes.separatedScales TritCantor.Normalized.prefactor
+LINK VIIProbes.separatedScales TritCantor.Orbit.inj
+LINK VIIProbes.separatedScales TritCantor.Orbit.start_prefix
+LINK VIIProbes.separatedScales TritCantor.Residues.classes
+LINK VIIProbes.separatedScales TritCantor.Residues.mult
+LINK VIIProbes.separatedScales TritCantor.Residues.scales
+LINK VIIProbes.separatedScales TritCantor.four_dist
+LINK VIIProbes.sextic TritCantor.Blocks.exponent_bracket
+LINK VIIProbes.sextic TritCantor.Blocks.rate
+LINK VIIProbes.sextic TritCantor.Blocks.unique
+LINK VIIProbes.shortExample TritCantor.Blocks.clean_mul
+LINK VIIProbes.shortExample TritCantor.Paired.double_growth
+LINK VIIProbes.shortExample TritCantor.Thirteen.dimensions
+LINK VIIProbes.shortExample TritCantor.Thirteen.growth
+LINK VIIProbes.shortExample TritCantor.Thirteen.left
+LINK VIIProbes.shortExample TritCantor.Thirteen.lower
+LINK VIIProbes.shortExample TritCantor.Thirteen.right
+LINK VIIProbes.shortExample TritCantor.Thirteen.thick
+LINK VIIProbes.shortExample TritCantor.exact_dimension
+LINK VIIProbes.signed TritCantor.orient_triple
+LINK VIIProbes.signed TritCantor.signed_bound
+LINK VIIProbes.signed TritCantor.three_assouad
+LINK VIIProbes.signedException TritCantor.Delay.Valid.growth
+LINK VIIProbes.signedException TritCantor.Delay.choose_base
+LINK VIIProbes.signedException TritCantor.Delay.isolation
+LINK VIIProbes.signedException TritCantor.Delay.system_exists
+LINK VIIProbes.signedException TritCantor.Saving.triple_strict
+LINK VIIProbes.singleClass TritCantor.Residues.corner
+LINK VIIProbes.singleClass TritCantor.Residues.product_bound
+LINK VIIProbes.singleClass TritCantor.Residues.single_class
+LINK VIIProbes.sixResidues TritCantor.Extra.padded
+LINK VIIProbes.sixResidues TritCantor.Extra.root5
+LINK VIIProbes.sixResidues TritCantor.Normalized.sharper
+LINK VIIProbes.sixResidues TritCantor.Paired.coupled
+LINK VIIProbes.sixResidues TritCantor.Residues.agrees
+LINK VIIProbes.sixResidues TritCantor.Residues.fibers
+LINK VIIProbes.sixResidues TritCantor.Residues.pack
+LINK VIIProbes.sixResidues TritCantor.digit_bridge
+LINK VIIProbes.special TritCantor.Blocks.absorb
+LINK VIIProbes.special TritCantor.Blocks.exact_count
+LINK VIIProbes.special TritCantor.Blocks.exponent_bracket
+LINK VIIProbes.special TritCantor.Blocks.table
+LINK VIIProbes.special TritCantor.Orbit.inj
+LINK VIIProbes.special TritCantor.digit_bridge
+LINK VIIProbes.strictDim TritCantor.Growth.assouad
+LINK VIIProbes.strictDim TritCantor.Saving.improved_exponent
+LINK VIIProbes.strictDim TritCantor.Saving.saved_single
+LINK VIIProbes.strictDim TritCantor.block_pair
+LINK VIIProbes.strictDim TritCantor.marking
+LINK VIIProbes.strictFinite TritCantor.Saving.saved_single
+LINK VIIProbes.strictFinite TritCantor.Saving.triple_strict
+LINK VIIProbes.strictFinite TritCantor.digit_bridge
+LINK VIIProbes.strictFinite TritCantor.half_bound
+LINK VIIProbes.strictFinite TritCantor.period_injection
+LINK VIIProbes.strictStarts TritCantor.Saving.improved_exponent
+LINK VIIProbes.strictStarts TritCantor.Saving.starts_strict
+LINK VIIProbes.thirdDistance Erdos406Lab.Pressure.bound_tree
+LINK VIIProbes.thirdDistance TritCantor.Extra.allowed
+LINK VIIProbes.thirdDistance TritCantor.Extra.count
+LINK VIIProbes.thirdDistance TritCantor.Extra.fork
+LINK VIIProbes.thirdDistance TritCantor.Extra.padded
+LINK VIIProbes.thirdDistance TritCantor.Extra.pair_prod
+LINK VIIProbes.thirdDistance TritCantor.Extra.place
+LINK VIIProbes.thirdDistance TritCantor.Extra.shift
+LINK VIIProbes.thirdDistance TritCantor.Extra.total
+LINK VIIProbes.threeVisits TritCantor.odd_visits
+LINK VIIProbes.threeVisits TritCantor.pack_three
+LINK VIIProbes.threeVisits TritCantor.visits_lower
+LINK VIIProbes.threeVisits TritCantor.visits_three
+LINK VIIProbes.timeRectangle TritCantor.Residues.agrees
+LINK VIIProbes.timeRectangle TritCantor.Residues.corner
+LINK VIIProbes.timeRectangle TritCantor.Residues.rectangle
+LINK VIIProbes.timeRectangle TritCantor.Residues.same_time
+LINK VIIProbes.timeRectangle TritCantor.forced_equal
+LINK VIIProbes.timeRectangle TritCantor.four_dist
+LINK VIIProbes.triples Nat.digits
+LINK VIIProbes.triples TritCantor.digit_bridge
+LINK VIIProbes.triples TritCantor.four_lte
+LINK VIIProbes.triples TritCantor.period_injection
+LINK VIIProbes.triples TritCantor.starts_bound
+LINK VIIProbes.triples TritCantor.triple_upper
+LINK VIIProbes.units TritCantor.complement_witness
+LINK VIIProbes.units TritCantor.maximum_three
+LINK VIIProbes.units TritCantor.opposite_zero
+LINK VIIProbes.units TritCantor.unrestricted_bound
+CLOSURE 22968 kernel inputs 22965 axioms [Classical.choice, Quot.sound, propext] primitives [Quot, Quot.ind, Quot.lift, Quot.mk]
+VERIFIED 22968 constants at trust 0, matching exact types, levels, kinds and bodies
+PASS 1568 safe declarations in 93 modules

@@ -1,0 +1,1256 @@
+\input{style}
+\hypersetup{pdftitle={Sharp finite intersection dimensions for multiplicative translates of the 3-adic Cantor set},
+  pdfsubject={Partial result for Erdos problem 406}}
+\newcommand{\Dstar}{d_*}
+\newcommand{\hier}[1]{\par{\sffamily\color{teal}\small\bfseries #1\par}\nobreak}
+\newcommand{\vl}{v_3}
+\newcommand{\Bb}{\{0,1\}}
+\newcommand{\Sg}{\mathcal S}
+\newcommand{\rate}{\lambda_d}
+\newcommand{\ent}{H_2}
+\newcommand{\hbarc}{\overline H}
+\newcommand{\Err}{\mathcal E}
+\newcommand{\kl}{D_{\mathrm{KL}}}
+\newcommand{\cost}{\mathcal L}
+\newcommand{\Ind}{\mathcal I}
+\newcommand{\Nat}{\mathbb N_0}
+\begin{document}
+\pdfbookmark[0]{Sharp finite intersection dimensions}{title}
+\titleblock{Sharp finite intersection dimensions for multiplicative translates of the 3-adic Cantor set}
+\sub{Abstract}
+Let $\Cset$ be the set of $3$-adic integers with digits in $\Bb$. For $J$ distinct multipliers congruent to $1$ modulo $3$, how large can the set of $x$ with $A_jx\in\Cset$ for all $j$ be? For $2\le J\le6$ the largest Hausdorff dimension is
+\[
+ \boxed{\ \log_3\lambda,\qquad (\lambda^2-2)\lambda^{2J-3}=1,\qquad\lambda>\sqrt2.\ }
+\]
+The maximum is unchanged by allowing arbitrary additive offsets. Three multipliers give $0.376850633898\ldots$, attained by $1,4,28$. Four, five and six give $0.347934\ldots$, $0.332743\ldots$ and $0.324564\ldots$ respectively. We bound occupied subcylinders at every scale. A split in the digit tree rules out a later split in at least one child. Marking available levels reduces the problem to counting independent sets. Two pairs of slopes splitting at the same level give a further constraint.
+
+For triples above dimension $0.37618$ the slopes must satisfy a signed linear relation. For fixed $0<u<v$, the number of starts $e$ in an interval of length $N\ge1$ with $2^e,2^{e+u},2^{e+v}\in\Cset$ is $O_{u,v}(N^{0.37618})$, uniformly even after multiplication by any nonzero $3$-adic integer. For $(u,v)=(2,8)$ the bound is $\cl{N/2}^{0.228391397608}$ and distinct starts are at least $158{,}750{,}993{,}124$ apart. For longer patterns we use shift residues modulo $2\cdot3^m$.
+
+For the union over $J$ integer multipliers including $1$, the excess of Hausdorff and packing dimension over $\log_3\sqrt2$ is $O(1/J)$.
+\punch{\textbf{Verification.} Lean checks the finite maxima through six forms, the pattern bounds and the quantitative limit. A separate written argument gives the exact dimension for every $J\ge181$. Its finite calculations have exact checks. The entropy argument remains outside Lean.}
+\minor{Partial result. Finiteness of the individual exponents in Erdős \#406 remains open.}
+
+\sub{Reading guide}
+\minor{Sections 1--3 state the results and give context. Sections 4--8 prove the level bound. For the sharp finite values see Sections 14f--14j. For powers of two see Sections 14a, 14c--14e and 14k--14m. For the separation proof see pages 44--49.}
+
+\secpage{01}{A bound at every scale}
+Write $[x]_n\in[0,3^n)$ for the representative of $x\bmod 3^n$ and
+$x_i=\fl{[x]_{i+1}/3^i}$. Positions start at zero. Use the metric
+$|x-y|_3=3^{-\vl(x-y)}$, with $|0|_3=0$. A cylinder of depth $m$ fixes the first $m$ trits, starting with the least significant one. Set
+\[
+ \Cset=\{x\in\Zt:\ x_i\in\Bb\text{ for all }i\ge0\},\qquad
+ X=\{x\in\Zt:\ A_jx+b_j\in\Cset\ (1\le j\le J)\}.
+\]
+We call the case of zero offsets homogeneous. The $J\ge2$ slopes are distinct elements of $1+3\Zt$, and $b_j\in\Zt$ are arbitrary. An occupied cylinder meets $X$. Let $N_X(P,n)$ count the occupied depth-$(m+n)$ subcylinders of a depth-$m$ cylinder $P$.
+
+\claim{Theorem A (level bound)}
+Put $D=\{\vl(A_i-A_j):i<j\}$, $d=\card D$ and $M=\max D$. For each integer $s\ge1$ let $\lambda_s>\sqrt2$ be the unique root
+\[
+ (\lambda_s^2-2)\lambda_s^{2s-1}=1,\qquad
+ \beta_s=\log_3\lambda_s,\qquad \Dstar=\log_3\sqrt2 .
+\]
+Then for all $P$ and $n\ge0$,
+\[
+ N_X(P,n)\le 2^M\lambda_d^n . \eqtag{1}
+\]
+If three slopes have all pairwise valuations $k$, then $N_X(P,n)\le 2^{\fl{(n+k)/2}}$. In the homogeneous case $b_j=0$ such a triple forces $X=\{0\}$. In general one may use $\lambda_s$ in (1) whenever $2^{s-1}<J$.
+
+\claim{Theorem B (attainment)}
+For $d,q\ge1$ take the $d+1$ slopes
+\[
+ 1,\qquad 1+3^{(2i-1)q}\quad(1\le i\le d)
+\]
+with zero offsets. Their set of levels is $q\{1,3,\ldots,2d-1\}$. At the root, $N_X(\Zt,n)\ge 2^{-M}\lambda_d^n$ for every $n$. The Hausdorff, packing, upper box and Assouad dimensions are all $\beta_d$.
+
+\punch{For $J=3$, take $s=2$ in Theorem A and $d=2$ in Theorem B. This gives the exact maximum for each of the four dimensions, in both the homogeneous and the affine family.}
+\checkref{Lean interfaces in Contracts.lean include levels, many, maximum, affine, uniform, cylinders, attaining and oddFamily.}
+
+\secpage{01b}{Which slopes count as distinct?}
+The congruence in Theorem A is essential to its formulation. In the affine problem one may turn a slope in the other unit class into a slope in $1+3\Zt$, but doing this can merge two constraints.
+
+\sub{Digit complementation}
+Let $z=-1/2$ in $\Zt$. Its residue of length $n$ is $(3^n-1)/2$, the word of $n$ ones. For $x\in\Cset$, subtracting its prefix from this word complements each bit without borrowing. Thus $z-x\in\Cset$, and since the map is an involution,
+\[
+   Ax+b\in\Cset\quad\Longleftrightarrow\quad
+                   (-A)x+(z-b)\in\Cset .
+\]
+Replace a row by its complement whenever $A\equiv2\bmod3$. If the original slopes are distinct up to sign, all resulting slopes remain distinct. Otherwise, selecting one constraint per resulting slope gives an upper bound.
+
+\claim{Corollary to Theorems A and B}
+For three distinct units with \emph{no} congruence restriction the sharp Hausdorff bounds are as follows.
+\begin{center}
+\begin{tabular}{@{}lc@{}}
+\toprule
+\tabhead{Class of three tests} & \tabhead{Maximum}\\
+\midrule
+Homogeneous, distinct slopes & $\beta_2$\\
+Affine, distinct slopes up to sign & $\beta_2$\\
+Affine, distinct slopes & $\beta_1=\log_3\varphi$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the first case opposite slopes would force $Ax,-Ax$ both clean. Their sum is carry free, so this requires $x=0$. For the second case complement as above. The example $1,4,28$ applies in both cases.
+
+For the last case at least two slopes have the same residue. Their tests alone give the two-form bound after a possible common change of input sign. Equality holds for the three outputs
+\[
+                            x,\qquad 4x,\qquad z-x.
+\]
+The third condition repeats the first and Section 1 with $d=q=1$ applies. The root for one level is $\varphi$, since $(\varphi^2-2)\varphi=1$.
+\checkref{Lean checks complement, signed and units. The signed distinction applies to unit slopes. Repeated slopes and nonunits require separate specifications.}
+
+\secpage{02}{What changes with the number of visits?}
+Use the finite-visit convention
+\[
+ V_J=\{x\in\Cset:\ \exists\,1=m_1<\cdots<m_J,\quad
+  m_i\equiv1\pmod3,\quad m_ix\in\Cset\}.
+\]
+All $m_i$ here are positive integers. Let $E_*$ consist of $x\in\Cset$ with $mx\in\Cset$ for infinitely many positive integers $m$ coprime to $3$. For $x\ne0$, its first nonzero trit forces every such multiplier to be $1\bmod 3$.
+
+\claim{Theorem C (quantitative limit)}
+For $J\ge2$ and $s=\cl{\log_2J}$,
+\[
+ \beta_{J-1}\le\hh V_J\le\ddp V_J\le\beta_s
+       \le\Dstar+\frac{\sqrt2}{4J\ln3}. \eqtag{2}
+\]
+Both dimensions of $E_*$ equal $\Dstar$. For $2\le J\le6$ the lower bound is exact.
+\begin{center}
+\begin{tabular}{@{}rcccl@{}}
+\toprule
+\tabhead{Visits} & \tabhead{Lower} & \tabhead{Upper} & \tabhead{Rate index} & \tabhead{Status}\\
+\midrule
+2 & 0.438018 & 0.438018 & 1 & Exact\\
+3 & 0.376851 & 0.376851 & 2 & Exact\\
+4 & 0.347934 & 0.347934 & 3 & Exact\\
+5 & 0.332744 & 0.332744 & 4 & Exact\\
+6 & 0.324565 & 0.324565 & 5 & Exact\\
+8 & 0.317887 & 0.324565 & 5 & Interval\\
+16 & 0.315475 & 0.324565 & 5 & Interval\\
+\bottomrule
+\end{tabular}
+\end{center}
+\minor{Rounded to the nearest millionth. The index $i$ gives the displayed upper bound $\beta_i$. Theorem J in Sections 14f--14j gives equality through six and nesting gives the last two upper bounds.}
+
+\claim{Theorem D (large families, written proof)}
+For every $J\ge181$ the lower endpoint is exact. In fact every fixed affine family of this size satisfies $\aaD X\le\beta_{J-1}$. Consequently
+\[
+ \hh V_J-\Dstar=\ddp V_J-\Dstar
+       \sim \frac{2^{-J-1/2}}{\ln 3}\qquad (J\to\infty).
+\]
+The large-family argument occupies Sections 15--19b. It uses (1), an entropy estimate and two implementations of a finite recurrence.
+\checkref{Lean verifies (2) and the limit. The large-family sharpening and its asymptotic equivalent are separate written results.}
+
+\secpage{03}{Relation to prior work}
+\sub{The integer and dyadic problems}
+Lagarias [1] considered the $3$-adic orbit of a point under doubling and a real analogue. Abram and Lagarias [2] studied multiplicative intersections by finite automata. They gave the sharp two-form upper bound $\log_3\varphi$, where $\varphi=(1+\sqrt5)/2$, and studied the generalized exceptional set. Their lower bound $\Dstar$ for the latter uses a construction of A.~Bolshakov. Abram, Bolshakov and Lagarias [3] examined further families and the range of intersection dimensions.
+
+Iuzhakov [4, Section 15] gives $\hh E_*=\ddp E_*=\Dstar$, identifies the two generalized nesting limits and proves
+\[
+ \limsup_{J\to\infty}(\ddp V_J-\Dstar)\ln\ln J
+       \le \frac{(\ln2)^2}{\ln3}.
+\]
+That work also gives an Assouad bound for fixed infinite families. We use the same finite-visit convention. We include our proof of the limiting equalities to exhibit the quantitative implication of (1), with credit for the equalities to [4].
+
+\sub{The finite question}
+The contribution proposed here is an upper bound for \emph{every} fixed finite family in terms of its slope valuations, together with examples attaining it. For three through six forms we identify the maximum over all families. The cubic for four forms already occurs in [2, Theorem 1.7] for the pair $1,13$. Section 14g explains its role.
+
+Our second aim is an application to the orbit of $1$. A simultaneous visit records a start $e$ with $2^e,2^{e+u},2^{e+v}\in\Cset$. Section 9a transfers (1) to a finite estimate for these starts. Sections 10--14a give a strict improvement for every pair of fixed shifts. Sections 14c--14e treat all nonzero starting points. Sections 14f--14m prove sharp affine bounds through six forms and apply them to patterns with arbitrarily large shifts. Uniformity in the multiplier for counts of individual visits goes back to Lagarias [1, Theorem 1.4]. We count prescribed patterns.
+
+\punch{\textbf{Scope.} The arbitrary integer multipliers in $V_J$ give a positive limiting dimension. Restricting to powers of two gives a different nesting problem, with zero limiting dimension in [4]. Neither limit decides how often the particular point $1$ visits $\Cset$ under doubling.}
+\minor{References are listed in Section 21. The comparison concerns the cited statements and revisions. We make no assertion of exhaustive bibliographic priority.}
+
+\secpage{04}{A split rules out a later split}
+Each map $x\mapsto A_jx+b_j$ is an isometry of $\Zt$. Use the first output as the input coordinate $y$. All other rows still have slopes in $1+3\Zt$ and the levels $D$ are unchanged. Each node in the tree of occupied prefixes has at most two children. At a split, changing $y_i$ from $0$ to $1$ changes every output digit by $1$ modulo $3$. Both outputs are bits, so they change simultaneously from $0$ to $1$.
+
+\sub{Balanced differences}
+For two rows $f,g$ with $\vl(A_f-A_g)=k$ write
+\[
+ f(y)-g(y)=\sum_{t\ge0} d_t3^t,\qquad d_t=f(y)_t-g(y)_t\in\{-1,0,1\}.
+\]
+These are balanced ternary digits. They are unique modulo each $3^n$, since the three possible low digits are distinct modulo $3$ and division by $3$ then removes the low digit. Consequently $d_{i+k}$ is fixed by the input through position $i$. The two choices at a split there give distinct $d_{i+k}$, regardless of their continuations.
+
+A split at $i+k$ requires $d_{i+k}=0$. Thus at most one of the two subtrees at the split at $i$ has a split \emph{anywhere} at level $i+k$. This conclusion holds for every $k\in D$, with the surviving subtree possibly depending on $k$.
+
+\sub{Three rows at a common level}
+Suppose three rows have all pairwise levels $k$. Fix two inputs across a split at $i$. The changes of the three output bits at $i+k$ are pairwise distinct modulo $3$ by the preceding calculation. In either input the three bits must therefore be nonconstant. Indeed if one triple were constant then the three changes could take only two values. Thus neither subtree can split at $i+k$. In the homogeneous case compare any nonzero point with $0$ at their first difference to get a contradiction.
+
+Along one path in the next $n$ positions let $L$ be its set of splits. Then $L$ and $L+k$ are disjoint in an interval of length $n+k$. Splitting mass equally at every fork gives each leaf mass at least $2^{-\fl{(n+k)/2}}$, proving the second assertion of Theorem A.
+\checkref{Lean modules include Cantor.Digits, Cantor.Fork, Cantor.Paths and Cantor.Templates.}
+
+\secpage{05}{Marking levels and counting independent sets}
+Let $I_D(n)$ count subsets of $[0,n)\cap\ZZ$ with no pair at a distance in $D$. Choose one representative point of $X$ in each occupied subcylinder inside $P$. Number the $n$ positions relative to the start of $P$.
+
+\claim{Marking lemma}
+The number of representatives is at most $I_D(n)$.
+
+In any nonempty subtree permit as a mark any $D$-avoiding set of remaining levels, each witnessed by a split somewhere in that subtree. Witnesses need not lie on a common path. Give an empty subtree no marks. A single leaf admits the empty mark. Induct up the tree. A one-child node inherits the child's marks. At a split $i$, let the child collections be $\mathcal U,\mathcal V$. The parent admits all marks in $\mathcal U\cup\mathcal V$ and also
+\[
+ \{\,T\cup\{i\}:T\in\mathcal U\cap\mathcal V\,\}.
+\]
+Indeed no level $i+k$ for $k\in D$ can be witnessed in both children. The two displayed types are disjoint and together number $|\mathcal U|+|\mathcal V|$. Induction proves the claim.
+
+\sub{A two-copy count}
+Let $S=D\cup(-D)$ and $J_n=[0,n)\cap\ZZ$. Write $Z$ for the number of pairs $A,B\subseteq J_n$ with $(A-B)\cap S=\varnothing$. We use the bipartite double-cover bound [5] in the form
+\[
+ I_D(n)^2\le Z . \eqtag{3}
+\]
+Join two positions at distance in $D$. Starting with independent sets $U,V$, color their symmetric difference by membership. In each connected component of the induced graph, interchange the memberships on the color class containing the least vertex. The resulting component lies wholly on one side. Common vertices have no neighbors in the union. Thus the resulting pair has no edge across it. To invert, use the same symmetric difference and the class at even graph distance from the least vertex.
+
+When the original graph is bipartite, this operation works in reverse on every cross-avoiding pair. In particular (3) is an equality for $D=q\{1,3,\ldots,2d-1\}$ by the coloring $\fl{i/q}\bmod2$.
+\checkref{The comparison uses Cantor.Patterns and the two-copy argument in Erdos406Lab.Pressure.}
+
+\secpage{06}{A product bound for the two-copy count}
+Order $S=\{s_1<\cdots<s_m\}$, $m=2d$. Put $R=\lambda_d^2$, so that $(R-2)^2R^{m-1}=1$. Define
+\[
+ v_j=\frac{1+R^j(R-2)}{R-1}\quad(0\le j\le m),
+ \qquad c_j=\frac{v_{j+1}}{v_j}\quad(0\le j<m).
+\]
+We have $v_0=1$, $Rv_j=1+v_{j+1}$ and $c_j=R-1/v_j$. Hence $1<c_0=R-1<\cdots<c_{m-1}=2$, where the last equality uses the root equation. Subtracting consecutive recurrences gives
+\[
+ c_j-1=R(c_{j-1}-1)/c_{j-1}\qquad(1\le j<m).
+\]
+\sub{The two weights}
+For $F\subseteq\{1,\ldots,m-1\}$ put
+\[
+ U=\prod_{j\in F} c_{j-1},\qquad V=c_0\prod_{j\in F}c_j .
+\]
+Give a zero weight $V/U$ and a one weight $1/U$. The sum is at most $R$ and the zero weight lies in $[1,2]$. To prove the sum bound, start with $RU-V=1$ for the empty set. Adding the indices in increasing order, the increase at $j$ is
+\[
+ R(c_{j-1}-1)\big(U-V/c_{j-1}\big)\ge0.
+\]
+Indeed, before that addition,
+$V/U=c_0\prod_{\ell\in F}(c_\ell/c_{\ell-1})\le c_{j-1}$, with equality when all earlier indices are present. This also gives the bounds on the zero weight. An initial segment $F$ gives equality for the sum.
+
+\sub{Choosing the set from earlier digits}
+Read $A$ as a binary word of length $N=n+2M$ with the last $2M$ entries forced to zero. Take $A_i=0$ off $J_n$. Put $S_j=\{s_1,\ldots,s_j\}$, including $S_0=\varnothing$. At position $i$ use the tests
+\[
+ T_j=s_{j+1}-S_j,\qquad E_j(i)=\{A_{i-t}=0\text{ for every }t\in T_j\}.
+\]
+Include $1\le j<m$ in $F$ precisely when $E_j(i)$ holds. Each $t$ is positive, so these weights use only the prefix. The test $E_0$ holds automatically.
+
+\secpage{07}{Telescoping and sharpness}
+Write $H_j=N-|A-S_j|$, where $A-S_j$ is a difference set. Exactly $H_j$ positions pass test $E_j$ and exactly $H_{j+1}$ pass it and take a zero. Indeed the excluded sets are $A-S_j+s_{j+1}$ and $A-S_{j+1}+s_{j+1}$, both contained in $[0,N)$. Thus the product along one word is
+\[
+ c_0^{H_1}\prod_{j=1}^{m-1} \frac{c_j^{H_{j+1}}}{c_{j-1}^{H_j}}
+       =2^{N-|A-S|}. \eqtag{4}
+\]
+For fixed $A$ the number of choices of $B$ is $2^{n-|(A-S)\cap J_n|}$. It lies between $2^{-2M}$ times (4) and (4), since $A-S$ lies in $[-M,n+M)$.
+
+The sum of (4) over all words is at most $R^n2^{2M}$ by the two branch bounds. For the odd multiples, $S$ is an arithmetic progression. The sets $T_j$ are nested, $F$ is an initial segment and the first $n$ weight sums are exactly $R$. The terminal zeros each weigh at least one, so this sum is at least $R^n$. Taking square roots in (3) proves
+\[
+ I_D(n)\le 2^M\lambda_d^n,\qquad
+ I_{q\{1,3,\ldots,2d-1\}}(n)\ge 2^{-M}\lambda_d^n.
+\]
+In the second inequality $M=(2d-1)q$. The marking lemma gives (1).
+
+\sub{Counting slopes}
+Group the slopes by their trits from low to high. A node with three children supplies three slopes with common pairwise level $k\le M$. Section 4 then gives $N_X(P,n)\le 2^{(n+k)/2}\le 2^M\lambda_s^n$ for every $s$. Otherwise the slope tree is binary with at most $d$ distinct splitting levels, whence $J\le2^d$. If $2^{s-1}<J$, at least $s$ levels are present. Use just $s$ of them in the marking argument. This proves Theorem A.
+
+\sub{Attainment in the digit tree}
+For $x\in\Cset$, the sum $x+3^k x$ is carry free. It lies in $\Cset$ precisely if the support of $x$ has no distance $k$. Every finite independent set extends to an actual point by appending zeros. This proves the counting part of Theorem B.
+\checkref{See Erdos406Lab.Pressure.Sharp, Cantor.Words, Cantor.Attainment and Cantor.Slopes.}
+
+\secpage{08}{From occupied prefixes to dimension}
+\includegraphics[width=\linewidth]{supports.pdf}
+\minor{For $x=2197$, support $\{0,2,7\}$ avoids $1$ and $3$. The shifted ones, in orange, occupy previously empty positions. This is the attaining triple at $q=1$.}
+
+\sub{The cylinder conventions}
+For $t>1$ use the exponent $s=\log_3 t$. The upper box dimension is the infimum of such $s$ for which $N_X(\Zt,n)\le Ct^n$. The Assouad dimension uses the same inequality uniformly for all $P,n$. These are the usual covering definitions since balls are cylinders and rounding radii to powers of three changes ratios by at most a constant. Packing dimension is the infimum over countable covers of the supremum of the upper box dimensions of their members [6]. Thus
+$\hh X\le\ddp X\le\bbd X\le\aaD X$.
+For the first inequality, use the depth-$n$ cover and countable stability of Hausdorff dimension.
+
+\sub{The lower estimate for a compact set}
+Suppose $N_X(\Zt,n)\ge t^n/C$ and $N_X(P,n)\le Ct^n$ with $C\ge1$. A finite cylinder cover of depths $m_i$ satisfies, for $n\ge\max_i m_i$,
+\[
+  t^n/C\le \sum_i Ct^{n-m_i},\qquad
+  \sum_i (3^{-m_i})^s\ge C^{-2}.
+\]
+Every positive-diameter subset of $\Zt$ lies in a cylinder of the same diameter by discreteness of the distances. Replace singletons in a countable cover by cylinders of total $s$-cost below any prescribed $\eps>0$. Cylinders are open, so compactness gives a finite subcover. Letting $\eps$ tend to zero proves positive Hausdorff $s$-measure. Here $X$ is closed in compact $\Zt$ because every failed digit condition is open. This proves Theorem B.
+
+For the three-form value, $(t^2-2)t^3-1=(t+1)(t(t-1)(t^2-1)-1)$. The quartic factor increases strictly for $t>1$. The root satisfies $1.512876396864<\lambda_2<1.512876396865$.
+\checkref{Cantor.Covers and Cantor.Dimension use Mathlib's Hausdorff dimension. Cantor.Spectra defines the remaining dimensions by the conventions above.}
+
+\secpage{09}{Finite visits and powers of two}
+\sub{Proof of Theorem C}
+Each $V_J$ is a countable union over fixed lists of integer slopes. Use (1) on each member and countable stability of Hausdorff and packing dimension. Theorem B at $q=1$ gives the lower bound. Since $2^s\ge J$,
+\[
+ \lambda_s^2-2=\lambda_s^{1-2s}\le\sqrt2\,2^{-s},
+ \qquad \beta_s-\Dstar=\frac{\ln(\lambda_s^2/2)}{2\ln3}
+       \le\frac{\sqrt2}{4J\ln3}.
+\]
+This proves (2). The set $E_*$ lies in every $V_J$. Conversely the set with arbitrary bits on even positions and zeros elsewhere lies in $E_*$ by using every multiplier $1+3^{2i+1}$. Its occupied counts in any occupied cylinder lie between $2^{\fl{n/2}}$ and $2^{\cl{n/2}}$. Section 8 gives the missing lower bound.
+
+\sub{Fixed infinite families}
+A related sharp bound holds for any fixed system with infinitely many distinct unit slopes and arbitrary offsets. Complementing leaves infinitely many distinct slopes. For every $J$, select $J$ rows with distinct normalized slopes. Their intersection contains the full intersection, so its Assouad dimension is bounded by $\beta_{\cl{\log_2 J}}$. Letting $J$ grow gives the upper bound $\Dstar$. The family with all slopes $1+3^{2i+1}$, $i\ge0$, at zero offsets contains the even-position example. All four dimensions therefore equal $\Dstar$ for this family.
+
+A countable union and a fixed infinite intersection play different roles here. For $V_J$ we use the countable stability of Hausdorff and packing dimension. We never choose a common cylinder constant over all lists. For a fixed infinite system we take a dimension bound separately for each finite subsystem before passing to the limit.
+\checkref{The Lean probes infinite and infiniteAttained cover this extension. The homogeneous infinite-family bound appears in [4].}
+
+\secpage{09a}{A bound for every interval length}
+\claim{Theorem E (starts of triples)}
+Let $B,N,n$ be nonnegative integers, $0<u<v$ integers and $N\le 2\cdot3^n$. Count $e\in[B,B+N)\cap\ZZ$ such that $2^e,2^{e+u},2^{e+v}$ have no ternary digit $2$. If either shift is odd the count is zero. Otherwise put $a=u/2$, $b=v/2$ and $M=1+\max\{\vl(a),\vl(b),\vl(b-a)\}$. Then the count is at most
+\[
+                       2^M\lambda_2^n. \eqtag{5}
+\]
+Indeed a clean power has even exponent by reduction modulo three. For $h>0$,
+$\vl(4^h-1)=1+\vl(h)$. The assertion follows for $3\nmid h$ by expanding $(1+3)^h$ modulo nine, and each cubing increases the valuation by one since $\vl(z^2+z+1)=1$ for $z\equiv1\bmod3$.
+
+Thus the even $e$ in the interval give distinct residues of $y=4^{e/2}$ modulo $3^{n+1}$, all congruent to $1\bmod3$. A start satisfies the three homogeneous tests with slopes $1,4^a,4^b$. Their largest level is $M$. Apply (1) inside the depth-one cylinder. Choosing the least admissible $n$ gives $O_{u,v}(N^{\beta_2})$ for $N\ge1$, uniformly in $B$.
+\sub{An explicit numerical version}
+For $N\ge1$ put $m=\cl{N/2}$ and $k=\fl{\log_3 m}$. Apply (5) with $n=k+1$ and use $\lambda_2^k\le m^{\beta_2}$. With $M$ as above this gives the bound
+\[
+                 1.512876396865\,2^M m^{0.376850633899}.
+\]
+For the rounding we prove in Lean that
+\[
+          0.376850633898 < \log_3\lambda_2 < 0.376850633899.
+\]
+First bracket $\lambda_2$ between $1.512876396864094$ and $1.512876396864095$ using the quartic. Given bounds $l,u$ on $\lambda_2^{10^j}/3^a$, the next bounds enclose $l^{10}/3^d,u^{10}/3^d$ with outward rounding and $a$ is replaced by $10a+d$. Use successively the digits of $376850633898$ for $d$. The last interval lies strictly inside $(1,3)$. This proves the decimal inequalities by monotonicity of logarithms.
+\checkref{The Lean statement uses Nat.digits 3 (2\textasciicircum e) $\subseteq$ [0,1]. The probes digits, triples, calibrated and rounded check the bridge, finite theorem and explicit constants.}
+
+\secpage{09b}{Templates and the limits of the conclusion}
+\sub{Two more formal consequences}
+If $v=2u$ with $u$ even, the slopes are $1,4^a,4^{2a}$. All three levels equal $1+\vl(a)$. Section 4 rules out every nonzero point. Thus the set of clean exponents contains no nonconstant three-term arithmetic progression. The case of odd $u$ was already excluded by parity.
+
+More generally let $T$ be a fixed finite set of nonnegative integers with $|T|>2^{s-1}$, $s\ge1$. If $N\le3^n$, the same injection gives
+\[
+ \#\{h\in[B,B+N)\cap\ZZ:\ 2^{2(h+a)}\in\Cset\text{ for all }a\in T\}
+       \le 2^{M_T}\lambda_s^n ,
+\]
+where $M_T=\max_{a<b\ \mathrm{in}\ T}(1+\vl(b-a))$. The Lean client asserts the existence of a uniform $M_T$. The explicit choice follows directly from (1). The constant may grow with the positions of the prescribed shifts.
+
+\sub{One triple illustrates the distinction}
+The known powers $2^0=1$, $2^2=4$ and $2^8=256$ have ternary expansions $1$, $11$ and $100111$, respectively. Thus $e=0$ really is a start for $(u,v)=(2,8)$. The corresponding slopes $1,4,256$ have levels $1,1,2$. The dimension-maximizing example $1,4,28$ has levels $1,1,3$ and its last multiplier is outside the orbit of $1$ under doubling.
+
+\claim{Theorem F (isolation and fixed shifts)}
+Put $T=\lambda_2\exp(-1/1350)$ and $\gamma=0.37618$. For any three distinct powers of $4$ as slopes and all offsets,
+\[
+             N_X(P,n)\le C T^n ,\qquad \aaD X\le\log_3 T<\gamma .
+\]
+For every fixed $0<u<v$ the count in Theorem E is $O_{u,v}(N^\gamma)$ for $N\ge1$, uniformly in $B$. The same gap below $\beta_2$ holds for every triple from Section 1 unless its slopes satisfy the signed equality in Section 11. The constant $C$ may depend on the slopes.
+\punch{The shifts remain fixed as $N$ grows. Summing over varying shifts does not give this exponent for individual clean powers. Finiteness in Erdős \#406 remains open.}
+\checkref{Lean checks patterns, progression, signedException, powerAffine, powerScales and allShifts.}
+
+\secpage{10}{A strict saving away from the ratio three}
+Write $\lambda=\lambda_2$ and $R=\lambda^2$. The three pairwise valuations are either all equal or $k,k,l$ with $k<l$, by the ultrametric inequality. In the first case Section 4 suffices since $\sqrt2<T$. If $l\ne3k$ we strengthen Sections 6--7 for $S=\{-l,-k,k,l\}$.
+
+\sub{A local deficit}
+Call a position a reversal if $1\notin F$ and $2\in F$ in the construction of Section 6. Then $c_0c_2=R$, $c_1=\lambda$, $c_2=R/(R-1)>7/4$, $c_3=2$. These identities follow by substitution using the quartic. The possible pairs $(V,U)$ are
+\[
+                   (R,\lambda),\qquad (2R,\lambda c_2).
+\]
+In both cases $(V+1)/U\le 19R/20$ and $V/U\le 19\cdot2/20$, by the root bracket. Multiplying the weights at each reversal by $\exp(1/20)\le20/19$ preserves the two upper bounds even in the padding.
+
+\sub{How often reversals occur}
+Take the uniform law on the $Z$ cross-avoiding pairs $(A,B)$ of Section 5. Given $A$, $B$ is a uniform subset of the available positions. Each element of $A$ blocks at most four of them. Symmetry between $A$ and $B$ gives
+\[
+           2\E|A|=2\E|B|\ge n-4\E|A|,\qquad \E|A|\ge n/6 .
+\]
+At $i=a+l-k$ we have $T_1=\{l-k\}$ and $T_2=\{l+k,2k\}$. For each fixed $a\in A$ remove the at most two sites of $i-T_2$ from $A$. Neither is $a$ because $l\ne3k$. The new pair is admissible, has a reversal at $i$, and has at most four preimages for that $a$. The positions $i$ are distinct and lie in the padded interval. Thus their total reversal count $L(A)$, counting all padded positions, has mean at least $n/24$.
+
+By convexity, (4) and the inflated product bound,
+\[
+ Z\exp(n/480)\le\sum_{A,B}\exp(L(A)/20)\le R^n2^{2l}.
+\]
+Equation (3) gives $I_D(n)\le2^l\lambda^n\exp(-n/960)\le2^lT^n$. The proof works for any system supplying these two levels.
+\checkref{Lean uses the tangent-line inequality for the exponential, weakened directly to the common rate $T$. See Cantor.Deficit, Cantor.Repair and Cantor.Saving.}
+
+\secpage{11}{The exceptional signed equality}
+For the remaining levels $k,k,3k$, write $f,g,h$ for the three forms and $A_f,A_g,A_h$ for their slopes. Take $f,h$ to be the closest pair, so $\vl(A_h-A_f)=3k$ and $\vl(A_g-A_f)=k$. We will prove the same $CT^n$ estimate unless, for one of the two orders of the closest pair and one $\sigma\in\{-1,1\}$,
+\[
+            3^{2k}(A_g-A_f)=\sigma(A_h-A_f). \eqtag{6}
+\]
+The assertion is necessary for dimension above $\gamma$. No sufficiency is claimed. For $f(x)=x$, $g(x)=4x$, $h(x)=28x$ equality holds with $k=1$ and $\sigma=1$.
+
+\sub{A choice of order}
+Assume (6) fails in both orders for both signs. Choose $\sigma$ so that
+\[
+ R_0=3^{2k}(A_g-A_f)-\sigma(A_h-A_f),\qquad \vl(R_0)=3k+m
+\]
+with $m>0$. Both terms have valuation $3k$ and the two nonzero residues are opposites, so the choice is possible and $m$ is finite.
+
+If $m=2k$, the leading digit of $R_0$ agrees with or is opposite to that of $3^{2k}(A_h-A_f)$. In the first case exchange $f$ and $h$ and replace $\sigma$ by $-\sigma$. The new residual is $R_0-3^{2k}(A_h-A_f)$, of strictly higher valuation. Thus in the final order,
+\[
+        m=2k\quad\Longrightarrow\quad
+        \vl\big(R_0+3^{2k}(A_h-A_f)\big)>5k .
+\]
+
+\sub{Why cylinders do not change the argument}
+Choose one actual point per occupied descendant. Work with the original rows and absolute digit positions in $I=[b,b+n)\cap\ZZ$, where $b$ is the initial cylinder depth. In a normalized suffix one can instead hold the input residue $x_0$ and each row's residue $r_f$ fixed. Substituting $x=x_0+3^by$ changes the offset to $(A_fx_0+b_f-r_f)/3^b\in\Zt$ and preserves the slope. Changing the input to one of the outputs divides every slope by the same unit. These operations preserve the levels and (6).
+\checkref{Cantor.Orientation checks the choice of order. The finite proof below uses actual representatives, including their digits beyond the window.}
+
+\secpage{12}{A future digit detected by the present}
+Index trits from zero, also outside $I$. For a representative $x$, write $f_i$ for the bit of $f(x)$ at $i$, and similarly for the other rows. Set
+\[
+ \begin{aligned}
+ P_i&=g_{i+k}-f_{i+k},&Q_i&=h_{i+3k}-f_{i+3k},\\
+ L_i&=h_{i+k}-f_{i+k},&r_i&=P_i-\sigma Q_i .
+ \end{aligned}
+\]
+Both $P_i,Q_i$ are determined by the input through $i$ and both change across a split there. If $L_i\ne0$ then $P_i\in\{0,L_i\}$, since both subtract the same bit.
+
+\sub{An eight-state description}
+At $i$ use the mask $j$ with bits of values $1,2,4$ respectively. Set the first if $g_i\ne f_i$ or $h_i\ne f_i$, the second if $L_i\ne0$, the third if $h_{i+2k}\ne f_{i+2k}$. Section 4 shows that the input before $i$ fixes the mask. Its first bit forbids splitting. The mask at $i+k$ is
+\[
+           j'=\fl{j/2}\lor \ind_{P_i\ne0}\lor 4\ind_{Q_i\ne0},
+\]
+where $\lor$ denotes bitwise union. Call $i$ regular on this path if $r_i\in\{0,L_i\}$ and either $j$ is even or $Q_i=0$. Every other position is a defect. Record the defect set $E\subseteq I$ and the subset of $E$ where $|r_i|=2$. This tells us at every position whether $r_i$ lies in $\{-1,0,1\}$ or $\{-2,2\}$.
+
+\sub{Prediction with a fixed record}
+Suppose two representatives with the same record first differ at $p\in I$ and $i=p+m\in I$. In $3^{2k}(g-f)-\sigma(h-f)$ the coefficient at $3^{s+3k}$ is $r_s$. Lower coefficients before $p+3k$ agree. The difference of the two values is $R_0$ times the input difference, of valuation $i+3k$. Remove coefficients in increasing order. Before $i$, each residual coefficient agrees exactly, since its residue and record determine it. Thus $r_i$ differs modulo three at a split at $p$. For continuations agreeing through $p$ the input difference has valuation at least $p+1$, so the same removal proves equality through $i$ inclusive. At $m=2k$ the last inequality of Section 11 gives
+$\Delta r_i\equiv-\Delta Q_p\bmod3$.
+\checkref{The subtraction and leading-digit statements are proved in Cantor.Leading and Cantor.Residual.}
+
+\secpage{12b}{Two ways to weight a path}
+A position is \emph{free} if it is regular and $j$ is even. It is \emph{marked} if $Q_i\ne0$. A fork means that both children actually occur in the finite tree under consideration. We use the whole tree first, then one subtree for each fixed record. In the latter tree, an actual fork need not survive after a different record is imposed.
+
+\begin{center}
+\begin{tabular}{@{}rrr@{\hspace{28pt}}rrr@{}}
+\toprule
+\tabhead{$j$}&\tabhead{$W_j$}&\tabhead{$U_j$}&\tabhead{$j$}&\tabhead{$W_j$}&\tabhead{$U_j$}\\
+\midrule
+0 & 3462664 & 29060933 & 4 & 2436911 & 21106683\\
+1 & 2288795 & 20364467 & 5 & 1775919 & 15830012\\
+2 & 2686745 & 22590080 & 6 & 1660993 & 15255630\\
+3 & 1512876 & 14270412 & 7 & 1000000 & 10000000\\
+\bottomrule
+\end{tabular}
+\end{center}
+Use $K=1.51288$, $G=53/50$, $\theta=3/4$. Both vectors have maximum at most four times their minimum. All their entries are integers so the row comparisons below reduce to integer inequalities.
+
+\sub{On the whole tree}
+For a continuation through a node take the weight
+\[
+             \frac{W_{j'}}{KW_j}\,(11/10)^{\ind_{i\in E}}.
+\]
+Defects give extra weight to paths that might otherwise evade the prediction.
+
+\sub{On a fixed record}
+For each position $p$, take the weight
+\[
+                \frac{G U_{j'}}{K U_j}\,\theta^{d_p-c_p},
+\]
+where $d_p,c_p\in\{0,1\}$ are defined as follows. Both vanish unless $p$ is free.
+\begin{itemize}
+\item For $m\le2k$ let $d_p$ indicate a fork and $c_p$ a mark.
+\item For $m>2k$ let $c_p$ indicate a nonfork. Let $d_p$ indicate a fork for which $p+m$ is outside the interval or $r_{p+m}\ne0$.
+\end{itemize}
+In the second case every pair of continuations across a free fork has at least one $d_p=1$, by the prediction. The definition may depend on digits yet to be read.
+\checkref{Cantor.Mask contains the integer vectors. Cantor.Charge defines the two indicators.}
+
+\secpage{13}{Checking the local inequalities}
+We need a bound of one for a single weight at a nonfork, and for the sum of any two weights taken across a fork. In the second weighting compare only continuations with the same record. The following is a complete finite recipe for checking the inequalities.
+
+\sub{The admissible digits}
+Loop over the eight masks, $\sigma=\pm1$ and $L\in\{-1,0,1\}$ with $L\ne0$ exactly when the middle bit is set. Take one pair $(P,Q)$ of balanced digits, requiring $P\in\{0,L\}$ if $L\ne0$. For a fork take two such pairs with an even mask, different $P$'s, different $Q$'s and
+\[
+                   P-\sigma Q\equiv P'-\sigma Q'\pmod3 .
+\]
+This congruence follows from $m>0$ by leading-digit comparison at the fork itself, without conditioning on a record. There are 168 single cases and 60 unordered fork cases. Apply Section 12b to these rows.
+
+\sub{The comparisons}
+Use the first weight exactly as stated. For the second, omit forks with one regular and one defective branch. Write $w=GU_{j'}/(KU_j)$ for each branch. The quantities in the right column are all at most one.
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\tabhead{Row} & \tabhead{Upper bound to check}\\
+\midrule
+Not free & $\sum w$\\
+Free, one child & $w/\theta$\\
+Free fork, $m\le2k$ & $\sum w\theta^{\ind_{Q=0}}$\\
+Free fork, $m>2k$ & $w_0+w_1-(1-\theta)\min(w_0,w_1)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example a free fork at mask zero with one pair $(0,0)$ and a marked regular partner leads to masks $0,5$. The early inequality is $G(\theta U_0+U_5)\le KU_0$. The enumeration allows both children to be marked.
+
+\sub{From a row to a tree}
+For each child take the largest current weight over its actual continuations. These maxima still sum to at most one, by the pairwise comparisons. Inducting from the leaves gives a sum of path products at most one. This argument needs no assumption that the weight is determined by the branch alone.
+\checkref{Cantor.Rows and Cantor.Mass check the argument. The direct signed enumeration in checks/saving.py also tests containment in the larger Boolean table used in Lean.}
+
+\secpage{13b}{Paying for a fork}
+Along one path in a fixed record let $D_0=\sum d_p$, $C_0=\sum c_p$ and $d=|E|$. We show
+\[
+                       D_0\le C_0+2d+m+2k .
+\]
+Ignore debits in the first $2k$ and last $m$ positions. Send each remaining debit at $p$ to $j=p+m-2k$ and write $i=p+m$. Both $i,j$ lie in the window. Ignore also cases with a defect at $i$ or $j$. Both maps $p\mapsto i$ and $p\mapsto j$ are injective, so these exceptions cost at most $2d$. We show that $j$ supplies a credit in every remaining case.
+
+\includegraphics[width=\linewidth]{charge.pdf}
+\minor{The distance from $j$ to $i$ is always $2k$. Regularity forces $r_i\in\{0,L_i\}=\{0,Q_j\}$. A nonzero $Q_j$ makes the regular position $j$ free.}
+
+\sub{If $j<p$}
+Across this fork $Q_j$ is fixed and $r_i$ changes. Thus $Q_j\ne0$, and $j$ earns a credit for a mark.
+
+\sub{If $j=p$}
+An unmarked branch would have $Q_p=r_i=0$. On the other branch $Q_p\ne0$ and $r_i\equiv-Q_p\bmod3$ by Section 12. This contradicts $r_i\in\{0,Q_p\}$. Thus both branches are marked, so the current branch earns its credit.
+
+\sub{If $j>p$}
+A debit means $r_i\ne0$. Every continuation through the chosen child at $p$ has the same $r_i$ by Section 12. Hence $Q_j=r_i$ on all of them. A fork at $j$ on this path would change $Q_j$. So $j$ earns a credit for a nonfork.
+\checkref{Cantor.Charge proves each case and the injective count. In the third case the credit is earned only in the tree restricted to the current record.}
+
+\secpage{14}{Combining the two counts}
+In either weight the factors indexed by $j$ and $j'$ cancel in steps of $k$. The uncancelled ratio is at least $4^{-k}$, one factor for each residue class that occurs. The whole-tree estimate therefore gives
+\[
+                    \sum_x (11/10)^{d(x)}\le 4^k K^n ,
+\]
+where $x$ ranges over the selected representatives and $d(x)$ counts defects. On each fixed record, Section 13b gives
+\[
+      \sum_{x\text{ in record}}\theta^{m+2k} G^n(\theta^2)^{d(x)}
+          \le 4^k K^n .
+\]
+Set $z=1/256$. Multiply the last bound by $z^d$ for each record and sum. A position is either regular or has one of two defect labels. Thus the sum of these factors over records is at most $(1+2z)^n$. We obtain
+\[
+      \sum_x \theta^{m+2k}\left(\frac{G}{1+2z}\right)^n
+                   (\theta^2z)^{d(x)}
+          \le 4^k K^n .
+\]
+
+\sub{A price for every path}
+Take $A=4003/4000$. Direct integer comparison gives
+\[
+       A^{125}<11/10,\qquad
+       \left(\frac{A(1+2z)}{G}\right)^{125}<\theta^2 z .
+\]
+If $n\le125d$ the first summand for $x$ is at least $A^n$. If $n\ge125d$ the second is at least $\theta^{m+2k}A^n$. Adding the bounds gives
+\[
+             N_X(P,n)\le 2\cdot 4^k(4/3)^{m+2k}(K/A)^n .
+\]
+The quartic bracket gives $K/A<\lambda_2(1-1/1350)\le T$. Finally $\ln3<11/10$ by the first seven terms of the exponential series. Section 9a gives
+\[
+        \log_3 T = \beta_2-\frac{1}{1350\ln3}
+                  <0.376850633899-\frac{10}{14850}<0.37618 .
+\]
+This completes the necessary condition (6).
+\checkref{Cantor.Payments, Cantor.Telescope, Cantor.Recoding and Cantor.Combined prove the count. The probes pricedTree and margin expose the constants.}
+
+\secpage{14a}{Returning to ordinary exponents}
+For distinct $a,b,c\in\Nat$ and $j>0$ we have
+\[
+              |4^b-4^c|\ne3^j|4^a-4^c|. \eqtag{7}
+\]
+If equality held, the valuations at $2$ would force $\min(b,c)=\min(a,c)$, so $c$ would be the smallest exponent. Write $h=b-c>g=a-c>0$. Then
+\[
+                    4^h-1=3^j(4^g-1).
+\]
+Section 9a gives $\vl(h)=j+\vl(g)$, so $3^j\mid h$. Also $4^g-1$ divides $4^{h-g}-1$, whence $h-g\ge g$. But
+\[
+           3^j=(4^h-1)/(4^g-1)>4^{h-g}\ge2^h>h ,
+\]
+a contradiction. Since ordinary integers embed in $\Zt$, this excludes (6) for powers of four in either orientation.
+
+\sub{The constants in Theorem F}
+For even shifts take the three slopes $1,4^{u/2},4^{v/2}$. The following choices give $N_X(P,n)\le C T^n$ for every cylinder and every $n$.
+\begin{itemize}
+\item For three equal levels $k$, take $C=2^k$ by Section 4.
+\item For levels $k,k,l$ with $k<l\ne3k$, take $C=2^l$ by Section 10.
+\item For levels $k,k,3k$, take $C=2\cdot4^k(4/3)^{m+2k}$ by Sections 11--14. Here $m$ is the finite valuation excess after the choice of order.
+\end{itemize}
+Use the injection of Section 9a and round the scale there. For $N\ge1$ the count is bounded by
+\[
+                   1.512876396865\, C\,\cl{N/2}^{\,0.37618}.
+\]
+Odd shifts give zero. This proves Theorem F. With shifts $2,8$ one can take $C=4$. Section 14e improves this case further. The exponent is common to all fixed pairs. The prefactor may become large when two slopes are very close or (6) nearly holds in the $3$-adic metric.
+\checkref{Lean checks the arithmetic in Cantor.Ratio and the transfer in Cantor.PowerGap and Cantor.AllStarts. The knownShifts and allShifts statements use ordinary natural digits directly.}
+
+\secpage{14b}{A strict drop at four visits}
+\claim{Theorem G (four homogeneous tests)}
+For four distinct slopes in $1+3\Zt$ and zero offsets, $\aaD X\le\gamma$. In particular
+\[
+             \hh V_4\le\ddp V_4\le0.37618<\hh V_3 .
+\]
+This first proof uses the signed relation. Theorem J gives a stronger estimate.
+
+\sub{The only possible shape}
+Suppose instead that $\aaD X>\gamma$. The same holds for every subsystem. No triple has three equal levels. By Section 10 any two distinct levels $k<l$ in the family must have $l=3k$, so only two levels occur. Choose three rows $f,g,h$ ordered as in (6), with $f,h$ the closest pair. Write $d$ for the fourth row. The triple $f,d,h$ also satisfies (6) with closest pair $f,h$, since a closer pair would introduce a larger level and a tie would give three equal levels.
+
+Write $z=A_h-A_f$, $P=3^{2k}$. Absorbing the order into a sign, we obtain
+\[
+          P(A_g-A_f)=\sigma z,\qquad
+          P(A_d-A_c)=\tau z,\quad c\in\{f,h\},\quad \sigma,\tau\in\{-1,1\}.
+\]
+We have $\vl(A_g-A_d)>k$, since equality would give three equal levels for $f,g,d$. The left sides thus agree modulo $3^{3k+1}$, forcing $\sigma=\tau$. Distinctness rules out $c=f$, so $A_g-A_d=A_f-A_h$.
+
+\sub{A third forbidden distance}
+Zero offsets now give $h(x)+g(x)=f(x)+d(x)$. Both sums are carry free. At every digit, $h_i-f_i=d_i-g_i$. Suppose there is a split at $p+2k$. At $i=p+3k$ this common difference is fixed across that split by the long level $3k$. If nonzero, it fixes both ordered pairs of bits, although $g_i-f_i$ must change by the short level $k$. So the common difference is zero.
+
+Across a split at $p$, $h_i-f_i$ must change. Hence at most one child can have a split anywhere at $p+2k$. This supplies the exclusion at $2k$ in Section 5. The two distances $k,2k$ give the saving of Section 10, a contradiction. Countable stability gives the assertion for $V_4$.
+\checkref{Lean checks extraGap, fourForms and fourth. The last step uses the relation on offsets. Sections 14f--14j give a sharper bound without the offset restriction.}
+
+\secpage{14c}{Every nonzero starting multiplier}
+For $x\in\Zt$, let $H_x(B,N;u,v)$ count starts $e\in[B,B+N)\cap\ZZ$ for which $2^e x,2^{e+u}x,2^{e+v}x$ all belong to $\Cset$. Let
+\[
+ W_3=\{x\in\Zt:\ \exists\,0\le e<f<g,\quad
+             2^e x,2^f x,2^g x\in\Cset\}
+\]
+with integer times. In contrast to $V_3$, there is no requirement that time zero be one of the visits.
+
+\claim{Theorem H (dyadic visits)}
+Take fixed positive integers $u<v$. The constants of Section 14a work for every $x\ne0$. In particular, uniformly in $x\ne0$ and $B$,
+\[
+              H_x(B,N;u,v)=O_{u,v}(N^{0.37618}).
+\]
+Writing $\rho>1$ for the root of $\rho^5(\rho-1)=1$, we have
+\[
+       \log_3\rho\le\hh W_3\le\ddp W_3\le0.37618<\hh V_3 .
+\]
+The lower bound is due to Abram and Lagarias [2, Theorem 5.2]. Section 14d includes a proof in order to obtain the finite bounds of Section 14e.
+
+\sub{An injection at the right depth}
+Write $r=\vl(x)$ for $x\ne0$. Every hit $y=2^e x$ has valuation $r$ and its first nonzero digit is $1$. Thus every hit is in the same depth-$(r+1)$ cylinder. Two hit times differ by an even integer, since multiplying by two flips the nonzero residue modulo three of the unit part. For two such times $e<e+2d$, Section 9a gives
+\[
+             \vl(2^{e+2d}x-2^ex)=r+1+\vl(d).
+\]
+If $N\le2\cdot3^n$, then $0<d<3^n$. So starts inject into the occupied depth-$(r+1+n)$ cylinders for the same slopes as before. This proves the uniform assertion. The restriction $x\ne0$ is necessary since the zero orbit hits at every time.
+
+For the dimension bound use the countable union over the first selected time $e$ and the two even shifts. Multiplication by $2^e$ is an isometry, so taking a preimage preserves the prefix counts. The zero point lies in each such preimage. Apply Theorem F to each piece.
+\checkref{Lean checks orbitScales, multipliers and dyadic. The strict upper bound concerns the set of starting points, independently of the finite count for any one orbit.}
+
+\secpage{14d}{The component with slopes 1, 4 and 256}
+Let $Y=\{y\in\Cset:4y,256y\in\Cset\}$. Its Hausdorff dimension $\log_3\rho$ is known [2, Section 5.2]. Here is a short way to see the structure that also keeps track of every prefix.
+
+\sub{Why six trits are insufficient}
+If $y$ is a unit, then $y_0=1$. Test the $2^6$ possibilities for $y_1,\ldots,y_6$. Reject any word for which $4y$ or $256y$ has a $2$ in the first seven places. The remaining residues modulo $3^7$ are $1,730$, both $1\bmod 3^6$. Testing just six places would also allow $271=1+3^3+3^5$. Neither choice of its seventh bit works.
+
+\includegraphics[width=\linewidth]{carry.pdf}
+\minor{An independent calculation follows the carries in multiplication by $4$ and $256$. Each arrow reads one bit. Ten states are reachable and the six shown admit infinite paths. Four others are removed by repeatedly deleting dead ends.}
+
+A leading zero divides out freely. If $y=1+3^6z$ then each of $1,4,256$ contributes a clean low block of length six, with no carry into the tail. We therefore have the disjoint decomposition
+\[
+                       Y=3Y\ \sqcup\ (1+3^6Y).
+\]
+Equivalently the ones must be at least six positions apart. Let $F(n)$ count the depth-$n$ cylinders meeting $Y$, and put $F(j)=1$ for $j\le0$. Then
+\[
+              F(n+1)=F(n)+F(n-5),\qquad n\ge0 .
+\]
+The root equation gives $\rho^n\le F(n)\le\rho^{n+5}$ for $n\ge0$ by induction starting at $-5,\ldots,0$. Any suffix of a point of $Y$ still belongs to $Y$, so inside every cylinder the number of depth-$n$ extensions is at most $F(n)$. By Section 8 all four dimensions equal $\log_3\rho$. Since $Y\subseteq W_3$, this proves the lower bound of Theorem H.
+\checkref{Lean checks the 64 choices by kernel reduction in Cantor.Blocks. The recurrence and dimension proofs are in Cantor.Recurrence and Cantor.Component.}
+
+\secpage{14e}{A count for the observed triple}
+\claim{Theorem I (shifts 2 and 8)}
+For $x\ne0$ every start counted by $H_x(B,N;2,8)$ belongs to a single residue class modulo $486$, depending on $x$. For $x=1$ that class is $0$. Moreover
+\[
+ \begin{aligned}
+ N\le2\cdot3^n&\quad\Longrightarrow\quad H_x(B,N;2,8)\le F(n-5),\\
+ N\ge1&\quad\Longrightarrow\quad H_x(B,N;2,8)
+                         \le \cl{N/2}^{\,0.228391397608}.
+ \end{aligned}
+\]
+At $n=10$ this counts six candidate residues. Theorem M on page 44 uses their positions at greater depth and gives a stronger local estimate.
+
+\sub{The forced initial block}
+At a start, $2^ex\in Y$. Removing the $r=\vl(x)$ leading zeros leaves a unit in $Y$. By Section 14d its first six digits are fixed. All such values agree modulo $3^{r+6}$. The valuation formula of Section 14c gives $3^5\mid d$ for any two starts differing by $2d$, proving the congruence. Time zero is a start when $x=1$.
+
+For $n\ge5$ use the injection of Section 14c inside this fixed depth-$(r+6)$ cylinder. There are at most $F(n-5)$ possible continuations. For $n<5$ the congruence gives at most one.
+
+\sub{Rounding without a constant}
+For $k\ge0$ we have $F(k-4)\le\rho^k$. This holds up to $k=4$ by definition, and at $k=5$ since $\rho^5>2$. For $k\ge6$ add the inequalities at $k-1$ and $k-6$ and use the recurrence. Take $k=\fl{\log_3\cl{N/2}}$ and $n=k+1$. Then $H_x\le F(k-4)\le\rho^k\le\cl{N/2}^{\log_3\rho}$. The same outward rounding as in Section 9a gives
+\[
+                 0.228391397607 < \log_3\rho < 0.228391397608 .
+\]
+\punch{These estimates count simultaneous visits. They allow isolated clean powers and do not decide whether the triple ever recurs.}
+\checkref{Lean checks sextic, orbitSpacing, orbitExact, orbitSpecial, multiple and special. The last two statements use the ordinary ternary digits of powers of two.}
+
+\secpage{14f}{Two pairs at the same level}
+\claim{Theorem J (sharp through six forms)}
+Let $J\in\{4,5,6\}$. Every affine family of Section 1 with at least $J$ rows satisfies
+\[
+ N_X(P,n)\le C_X\lambda_{J-1}^n,\qquad
+ \aaD X\le\beta_{J-1}.
+\]
+The maximum for each of the four dimensions is $\beta_{J-1}$. Also $\hh V_J=\ddp V_J=\beta_{J-1}$. We prove this in Sections 14f--14j.
+
+\sub{Where a stronger estimate is needed}
+An equal-level triple is already covered by Theorem A. Otherwise the slopes have a binary tree of prefixes. Suppress unary vertices. A tree with $J$ leaves has $J-1$ branching vertices. If they use distinct levels then (1) suffices. This also applies whenever there are at least $J-1$ levels. We may restrict to exactly $J$ rows throughout.
+
+Choose two vertices at the same level $l$. Select one row from each of their two children. This gives pairs $f,h$ and $g,d$ with internal level $l$. The four cross levels equal some $r<l$. Put $s=l-r$. In a finite sample call a position \emph{live} if some two points first differ there. At a fork at $i$, at most one child can have $i+r$ live, and the same holds for $i+l$, by Section 4.
+
+\includegraphics[width=\linewidth]{paired.pdf}
+\punch{\textbf{The extra constraint.} If $i+l$ is live on one side of the fork, then $i+s$ cannot be live on the other side.}
+
+Indeed, for a witness to a fork at $i+l$ both internal differences have zero balanced digit there. Passing across the fork at $i$ changes both digits, since both internal levels are $l$. At every point on the other side both pairs therefore have unequal output bits at $i+l$.
+
+Suppose two points on this other side first differ at $i+s$. Each internal difference has the same digit at $i+l$ on both points, since $i+s+l>i+l$. A nonzero digit determines both absolute bits. But the cross difference of $g$ and $f$ must change at $i+s+r=i+l$, which is impossible.
+\checkref{The client coupling checks this implication for arbitrary offsets. The client repeatedLevel uses a deletion proof of the tree count.}
+
+\secpage{14g}{What happens when the delays coincide?}
+Fix a finite sample with one representative per occupied descendant cylinder. At a prefix of depth $i$, let $u_j$ be the indicator that position $j$ is live in the current sample. On passing to a child, no $u_j$ increases. At the current position there are at most $1+u_i$ children.
+
+We seek a positive weight $W_i$ bounded above and below by constants independent of $i$ and of the sample, such that the sum of child weights is at most $tW_i$. Iteration bounds the number of depth-$n$ descendants by $t^n$ times the ratio of those constants.
+
+\sub{The case $l=2r$}
+Let $t>1$ solve $t^3=t^2+1$. This gives $(t^2-2)t^5=1$, hence $t=\lambda_3$. Set
+\[
+ w(c,x)=1+(t^2-t)c+(t-1)x,\qquad
+ W_i=\prod_{j=i}^{i+r-1}w(u_j,u_{j+r}).
+\]
+Each factor lies between $1$ and $t^2$. On passage to a child all common factors can only decrease. We lose $w(c,x)$ with $c=u_i$, $x=u_{i+r}$, and acquire $w(x',z)$ using the child's indicators at $i+r$ and $i+2r$. Summing over children, $\sum x'\le x$ and $\sum z\le1$. Thus
+\[
+ \sum w(x',z)\le1+c+(t^2-t)x+(t-1)=t\,w(c,x).
+\]
+This proves the rate for four forms in the coincident case.
+
+\sub{A small attaining example}
+The slopes $1,4,10,13$ have levels $1,2$. The digits of a solution have their $1$'s at least three places apart, by the tests with $4$ and $10$. Conversely such spacing permits even the sum $13x=x+3x+9x$ without a carry. The allowed words start with $0$ or $100$ up to the final boundary. The recurrence has exponential rate $t$, and the two maps $x\mapsto3x$ and $x\mapsto1+27x$ give a matching dimension by Section 8.
+\minor{The same Hausdorff value for $1,13$ was known from Abram and Lagarias [2, Theorem 1.7, $k=3$]. The upper bound for all quadruples needs the unequal case too.}
+\checkref{Lean clients cubic and shortExample check the rate and the four dimensions.}
+
+\secpage{14h}{A weight for unequal delays}
+Suppose $r\ne s$. Write $a=\min(r,s)$, $b=\max(r,s)$, so $a+b=l$. Take $L=357/250$. Give every position in $[i,i+l)$ a factor, and every pair within this window separated by $a$ or $b$ another factor. The default value is $1000$. Use the following smaller values if the position, or both ends of the pair, are unavailable.
+\[
+\begin{array}{c|ccc|cc}
+ & [i,i+a)&[i+a,i+b)&[i+b,i+l)&\text{gap }a&\text{gap }b\\
+ \text{factor}&A&B&C&D&E\\ \hline
+ \text{value}&702&800&838&877&955
+\end{array}
+\]
+Their product $W_i$ lies between $1$ and $1000^{2l}$. The five disappearing or changing factors have product
+\[
+ O(c,x,y)=A(c)B(x)C(y)D(c,x)E(c,y),
+\]
+where $c,x,y$ are the indicators at $i,i+a,i+b$. The corresponding new product for one child with indicators $p,q,z$ at $i+a,i+b,i+l$ is
+\[
+ T(p,q,z)=A(p)B(q)C(z)D(q,z)E(p,z).
+\]
+Indeed just two pairs leave the window and two enter. Every common factor with unchanged label can only decrease.
+
+\sub{A check with six or eight bits}
+For a single child require $p\le x,q\le y$. For two children require $c=1$, the same inequalities for the second triple $(u,v,w)$ and $zw=0$. If $r=a$ require $pu=zv=wq=0$. If $r=b$ require $qv=zu=wp=0$. These are precisely the constraints used from Section 14f.
+
+Loop over all Boolean tuples satisfying those tests. The table gives the largest ratio of the sum of the new products to the old product.
+\[
+\begin{array}{lrr}
+ \text{case}&\text{allowed tuples}&\text{maximum}\\ \hline
+ \text{one child}&36&1250/877\\
+ \text{two children},\ r=a&44&59735086983/41900000000\\
+ \text{two children},\ r=b&44&891213/625000
+\end{array}
+\]
+All three are below $L$. This handles unequal delays for all three sizes.
+\checkref{The endpoint inequalities are proved by reduction in Lean. The script checks/paired.py enumerates the two orientations separately.}
+
+\secpage{14i}{The effect of a third distance}
+Five or more leaves in a binary tree require at least three levels. In the remaining case $l=2r$, choose a third level $k\notin\{r,2r\}$. By the marking lemma it suffices to bound the number of subsets of $[0,n)$ avoiding differences $r,2r,k$ by $L^{n+M}$ for $M=\max(2r,k)$.
+
+\sub{A product on binary words}
+Extend the indicator of a subset by zeros at both ends. At position $i$ write $y$ for the current bit and $a,b,c,p,q$ for the bits at lags $r,2r,k,u,v$, respectively. The last two lags are observations only.
+\[
+\begin{array}{c|cc|cc}
+ \text{case} & u & v & P & Q\\ \hline
+ k<r&r-k&2r-k&27/25&28/25\\
+ r<k<2r&k-r&2r-k&11/10&11/10\\
+ 2r<k&k-2r&k-r&27/25&28/25
+\end{array}
+\]
+Put $U=P$ in the middle case and $U=1$ outside it. Give the transition weight zero if $ab=1$, if $pq=1$ outside the middle case, or if $y=1$ and any of $a,b,c$ is one. Otherwise use
+\[
+ L^{a+b+c-3y+y(p+q)-c(a+b)}
+ P^{y-p}Q^{y-q}Q^{aq-yp}U^{ap-yq}.
+\]
+No valid word encounters a zero weight. In particular, outside the middle case $v-u=r$.
+
+\includegraphics[width=\linewidth]{lags.pdf}
+\sub{Why the product is one}
+Multiply from $i=0$ through $n+M-1$. Every shifted bit has the same sum. A product of two shifted bits has a sum depending only on the absolute difference of the lags, since every term outside this interval vanishes. The two lags $u,v$ are $|k-r|,|k-2r|$ in some order, counted with multiplicities. Thus the sum of $y(p+q)$ equals that of $c(a+b)$. Similarly $|v-r|=u$ cancels $aq-yp$, and in the middle case $|u-r|=v$ cancels $ap-yq$. This proves the assertion even when two observations coincide.
+\checkref{See thirdDistance in Contracts.lean. The boundary proof uses integer indices and a zero tail of length $M$.}
+
+\secpage{14j}{Paying for one more choice}
+\sub{The local sum}
+On a blocked history only $y=0$ can contribute. If $ab=1$ or an outside pair has $pq=1$ the sum vanishes. Otherwise $a+b+c-c(a+b)=1$ when the history is blocked. The factors involving $P,Q,U$ then have product at most one. Thus the sum over both choices is at most $L$.
+
+On a free history $a=b=c=0$. The sums for the remaining two observations are
+\[
+\begin{array}{c|c|c}
+ (p,q)&\text{outside}&\text{middle}\\ \hline
+ (0,0)&1+PQ/L^3&1+PQ/L^3\\
+ (1,0)&1/P+1/L^2&1/P+1/L^2\\
+ (0,1)&1/Q+P/L^2&1/P+1/L^2\\
+ (1,1)&0&(1+1/L)/(PQ)
+\end{array}
+\]
+Each entry is at most $L$ by substitution. All five observed lags are positive, so summing the products down the binary tree gives at most $L^n L^M$, including the zero tail. Every valid word contributes one by Section 14i. This proves the count.
+
+\sub{Conclusion of Theorem J}
+The root equation gives $L<\lambda_5<\lambda_4<\lambda_3$, since $(L^2-2)L^9<1$ and $L>\sqrt2$. Thus a repeated level costs at most $\lambda_3$ for four slopes and at most $L$ for five or six. Together with Theorem A this proves the affine upper bounds. Theorem B supplies homogeneous examples with integer slopes, including $1$, at all three endpoints. The countable-cover argument of Section 9 gives the equalities for $V_J$.
+
+\punch{\textbf{A false shortcut.} The distance $s=l-r$ need not be blocked. Take $x,28x,111-2x,84+25x$. All four outputs are clean at $x=0,36,1,10$. Here $r=1$, $l=3$. The two children of the first split contain $0,36$ and $1,10$, respectively. Both split at position $2$. Section 14f only forbids a split there if the other side splits at position $3$.}
+\checkref{Clients fourBound, exactFourth, bounds56, exactFifth and exactSixth give the upper bounds and attained endpoints. The script checks/paired.py tests the example and 8,539 padded words.}
+
+\secpage{14k}{Patterns of four, five or six visits}
+Let $S$ be a finite set of nonnegative shifts containing $0$. Write $H_x(B,N;S)$ for the number of $e\in[B,B+N)\cap\ZZ$ such that $2^{e+s}x\in\Cset$ for every $s\in S$. Use $B\ge0$ and $N\ge1$. Let $W_J$ consist of the $3$-adic integers $x$ with at least $J$ distinct nonnegative hit times.
+
+\claim{Theorem K (several prescribed times)}
+If $4\le J\le6$ and $\card S\ge J$, there is $C_S>0$ such that for all nonzero $x$ and every interval as above,
+\[
+ H_x(B,N;S)\le C_S\cl{N/2}^{\beta_{J-1}} .
+\]
+Furthermore $\hh W_J\le\ddp W_J\le\beta_{J-1}$.
+\[
+\begin{array}{r|c|c}
+ J&\text{level index}&\text{strict upper rounding of }\beta_{J-1}\\ \hline
+ 4 &3& 0.347934471317\\
+ 5 &4& 0.332743616328\\
+ 6 &5& 0.324564760871
+\end{array}
+\]
+If some shift is odd there are no starts, by Section 14c. Otherwise at a start the point $y=2^ex$ satisfies all tests with slopes $4^{s/2}$, $s\in S$. These distinct slopes belong to $1+3\Zt$. Theorem J bounds the occupied subcylinders by $C\lambda_{J-1}^n$ for $N\le2\cdot3^n$, using the injection in Section 14c. With $m=\cl{N/2}$ take $n=1+\fl{\log_3m}$. This gives the stated constant $C_S=C\lambda_{J-1}$.
+
+For $W_J$, subtract the earliest of the selected times, take a preimage by the isometry from Section 14c and use the countable cover over all such times and shift sets. The zero point belongs to every such preimage for even shifts.
+\punch{For $x=1$ this is a bound on repeated patterns in the ordinary exponents of Erdős \#406. The attaining examples in Theorem B use other multipliers. Sharpness for powers of two and finiteness of the individual visits both remain open here.}
+\checkref{Lean clients multiScales, multiShifts, multiPowers and multiDyadic include the quantifier order, the ordinary digit interpretation and the unanchored set of starting points.}
+
+\secpage{14l}{How many starting residues can occur?}
+We now control the constants using residues alone. This allows arbitrarily large shifts. For $m\ge0$ put $P_m=2\cdot3^m$ and let $R_m(A)$ count the residues of a finite set $A$ modulo $P_m$.
+
+\claim{Residue product bound}
+Let $0\in S$, let $x\ne0$ and let $T$ be any finite set of simultaneous starts for $S$, so $2^{e+s}x\in\Cset$ whenever $e\in T$ and $s\in S$. Then
+\[
+                      R_m(T)R_m(S)\le 2^m .
+\]
+
+\sub{A collision would merge both coordinates}
+Put $r=\vl(x)$ and $h=r+1+m$. Among hits, equality of depth-$h$ prefixes implies congruence of times modulo $P_m$, by the valuation formula of Section 14c. Every hit has the same first $r+1$ trits, leaving at most $2^m$ possible depth-$h$ prefixes.
+
+If $T$ is empty the claim holds. Otherwise pick one representative per class of $T$ and of $S$. Map a pair $(e,s)$ to the depth-$h$ prefix of $2^{e+s}x$. Suppose two pairs $(e,s),(f,t)$ give the same prefix. If $2^ex$ and $2^fx$ first differ at $i<h$, consider the four hits with times $e+s,f+s,e+t,f+t$. All shifts are even. The rows with multipliers $1,2^s,2^t$ are therefore congruent modulo three. At the fork at $i$ all rows agree in their $i$th bit at a fixed input by Section 4. The bits at $e+s$ and $f+t$ must differ, a contradiction.
+
+Thus $e$ and $f$ represent the same class. So do $e+s$ and $f+t$, whence $s$ and $t$ agree modulo $P_m$. The map is injective. This proves the inequality. The same argument counts the actual number of starting prefixes if one picks representatives by those prefixes instead.
+\punch{If $R_m(S)>2^{m-1}$, all simultaneous starts lie in at most one class modulo $P_m$. The class may depend on $x$ and $S$.}
+\minor{Iuzhakov [4, Section 15, one-translate capacity] proves the additive digit-set version by dividing into trit sections. The product estimate uses the same binary restriction on branching. We use it here for time residues under doubling.}
+\checkref{Lean checks timeRectangle, residueProduct and singleClass.}
+
+\secpage{14m}{A bound independent of the shift sizes}
+\claim{Theorem L (separated shifts)}
+Use $2\le J\le6$, $0\in S$, $x\ne0$ and $k=R_m(S)\ge J$. Put $t=\lambda_{J-1}$. Then for $m,n\ge0$,
+\[
+\begin{aligned}
+ N\le2\cdot3^n &\implies H_x(B,N;S)\le 2^m t^n,\\
+ N\le2\cdot3^{m+n} &\implies H_x(B,N;S)\le
+                    \fl{2^m/k}\,2^m t^n .
+\end{aligned}
+\]
+For all $N\ge1$ the first line gives $H_x(B,N;S)\le t\,2^m\cl{N/2}^{\beta_{J-1}}$ as in Section 14k. The bounds hold for each pattern separately.
+
+\sub{The prefactor in the affine estimate}
+In Theorem J we may take $C_X=2^M$, where $M$ is the greatest slope level. In Section 14g the ratio of weights is at most $t^{2r}\le2^l$ with $t=\lambda_3$. In Section 14h there are $l$ position factors of at least $700$ and $l$ pair factors of at least $800$. The ratio is at most $(1000^2/(700\cdot800))^l\le2^l$. The zero tail of Section 14i costs at most $L^M<2^M$. All other cases use Theorem A.
+
+If no starts occur, the bounds hold trivially. Choose one shift per residue. All shifts are even by Section 14c. For two representatives $a<b$ the level of the two slopes is $1+\vl((b-a)/2)\le m$. Theorem J or Theorem A now bounds descendants of \emph{every} cylinder by $2^m t^n$. Use the common initial cylinder of depth $r+1$ for the first line. For the second, use Section 14l to partition the starts among at most $\fl{2^m/k}$ cylinders of depth $r+1+m$. In each case the final prefixes distinguish the starts by Section 14c.
+
+\punch{\textbf{A concrete case.} Take $x=1$. If $S$ occupies at least six classes modulo $54$, any interval of $2\cdot3^{30}=411{,}782{,}264{,}189{,}298$ exponents contains at most $121{,}400$ starts, all in one class modulo $54$. Indeed $m=3$, $n=27$ and $8(1.42842271)^{27}<121{,}401$. The bound does not assert that such a pattern occurs.}
+For example, shifts occupying classes $0,2,8,18,20,24$ modulo 54 pass the low four trits at $e=0$ because the corresponding residues modulo $81$ are $1,4,13,28,31,10$. This example illustrates the finite test only. The bound also applies if the shifts use other classes, or if a class occurs more than once.
+\checkref{Clients explicitConstant, separatedScales, separatedInterval, separatedPowers, refined and sixResidues give the bounds. The last client uses ordinary ternary digits.}
+
+\secpage{15}{A family above the limiting dimension}
+We prove Theorem D. From here through Section 19b, entropy and logarithms in information estimates are in bits. The idea is to show that a large family with $\aaD X>\Dstar$ must have all its slope splits on a single path. Then there are $J-1$ levels and Theorem A is sharp.
+
+\includegraphics[width=\linewidth]{trees.pdf}
+\minor{Two slope trees, ordered by low trits. Orange points are splits. At right, several vertices use a common level. Counting levels alone would count two levels for four slopes.}
+
+By Section 4, a family with $\aaD X>\Dstar$ has a binary slope tree. Choose arbitrarily long cylinders with at least $2^{n/2}$ occupied length-$n$ extensions. Normalize the suffix as in Section 11 and take $Y$ uniform over the live words using the first output as input. Each remaining row still has its original normalized slope. Write $S_i$ for the indicator that both children at the prefix before $i$ occur in this finite tree. At a split all rows have the same bit.
+
+Choose $t$ uniformly in $[0,n)\cap\ZZ$, independently of $Y$. Use cyclic indices for averaging only. All shifts are fixed as $n\to\infty$. Keep the fair code at invalid boundary positions. This costs $O(M/n)$ per averaged test. Pass to a subsequence for all finitely many frequencies and bounded entropy rates below. Equations involving these averages refer to their limits. Write
+\[
+ \begin{aligned}
+ p&=\Prob(S_t=1)=\tfrac12+\alpha,\qquad e=p-H(Y)/n,\\
+ x_u&=\tfrac12\Prob(S_t=S_{t-u}),\qquad
+ A_u=x_u+\alpha,\quad B_u=x_u-\alpha.
+ \end{aligned}
+\]
+Here $A_u,B_u$ are the probabilities of $11,00$ respectively, by equality of the marginals. The entropy chain rule gives $0\le e\le\alpha\le x_u$, since a nonsplit costs zero bits and a split costs at most one.
+
+\secpage{16}{Using the prefix to predict earlier choices}
+\sub{The coding inequality}
+Select $h$ positions by fixed distinct shifts of the random $t$. A fair code spends one bit at a split and zero otherwise. A predictor may also use a record $R=R(Y)$ of entropy rate at most $\delta$ and extra advice $L=L(t,Y)$. Its gain at a position is the fair cost minus the negative logarithm of its probability for the actual choice. The total expected gain is at most
+\[
+ H(L\mid t,R,\text{prefix before the earliest selected site})+h(e+\delta).
+ \eqtag{8}
+\]
+Every expected cost is at least the true conditional entropy. Conditioning first on $R$, each cyclic shift averages to $H(Y\mid R)/n$ by the chain rule. Indeed the further decreases due to $L$ are nonnegative terms $I(Y_i;L\mid t,R,Y_{<i})$, one for each selected site. Adding every intervening and later term telescopes to at most the entropy of $L$ conditioned on the earliest prefix, $t$ and $R$. Here $I$ denotes conditional mutual information. If a prediction is required only on a specified event, extend it arbitrarily off the possible histories on that event.
+
+\sub{One bit of advice}
+By Section 4, when $S_t=1$ the rows agree at $t$, so the prefix before $t-s$ determines the choice there given this agreement, for every $s\in D$. Advise $S_t$ and predict these positions on that event. Each contribution is $A_s$. The earliest site is $t-M$, where $S_{t-M}$ is already known from its strict prefix. Thus the agreement indicator suffices. Writing $\ent$ for binary entropy and $\bar x=d^{-1}\sum_{s\in D}x_s$, (8) gives
+\[
+             \sum_{s\in D}x_s\le \ent(2x_M)=:h_0\le1. \eqtag{9}
+\]
+
+\sub{What the entire split pattern costs}
+Take the vector $(S_0,\ldots,S_{n-1})$ as record. For any $s\in D$ one can encode it by its first $s$ bits and the indicators of agreement at lag $s$. Its limiting entropy rate is at most $\ent(2x_s)$ by concavity. With this record and no extra advice, predict a single shift $u\in D$ when $S_t=1$. Then $x_u+\alpha\le e+\ent(2x_s)$ by (8). In particular
+\[
+                       \max_{u\in D}x_u\le\ent(2x_s)\quad(s\in D).
+\]
+
+\secpage{16b}{A second prediction}
+Suppose the event $S_v=1$ predicts position $v-u$ with its strict prefix and record $R$. This holds for $u\in D$ with no record. Advise $F=\{S_t=S_{t-u}=0\}$. On $F$ at each split $j=t-u-s$, $s\in D$, bet $2/3$ on the choice predicted under $S_{t-s}=1$. The probability of $F$ and a split there is at least $B_u-B_s$, by subtracting the $00$ event at $t-u,t-u-s$. Errors on $F$ have probability at most $B_s$, by the $00$ event at $t,t-s$.
+\minor{The comparison with a fair code applies to the actual finite tree. It imposes no independence on the output bits or on the locations of splits.}
+
+\sub{Controlling the worst shift}
+The gain in the second prediction is $\kappa=\log_2(4/3)>207/500$ per bet less one per error. Substituting in (8) yields
+\[
+ \kappa(x_u-\bar x)\le \ent(B_u)/d+e+\delta+\bar x-\alpha
+                 \le \ent(B_u)/d+\delta+\bar x .
+\]
+Set $x=\max_{s\in D}x_s$ and $\hbarc(z)=\ent(\min\{z,1/2\})$ for $z\ge0$. For a maximizing $u$ use $\delta=0$ and (9). Then
+\[
+                  207dx\le707\hbarc(2x)+500\ent(x). \eqtag{10}
+\]
+If $x=0$ the following estimate is immediate. For $x>0$ the right side divided by $x$ is nonincreasing by concavity. For $d\ge90$ this forces $x<.002$, since $\ent(.004)<.0377$, $\ent(.002)<.0209$ and
+\[
+       707\cdot.0377+500\cdot.0209 <207\cdot90\cdot.002 .
+\]
+It follows in this range that $h_0<.0377$ and $\bar x\le h_0/d<.0005$.
+\sub{Why the average also matters}
+A split at a slope vertex groups rows by a common low residue. A group whose output bits at $t$ all agree predicts the earlier choices corresponding to every level internal to that group. Its total saving will depend on a sum of the $x_s$ over those levels. In (9) the entire sum is bounded by $h_0$, even if several vertices of the slope tree split at a common level.
+
+The next section uses this observation at a single vertex, even when one split level is present on both sides of that vertex. Section 19 uses it at the first vertex to control an auxiliary signed-digit record for many levels.
+
+\secpage{17}{A bound on the smaller child}
+Write $D=\{q_1<\cdots<q_d\}$, $x_i'=x_{q_i}$ and $P_{i-1}=\sum_{j<i}x_j'$. At a slope vertex splitting at $q=q_i$, suppose each child has at least $k\ge1$ internal levels. Call a group mixed at $t$ if its output bits are nonconstant.
+
+When $S_{t-q}=1$, at most one child is mixed. All internal differences in either child at $t$ are fixed by the strict prefix before $t-q$, because their levels exceed $q$. In a mixed child those differences fix every absolute bit. Two mixed children would therefore fix a cross difference that must change at the split.
+
+Advise $S_t$. When it is zero send a null marker if $S_{t-q}=0$, otherwise name one uniform child by a deterministic rule. The latter event has mass $b=1/2-x_i'$. When $S_t=1$ predict all of $D$ as before. On a side marker predict all internal levels of that child. The extra gain is at least $kb-\sum_{s\in U} B_s$ where $U$ is the union of the internal levels. Each absent split is charged only once since the side markers are disjoint. As $U$ uses only levels above $q$, the gain after subtracting $de$ is at least
+\[
+ \sum_{s\in D}(x_s+\alpha-e)+kb-\sum_{s\in U}B_s
+             \ge P_{i-1}+x_i'+kb .
+\]
+\sub{Why an overlapping level pays only once}
+For $s$ internal to both children, the advice names one side or the other, never both. On this event, the absence of a split at $t-s$ implies $S_t=S_{t-s}=0$. Therefore the total loss at $s$ is bounded by $B_s$, even if the chosen side depends on $Y$.
+
+For example, take the right tree in Section 15. The first split separates $\{1,10\}$ from $\{4,13\}$. Both children split at the same level $2$. Either side marker predicts the same site $t-2$ when that side is uniform, with at most one loss there. Summing two separate penalties $B_2$ would weaken the estimate.
+
+All the preceding levels $q_j<q_i$ are outside $U$ as well. Keeping their contributions gives $P_{i-1}$, a cumulative bound that applies at every vertex of the slope tree.
+
+\secpage{18}{The finite calculation below ninety levels}
+The marker cost beyond $S_t$ is at most $(1-p)\ent(B_q/(1-p))+b$, interpreted continuously at $p=1$. The first term is at most $\tfrac12\hbarc(2x_i')$ by increasing the total mass to $1/2$ and using $B_q\le x_i'$. This follows also by concavity of entropy with the added mass assigned to the non-null case. By (8) and Section 17,
+\[
+ P_{i-1}+x_i'+(k-1)(1/2-x_i')\le h_0+\tfrac12\hbarc(2x_i') . \eqtag{11}
+\]
+We give the full finite computation using integer upper bounds.
+
+\sub{Outward rounding}
+Set $N=256$, $H_a=\cl{N\hbarc(a/N)}$. For $a\le128$ this is the least $h$ with $2^h a^a(N-a)^{N-a}\ge N^N$, taking $0^0=1$. Use $H_a=N$ for $a>128$. For each $1\le w\le128$ consider $(w-1)/N\le x\le w/N$. Put $r=w-1$ and $b_0=H_{2w}$, so $Nh_0\le b_0$. If $r>0$, (10) and the decreasing ratio in Section 16b give
+\[
+             207dr\le707H_{2r}+500H_r.
+\]
+Test all $1\le d\le89$ permitted by this inequality, including all 89 when $r=0$.
+
+Use prices $a_i=\min(w-1,\fl{Nx_i'})$ so that $a_i\le Nx_i'\le a_i+1$. By the split record in Section 16, $r\le H_{2a_i+2}$. If $p_0$ is the sum of preceding prices, $a=a_i$ satisfies $p_0+a\le b_0$ by (9). When $k\ge1$, (11) gives
+\[
+         2(p_0+a)+(k-1)(N-2a-2)\le 2b_0+H_{2a+2}. \eqtag{12}
+\]
+
+\sub{Bounding leaves}
+Set $F(0,p_0)=1$. With $j$ remaining levels maximize
+\[
+ v+\min\{v,2^k\},\qquad v=F(j-1,p_0+a)
+\]
+over the prices $0\le a<w$ allowed above and $0\le k<j$ satisfying (12) when $k>0$. Use zero for an empty maximum. Both children have at most $v$ leaves by induction. One uses only $k$ internal levels, choosing the smaller number, and has at most $2^k$ leaves. A skipped level is covered by $k=0$. This applies even to multiple vertices at one level.
+
+The maximum of $F(d,0)$ over 3,330 allowed pairs $(w,d)$ is $180$, reached for $d=24,25,26,46$. Thus $J\ge181$ is impossible here under $\aaD X>\Dstar$.
+\checkref{The scripts threshold.py and envelope.py traverse the recurrence separately. See certificates/threshold.json.}
+
+\secpage{19}{Many levels force a chain}
+Assume $d\ge90$, so $x<.002$ and $\bar x<.0005$. At the first slope split of level $r$, one child $K$ has at least $\cl{(d-1)/2}\ge45$ internal levels. Take a row $a$ in the other child. Let $\sigma=\pm1$ represent $(A_a-A_b)/3^r$ modulo three for any $b\in K$. Here the slopes are in the normalized input coordinate.
+
+\sub{A record with few nonzero digits}
+Let $f$ be the probability of the event that $S_t=0$ and $K$ is uniform. That event predicts every internal level $s$ of $K$ and saves at least $f-B_s$ per level. Summing over these levels, (8), (9) and $e\le\alpha$ give
+\[
+                     f\le(\ent(f)+h_0)/45.
+\]
+Start with $\ent(f)\le1$ and $h_0<.0377$. This gives $f<.024$. Using first $\ent(.024)<.164$ and then $\ent(.005)<.046$ gives successively $f<.005$ and $f<.002$.
+
+Let $X_{b,t}$ be twice row $b$'s output bit minus one. Set $Z_t=S_t X_{a,t}$, taking $Z_t=0$ for negative $t$. Record
+\[
+                R_t=X_{a,t}-Z_t-\sigma Z_{t-r}.
+\]
+If $S_t=1$ and $S_{t-r}=0$ the record vanishes. When $S_t=0$, $S_{t-r}=1$ and $K$ is mixed, all bits in $K$ are fixed across the earlier choice. The bit of row $a$ at $t$ changes by $\sigma$ between choices $0,1$ at $t-r$, so $X_{a,t}=\sigma Z_{t-r}$. Consequently $\rho=\Prob(R_t\ne0)\le 2x_r+f<.006$. The four possible nonzero values are $\pm1,\pm2$. Hence $H(R)/n\le\ent(.006)+.012<.065=:\delta$ in the limit.
+
+\sub{An auxiliary prediction}
+Use the same letters for the sums of digit arrays weighted by $3^t$, $0\le t<n$. With $B=1+\sigma3^r$, $W=\sum_{t<n}3^t$, we have
+\[
+               BZ\equiv2(A_aY+b_a)-W-R\pmod{3^n}.
+\]
+Given $R$, the array $D_b=X_b-Z$ has balanced digits, since its digit is zero at a split and $\pm1$ otherwise. Its value is affine in $Y$ modulo $3^n$, with slope $2(A_b-A_a/B)$. If $u=\vl(A_b-A_a/B)$ is finite and positive, $S_v=1$ predicts $v-u$ given $R$ by the same balanced-digit test as in Section 4.
+
+\secpage{19b}{Excluding two continuing children}
+For an auxiliary $1\le u\le M$ as above, repeat the second prediction of Section 16b with probability $4/5$ on the predicted choice. The gain per bet is $\log_2(8/5)>2/3$ less two per error. Therefore
+\[
+  \log_2(8/5)(x_u-\bar x)\le 1/d+e+\delta+2(\bar x-\alpha).
+\]
+Using $e\le\alpha$ gives
+\[
+ x_u\le\bar x+\tfrac32(1/d+2\bar x+\delta)
+       \le .0005+\tfrac32(.012+.001+.065)=.1175 . \eqtag{13}
+\]
+
+Suppose a slope vertex at $q$ has two nonleaf children. Choose $b$ from one of them with $1\le u=\vl(A_b-A_a/B)\le q$. Such a row exists because rows from opposite children differ at level $q$ and all slopes are $1\bmod3$. In that child take a fixed pair with level $s>q$. Let $G$ be the event that its bits differ at $t$.
+
+\sub{Incompatible bounds for the same event}
+On $G$, all internal differences within that child at $t$ are already determined before $t-u$. Since the child is mixed, the absolute bits are fixed as well, and $S_t=0$. Thus $D_{b,t}$ is fixed. Among histories conditioned on $R$ there can be no split at $t-u$ on $G$, as that would change this balanced digit. The probability a split disappears under this conditioning is at most $p-H(Y\mid R)/n\le e+\delta$ by the entropy chain rule. By (13),
+\[
+ \Prob(G)\le B_u+e+\delta\le x_u+\delta\le .1175+.065=.1825 .
+\]
+Conversely at a split at $t-s$ at most one choice allows equality of the pair at $t$. With no advice, bet $3/5$ on that choice, or on an arbitrary child if neither works. The gain is $\log_2(6/5)>.26$ per bet less $\log_2(3/2)<.6$ per error. All errors lie in $G$. By (8),
+\[
+        \Prob(G)\ge (.26p-e)/.6\ge(.13-.0005)/.6=259/1200 .
+\]
+This contradiction forces a chain. The $J-1$ splits of this binary tree are nested and have distinct levels, so Theorem A gives $\aaD X\le\beta_{J-1}$. Families at or below $\Dstar$ already satisfy the bound. The countable union and Theorem B now give Theorem D. Lastly $\lambda_d-\sqrt2=O(2^{-d})$ implies
+$\lambda_d^{1-2d}\sim\sqrt2\,2^{-d}$. Expanding $\ln(\lambda_d^2/2)$ at $1$ with $d=J-1$ gives the equivalent in Section 2.
+\checkref{The integer inequalities for the entropy margins are checked in checks/threshold.py.}
+
+\secpage{20}{What to check in the proof package}
+\sub{Statements and definitions}
+Start with \file{lean/Contracts.lean}. This client restates the main results separately from their implementation. The input type is Mathlib's ring of $3$-adic integers. The trit at $i$ is computed from reduction modulo $3^{i+1}$ and natural division by $3^i$. Occupancy requires an actual point. The reference theorem for Hausdorff dimension uses \file{dimH}.
+
+\begin{center}
+\small\begin{tabular}{@{}p{.26\linewidth}p{.68\linewidth}@{}}
+\toprule
+\tabhead{Claim} & \tabhead{Where to look}\\
+\midrule
+Sharp triple & \file{maximum}, \file{root}, \file{affine}, \file{uniform}, \file{cylinders}, \file{attaining}\\
+Many slopes & \file{levels}, \file{many}, \file{oddFamily}\\
+Generalized visits & \file{threeVisits}, \file{estimate}, \file{limiting}\\
+Powers of two & \file{digits}, \file{triples}, \file{patterns}, \file{progression}, \file{ratios}\\
+Signs and offsets & \file{complement}, \file{signed}, \file{units}\\
+Fixed infinite systems & \file{infinite}, \file{infiniteAttained}\\
+Explicit constants & \file{calibrated}, \file{rounded}, \file{margin}\\
+Strict saving & \file{offRatio}, \file{strictDim}, \file{strictFinite}, \file{strictStarts}, \file{knownShifts}\\
+Isolation & \file{signedException}, \file{pricedTree}, \file{powerAffine}, \file{powerScales}, \file{allShifts}\\
+Four slopes & \file{fourth}, \file{fourBound}, \file{exactFourth}, \file{shortExample}\\
+Repeated levels & \file{coupling}, \file{thirdDistance}, \file{repeatedLevel}\\
+Five and six & \file{bounds56}, \file{exactFifth}, \file{exactSixth}\\
+Longer patterns & \file{multiShifts}, \file{multiPowers}, \file{multiDyadic}\\
+Time residues & \file{residueProduct}, \file{singleClass}, \file{explicitConstant}, \file{separatedPowers}, \file{refined}, \file{sixResidues}\\
+Doubling & \file{orbitScales}, \file{multipliers}, \file{dyadic}\\
+Shifts 2 and 8 & \file{sextic}, \file{component}, \file{recurrence}, \file{orbitSpacing}, \file{orbitExact}, \file{orbitSpecial}, \file{multiple}, \file{special}\\
+\bottomrule
+\end{tabular}
+\end{center}
+All proof modules are rebuilt in a temporary directory. The audit checks their declaration inventory, follows dependencies, inspects transitive axioms and replays the kernel inputs at trust level zero. Separate tests print axioms, check selected proof paths and reject a changed type for each client theorem. A rejection shows a mismatch with the supplied term. It does not establish the mathematical falsity of every variant.
+
+\secpage{20b}{Four checks outside the proof assistant}
+\sub{Finite controls and a trap}
+The modular test enumerates all $\binom{26}{2}81^2=2{,}132{,}325$ triples $(y,Ay+b,By+c)$ with distinct slopes $1,A,B\equiv1\bmod3$ modulo $81$, up to interchanging the last two rows. It checks every distinct pair of a level set and a survivor mask. The $1,3$ level case reaches seven occupied words at depth four.
+
+Truncation matters. For $y=27$ and slopes $1,4,7$ the low four trits pass on every row. Yet the infinite homogeneous intersection is $\{0\}$. A finite check at common level $k$ leaves the final $k$ positions untested by the delayed condition. Our modular control allows this tail.
+
+\sub{What changes at a fork}
+The script \file{checks/saving.py} tests the local products in rational arithmetic. It enumerates both signed digits and the Boolean conditions of the formal proof. Four signed free fork cases admit a mark on each branch. This possibility already occurs for
+\[
+        f=31x,\quad g=270-2x,\quad h=243-23x .
+\]
+The inputs $0,9$ yield $(0,270,243)$ and $(279,252,36)$, respectively. All six outputs are clean. Here $k=1$, $\sigma=1$, $R_0=-243$ and $m=2$. Both paths have empty defect record. At their split $p=2$ the respective pairs $(P_p,Q_p)$ are $(1,1)$ and $(-1,-1)$. Thus both children really are marked.
+
+\sub{What a full period tests}
+The carry calculation in \file{checks/component.py} constructs the graph in Section 14d directly from integer multiplication. It compares counts at all six surviving states through depth 96. It also enumerates full residue periods with five multipliers, including two divisible by $3$. These counts test the prefixes of potential starts. A power that passes at finite depth may fail later.
+
+\sub{What the finite recurrence tests}
+Two Python implementations using different search strategies compare all 3,330 level and interval choices of Section 18. Both use integer upper bounds for the entropy terms. The maximum is an upper bound on leaves compatible with the inequalities. The computation makes no claim that so many leaves can occur.
+
+\punch{Theorem D has exact checks for the finite calculations. Its entropy proof, the reduction to those calculations and bibliographic comparisons lie outside the Lean verification.}
+\checkref{The verification guide records commands, dependency provenance, the audit boundary and the archived outputs.}
+
+\secpage{21}{References and attribution}
+\bib{1}{Jeffrey C.~Lagarias. \emph{Ternary expansions of powers of 2.}
+\link{https://arxiv.org/abs/math/0512006}{arXiv:math/0512006}. Background on the orbit problem and exceptional sets.}
+
+\bib{2}{William Abram and Jeffrey C.~Lagarias. \emph{Intersections of multiplicative translates of 3-adic Cantor sets.}
+\link{https://arxiv.org/abs/1308.3133}{arXiv:1308.3133}. Two-form estimates, the cubic in Theorem 1.7 and the dimension of the component $1,4,256$ in Theorem 5.2.}
+
+\bib{3}{William C.~Abram, Artem Bolshakov and Jeffrey C.~Lagarias. \emph{Intersections of multiplicative translates of 3-adic Cantor sets II. Two infinite families.}
+\link{https://arxiv.org/abs/1508.05967}{arXiv:1508.05967}.}
+
+\bib{4}{Timofei Iuzhakov. \emph{Zero dimension for the real exceptional set and vanishing 3-adic nesting constants.} Working revision of 5 December 2026.
+\link{https://github.com/ppadfoot/lagarias-zero-dimension/blob/b22af3eed71148ba086b942fd75db447d60cce7a/paper/generalized_exceptional.tex}{Generalized exceptional dimension, Section 15} and
+\link{https://github.com/ppadfoot/lagarias-zero-dimension/tree/b22af3eed71148ba086b942fd75db447d60cce7a}{manuscript repository at the same revision}.}
+
+\bib{5}{Yufei Zhao. \emph{The number of independent sets in a regular graph.}
+\link{https://arxiv.org/abs/0909.3354}{arXiv:0909.3354}. Bipartite double-cover comparison.}
+
+\bib{6}{Christopher J.~Bishop. \emph{Introduction to Transcendental Dynamics.}
+\link{https://www.math.stonybrook.edu/~bishop/classes/math627.S13/itd.pdf\#page=339}{Proposition A.3.1}. Countable-cover characterization of packing dimension.}
+
+\sub{Research and verification disclosure}
+Jorge Camarero Vera directed and supervised the research. OpenAI Codex developed the mathematical arguments and software in this project. Codex using GPT-6 prepared this paper, extended the Lean development, performed the numerical checks and ran the local verification. Earlier project work underlies the distance-counting argument, the strict saving and the large-family proof. No personal proof check by the supervisor or independent external review of this paper is claimed.
+
+\sub{Remaining questions}
+Can one obtain the exact finite maximum throughout the remaining range $7\le J<181$? What is the supremum for triples of distinct powers of four? The strict bound here still leaves a gap between the known examples and a possible sharp value for that restricted family.
+\linebreakproof
+\minor{Paper and data licensed under CC BY 4.0. Code licensed under MIT.}
+\secpage{S1}{How close can two starts be?}
+The exponents $0,2,8$ give the clean powers $1,4,256$. Which translates of this particular triple could occur further out? For any $x\in\Zt\setminus\{0\}$, call $e\ge0$ a \emph{start} when
+\[
+           2^ex,\quad 2^{e+2}x,\quad 2^{e+8}x\in\Cset.
+\]
+Only the starting exponent has to belong to the interval being counted.
+
+\claim{Theorem M (separation)}
+For the same nonzero $x$, any two distinct starts $e<f$ satisfy
+\[
+           \boxed{\quad f-e\ \ge\ D=158{,}750{,}992{,}638.\quad}
+\]
+Hence at most one start lies in any $D$ consecutive nonnegative exponents. The count one is attained for $x=1$ at the origin. Theorem N on page 48 raises the separation by 486.
+
+Partitioning an interval of length $N\ge1$ into pieces of length at most $D$ and combining with Theorem I gives
+\[
+ H_x(B,N;2,8)\le \min\left\{
+       \cl{N/D},\,\cl{N/2}^{0.228391397608}\right\}.
+\]
+
+\sub{Comparison with short windows}
+Ullberg [7, Theorem 6] constrains the number and gaps of clean powers in 50,001 consecutive exponents. Our earlier local result [8] gives at most four clean powers in 9,565,940 consecutive exponents. Two distinct translates of $\{0,2,8\}$ overlap in at most one place, since the positive differences $2,6,8$ are distinct. Together they use at least five exponents. Thus [8] alone implies at most one start in $9{,}565{,}932$ consecutive exponents.
+
+These local statements differ from checking a long initial interval from zero. For instance, [7, Theorem 1] checks ordinary powers through $3^{47}+2\cdot3^{37}$. Here the starting window can lie entirely beyond that range, and the initial multiplier can be any nonzero element of $\Zt$.
+
+The six candidates in Section 14e illustrate the recurrence. That example by itself gives a weaker local bound than [8]. Theorem M uses the \emph{positions} of the surviving prefixes. Its proof is independent of both earlier computations.
+\punch{The conclusion concerns a repeated pattern. Isolated clean powers could occur arbitrarily far apart. Finiteness in Erd\H os \#406 remains open.}
+
+\secpage{S2}{Exhausting the possible prefixes}
+Put $Y=\{y:y,4y,256y\in\Cset\}$ as in Section 14d. A word of length $n$ will mean a low-order prefix, beginning at the units digit. We count a word only if it extends to a point in $Y$. The relevant unit prefixes are
+\[
+ \mathcal U=\{[y]_{39}:y\in Y,\ [y]_6=1\}.
+\]
+A unit in $Y$ begins with a one followed by five zeros. Every pair of successive ones in $Y$ is separated by at least six positions, and this condition suffices. In particular, appending zeros always gives a continuation of an allowed word.
+
+\sub{Counting the available places}
+The remaining 33 digits form an arbitrary length-33 word for $Y$. The recurrence in Section 14d gives $F(33)=6{,}558$. Equivalently, if $k$ positions among these 33 carry ones, remove five unused positions from each of the $k-1$ gaps. This gives
+\[
+  1+\sum_{k=1}^6 \binom{33-5(k-1)}{k}
+   =1+33+378+1771+3060+1287+28=6{,}558.
+\]
+Lean needs only the upper bound on the size of $\mathcal U$.
+
+\sub{Indexing those places by time}
+Set $P=3^{38}$ and work in half-exponents $a$, so $4^a=2^{2a}$. For $0\le a<b<P$ we have $\vl(4^b-4^a)=1+\vl(b-a)<39$. The map $a\mapsto[4^a]_{39}$ is therefore injective in $[0,P)$.
+
+The period of the unit powers of four here is $P$. Indeed the same valuation formula gives $4^P\equiv1\bmod3^{39}$. It suffices to work with this period once, regardless of the length of the exponent interval.
+
+The certificate gives 6,558 different indices $a$ in this range. For each, let $u=4^a\bmod 3^{39}$. The verifier checks $u\equiv1\bmod729$ and reduces $u$ to zero by the legal rules
+\[
+ u\longmapsto u/3\quad(3\mid u),\qquad
+ u\longmapsto(u-1)/729\quad(u\equiv1\bmod729).
+\]
+The decomposition $Y=3Y\sqcup(1+729Y)$ proves that $u\in Y$. Thus the verified list injects into $\mathcal U$ and already reaches its upper bound. Every unit prefix occurs on the list.
+\checkref{Lean uses test\_sound for membership, total\_eq for the recurrence and exhaust for completeness. None assumes the correctness of the generator.}
+
+\secpage{S3}{From a list to every doubling orbit}
+Let $A$ be the certified list in increasing order. With $g=79{,}375{,}496{,}319$, its verified properties include
+\[
+ a+g\le P\quad(a\in A),\qquad
+ a+g\le b\quad(a,b\in A,\ a<b).
+\]
+For example, at the last listed $a$, add $P$ to the first entry $0$ to measure the gap across the boundary. The first inequality guarantees this gap is at least $g$.
+
+\sub{Proof of Theorem M}
+Suppose $e<f$ are starts. After removing the initial $r=\vl(x)$ zeros, both products $2^ex$ and $2^fx$ are units in $Y$. Their first trit is 1. Thus $f-e=2d$ for some positive integer $d$. Write $y=2^ex/3^r$ and $z=2^fx/3^r$. Then $z=4^d y$.
+
+Section S2 supplies $a,b\in A$ with
+\[
+ y\equiv 4^a,\qquad z\equiv 4^b\pmod{3^{39}} .
+\]
+If $d<g$, then $a+d<a+g\le P$. Also $4^{a+d}\equiv4^b\pmod{3^{39}}$. Injectivity on $[0,P)$ forces $b=a+d$, contradicting the gap property. This gives $f-e\ge2g=D$ as claimed. \hfill$\square$
+
+\sub{The boundary of the finite test}
+The following two exponents differ by exactly $D$. Each 39-trit prefix extends to a point in $Y$ by appending zeros. Positions are numbered from zero. To repeat the test one needs only $2^e\bmod3^{42}$ computed by repeated squaring.
+\begin{center}
+\begin{tabular}{@{}rll@{}}
+\toprule
+\tabhead{Exponent $e$} & \tabhead{Positions of ones below 39} & \tabhead{First 2 in $2^e$}\\
+\midrule
+1,283,427,260,835,715,314 & $0,18,27$ & 41\\
+1,283,427,419,586,707,952 & $0,13,19,32$ & 40\\
+\bottomrule
+\end{tabular}
+\end{center}
+\punch{The minimum gap is exact for the finite set of candidate residues. Each prefix has its own continuation. The two powers in the table both fail at higher digits. Section S5 rules out this exact separation for two actual starts.}
+\checkref{Lean checks the difference and both occupied prefixes in boundary. The listed support and first forbidden positions are checked separately by modular arithmetic in independent.py.}
+
+\secpage{S4}{Checking the separation argument}
+\sub{How the two enumerations differ}
+The generator begins with half-exponent zero modulo $3^5$. On moving from $n$ trits to $n+1$ it tries the three lifts $a+j3^{n-1}$ for $j=0,1,2$. A new 1 is allowed only after five zeros. The second calculation starts with every allowed support, builds its integer value and finds the corresponding even time residue by matching one trit at a time. The two sorted lists coincide.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrr@{}}
+\toprule
+\tabhead{Trits} & \tabhead{Unit prefixes} & \tabhead{Minimum circular gap in exponents}\\
+\midrule
+11 & 6 & 7,290\\
+26 & 251 & 79,178,148\\
+31 & 882 & 1,244,455,488\\
+36 & 3,088 & 47,041,897,608\\
+39 & 6,558 & 158,750,992,638\\
+\bottomrule
+\end{tabular}
+\end{center}
+\minor{The intermediate rows describe the finite computation. Only the last row is needed for Theorem M. The gap in half-exponents is half the displayed gap.}
+
+\sub{Lean verification}
+In \file{lean}, start with \file{SpacingResult.lean}. The statement \file{separation} quantifies over every nonzero 3-adic initial point. The statement \file{ordinary} uses \file{Nat.digits 3} and an arbitrary starting exponent. The proof reads 128 blocks of integers in \file{SpacingTable.lean}. The kernel checks modular powers, membership and ordering. The joining lemma propagates the gap across all block boundaries. The proof needs no numerical search axiom.
+
+For the geometric result, \file{Maximum.lean} gives a single theorem with the root equation, upper bound over all finite slope sets of size $2$ through $6$, and an explicit attaining family with the required cardinality. Both results are independent of Theorem D.
+
+\bib{7}{Per Ullberg. \emph{Verified intervals and restrictions on exceptional exponents for powers of two in base three.} \link{https://aixiv.online/pdf/2612.01791v4\#page=1}{Version 4}, 17 December 2026.}
+\bib{8}{Jorge Camarero Vera (direction and supervision). \emph{Sharp local bounds on exceptional exponents in Erd\H os Problem 406.} \link{https://github.com/Shagai/erdos406-results/blob/11b1a313c94be7750427e9e24c2f6f6295fa3dfc7535035614a647d13aaca53a/results/002-local-bounds/lean/kernel/VerifiedWide.lean\#L107-L117}{Submission II, explicit ordinary corollary}.}
+\checkref{The research and AI disclosure on page 43 applies to this supplement. No independent external review is claimed.}
+
+\secpage{S5}{Why equality cannot occur}
+The two words on page 46 extend separately. A repetition on one orbit requires a \emph{common} extension. We can test that stronger condition with a small tree. Keep $D=158{,}750{,}992{,}638$ and put $Q=2\cdot3^{41}$.
+
+\claim{Theorem N (a forbidden class of differences)}
+Fix $0\ne x\in\Zt$. Suppose $e$ is a start of the pattern $0,2,8$. If $d\ge0$ and $d\equiv D\pmod Q$, then $e+d$ is not a start. In particular any two distinct starts $e<f$ satisfy
+\[
+              \boxed{f-e\ \ge\ D+486=158{,}750{,}993{,}124.}
+\]
+
+\sub{A common word for six products}
+Suppose both starts exist. As in Section S3, remove the leading zeros to obtain a unit $y\in Y$ with $z=2^d y\in Y$. Repeated squaring gives
+\[
+  2^Q\equiv1,\qquad
+  2^D\equiv b=15{,}911{,}259{,}063{,}453{,}425{,}035\pmod{3^{42}}.
+\]
+Thus $z\equiv by\pmod{3^{42}}$. Define $M=\{1,4,256,b,4b,256b\}$. All six products $my$ with $m\in M$ must avoid the trit 2 through position 41.
+
+The first six trits of $y$ give $u_6=1$. At length $i$ write $u_i=[y]_i$. For each surviving $u_i$, try both $u'=u_i$ and $u'=u_i+3^i$. Keep the choice precisely when
+\[
+     \left\lfloor \frac{[mu']_{i+1}}{3^i}\right\rfloor\le1
+          \qquad\text{for every }m\in M .
+\]
+This is exhaustive. The trit of $y$ itself is 0 or 1, and a higher trit cannot affect an earlier product digit. Every genuine pair would therefore leave a node at every length up to 42.
+
+\punch{The search reaches length 41 and fails at 42. It tests one shared input directly. The list of 6,558 candidate times plays no role in this exclusion.}
+\checkref{The file Boundary.lean proves the power congruences, survival of any genuine pair, and the result of the complete finite test by kernel reduction.}
+
+\secpage{S6}{The last possible trit}
+The table gives the final steps of the search. The counts concern common low words for the six products. The search begins with the forced prefix $u_6=1$.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\tabhead{Length} & 37 & 38 & 39 & 40 & 41 & 42\\
+\midrule
+Surviving words & 3 & 1 & 2 & 1 & 1 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The last word is $u_{41}=12{,}157{,}673{,}085{,}041{,}834{,}278$. For transparency, the next table allows even the forbidden choice of a 2 in the input. Each entry is the digit at position 41 for $u'=u_{41}+j3^{41}$. Each row fails.
+
+\begin{center}
+\begin{tabular}{@{}crrrrrr@{}}
+\toprule
+\tabhead{$j$} & $u'$ & $4u'$ & $256u'$ & $bu'$ & $4bu'$ & $256bu'$\\
+\midrule
+0 & 0 & 1 & 1 & 1 & 1 & \textcolor{rust}{\textbf{2}}\\
+1 & 1 & \textcolor{rust}{\textbf{2}} & \textcolor{rust}{\textbf{2}} & \textcolor{rust}{\textbf{2}} & \textcolor{rust}{\textbf{2}} & 0\\
+2 & \textcolor{rust}{\textbf{2}} & 0 & 0 & 0 & 0 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+This proves the excluded class in Theorem N. By Theorem M any positive difference is at least $D$. Equality has just been ruled out. Section 14e gives divisibility by 486, and $486\mid D$. This proves the stated improvement. \hfill$\square$
+
+\sub{Which count is being certified?}
+A direct three-product search allows 8,724 unit words through 39 trits if it tests only the displayed digits. Looking three trits further and truncating back to 39 leaves 6,558. Each of these extends by zeros. The shared test above imposes a further relation between two such words.
+
+For the interval estimate on page 44 one may now replace $D$ by $D+486$. Partition the potential starts into consecutive blocks of this length. At most one lies in each block. The example at zero still attains the count one. We make no claim of optimal spacing for actual starts.
+\checkref{\mbox{Strict.lean} combines both proofs for ordinary digits. \mbox{CombinedBound.lean} checks the minimum on page 44. The tables are separate checks in \mbox{product\_check.py}. Lean verifies that a branch reaches length 41 and no branch reaches length 42. Only the second fact is needed for exclusion.}
+
+\end{document}

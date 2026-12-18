@@ -1,0 +1,726 @@
+{
+  "matches": 117,
+  "core": {
+    "matches": 76,
+    "mutations": [
+      {
+        "theorem": "digits",
+        "original": "[0,1]",
+        "replacement": "[0,2]",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "root",
+        "original": "1512876396864",
+        "replacement": "1512876396866",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "maximum",
+        "original": "DistanceRate 2 1 t",
+        "replacement": "DistanceRate 3 1 t",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "affine",
+        "original": "a ≠ b",
+        "replacement": "a = b",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "uniform",
+        "original": "≤ exponent t",
+        "replacement": "< exponent t",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "cylinders",
+        "original": "2^M",
+        "replacement": "2^(M-1)",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "attaining",
+        "original": "3^(3*q)",
+        "replacement": "3^(2*q)",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "oddFamily",
+        "original": "0 < q",
+        "replacement": "0 ≤ q",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "levels",
+        "original": "d ≤ (Levels",
+        "replacement": "d ≥ (Levels",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "many",
+        "original": "2^(d-1) < S.card",
+        "replacement": "2^(d-1) ≤ S.card",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "threeVisits",
+        "original": "3 ≤ S.card",
+        "replacement": "2 ≤ S.card",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "estimate",
+        "original": "4*J",
+        "replacement": "5*J",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "limiting",
+        "original": "dimH exceptional = exponent (Real.sqrt 2)",
+        "replacement": "dimH exceptional = exponent (Real.sqrt 3)",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "triples",
+        "original": "N ≤ 2*3^n",
+        "replacement": "N ≤ 3*3^n",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "patterns",
+        "original": "N ≤ 3^n",
+        "replacement": "N ≤ 4^n",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "progression",
+        "original": "0 < k",
+        "replacement": "0 ≤ k",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "ratios",
+        "original": "0 < k",
+        "replacement": "0 ≤ k",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "complement",
+        "original": "2*z+1",
+        "replacement": "2*z+2",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "signed",
+        "original": "f.slope ≠ -g.slope",
+        "replacement": "f.slope = -g.slope",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "units",
+        "original": "(exponent s)",
+        "replacement": "(exponent t)",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "infinite",
+        "original": "(Form.slope '' S).Infinite",
+        "replacement": "S.Infinite",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "infiniteAttained",
+        "original": "dimH (intersection infiniteExample) =",
+        "replacement": "dimH (intersection infiniteExample) <",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "calibrated",
+        "original": "376850633899",
+        "replacement": "376850633898",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "rounded",
+        "original": "376850633899",
+        "replacement": "376850633898",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "margin",
+        "original": "37618/100000",
+        "replacement": "37617/100000",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "offRatio",
+        "original": "l ≠ 3*k",
+        "replacement": "l = 3*k",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "strictDim",
+        "original": "37618/100000",
+        "replacement": "37617/100000",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "strictFinite",
+        "original": "1/1350",
+        "replacement": "1/1349",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "strictStarts",
+        "original": "depth a b ≠ 3",
+        "replacement": "depth a b = 3",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "knownShifts",
+        "original": "e+8",
+        "replacement": "e+10",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "signedException",
+        "original": "37618/100000",
+        "replacement": "37617/100000",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "powerAffine",
+        "original": "h.slope = 4^c",
+        "replacement": "h.slope = 4^b",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "pricedTree",
+        "original": "4003/4000",
+        "replacement": "4004/4000",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "powerScales",
+        "original": "N ≤ 2*3^n",
+        "replacement": "N ≤ 3*3^n",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "allShifts",
+        "original": "37618:ℝ",
+        "replacement": "37617:ℝ",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "extraGap",
+        "original": "Block X (2*k)",
+        "replacement": "Block X (4*k)",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "fourForms",
+        "original": "4 ≤ S.card",
+        "replacement": "3 ≤ S.card",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "fourth",
+        "original": "4 ≤ S.card",
+        "replacement": "3 ≤ S.card",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "orbitScales",
+        "original": "N ≤ 2*3^n",
+        "replacement": "N ≤ 3*3^n",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "multipliers",
+        "original": "x ≠ 0",
+        "replacement": "x = 0",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "dyadic",
+        "original": "f < g",
+        "replacement": "f ≤ g",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "sextic",
+        "original": "t^6",
+        "replacement": "t^7",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "component",
+        "original": "Clean (256*x)",
+        "replacement": "Clean (64*x)",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "recurrence",
+        "original": "n-5",
+        "replacement": "n-4",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "orbitSpacing",
+        "original": "486",
+        "replacement": "488",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "orbitExact",
+        "original": "n-5",
+        "replacement": "n-6",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "orbitSpecial",
+        "original": "x ≠ 0",
+        "replacement": "x = 0",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "multiple",
+        "original": "486",
+        "replacement": "972",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "special",
+        "original": "228391397608",
+        "replacement": "228391397607",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "coupling",
+        "original": "l = s+r",
+        "replacement": "l = s+r+1",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "cubic",
+        "original": "t^3",
+        "replacement": "t^4",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "fourBound",
+        "original": "4 ≤ S.card",
+        "replacement": "3 ≤ S.card",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "exactFourth",
+        "original": "4 ≤ S.card",
+        "replacement": "3 ≤ S.card",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "shortExample",
+        "original": "13*x",
+        "replacement": "16*x",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "fourScales",
+        "original": "N ≤ 2*3^n",
+        "replacement": "N ≤ 4*3^n",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "fourShifts",
+        "original": "x ≠ 0",
+        "replacement": "x = 0",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "fourPowers",
+        "original": "347934471317",
+        "replacement": "347934471316",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "fourDyadic",
+        "original": "g < h",
+        "replacement": "g ≤ h",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "thirdDistance",
+        "original": "k ≠ r+r",
+        "replacement": "k ≠ r+r+1",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "repeatedLevel",
+        "original": "357/250",
+        "replacement": "356/250",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "bounds56",
+        "original": "j ≤ 5",
+        "replacement": "j ≤ 6",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "exactFifth",
+        "original": "5 ≤ S.card",
+        "replacement": "4 ≤ S.card",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "exactSixth",
+        "original": "324564760871",
+        "replacement": "324564760870",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "multiScales",
+        "original": "2*3^n",
+        "replacement": "4*3^n",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "multiShifts",
+        "original": "x ≠ 0",
+        "replacement": "x = 0",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "multiPowers",
+        "original": "2^(e+s)",
+        "replacement": "3^(e+s)",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "multiDyadic",
+        "original": "j+1 ≤ S.card",
+        "replacement": "j ≤ S.card",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "explicitConstant",
+        "original": "j ≤ 5",
+        "replacement": "j ≤ 6",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "separatedScales",
+        "original": "N ≤ 2*3^n",
+        "replacement": "N ≤ 3*3^n",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "separatedInterval",
+        "original": "0 ∈ S",
+        "replacement": "0 ∉ S",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "separatedPowers",
+        "original": "2^(e+s)",
+        "replacement": "3^(e+s)",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "timeRectangle",
+        "original": "e ≡ f",
+        "replacement": "e ≡ s",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "residueProduct",
+        "original": "≤ 2^m",
+        "replacement": "≤ 1^m",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "singleClass",
+        "original": "≤ 1",
+        "replacement": "≤ 0",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "refined",
+        "original": "N ≤ 2*3^(m+n)",
+        "replacement": "N ≤ 2*3^(m+n+1)",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "sixResidues",
+        "original": "121400",
+        "replacement": "121399",
+        "altered": "type mismatch"
+      }
+    ]
+  },
+  "further": {
+    "matches": 14,
+    "mutations": [
+      {
+        "theorem": "Maximum.sharp",
+        "original": "2*J-3",
+        "replacement": "2*J-2",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "Readback.integers",
+        "original": "37618:ℝ",
+        "replacement": "37617:ℝ",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "Readback.six",
+        "original": "118098",
+        "replacement": "118099",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "Readback.sixPowers",
+        "original": ".card ≤ 6",
+        "replacement": ".card ≤ 5",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "Readback.example28",
+        "original": "28*x",
+        "replacement": "27*x",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "Readback.sixDimension",
+        "original": "6 ≤ S.card",
+        "replacement": "7 ≤ S.card",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "Readback.ordinaryProduct",
+        "original": "≤ 2^m",
+        "replacement": "≤ 2^(m+1)",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "Readback.largeInterval",
+        "original": "121400",
+        "replacement": "121399",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "VIIInterval.separation",
+        "original": "158750992638",
+        "replacement": "158750992639",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "VIIInterval.interval",
+        "original": "e+8",
+        "replacement": "e+6",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "VIIInterval.natural",
+        "original": "m*2^(e+2)",
+        "replacement": "m*2^(e+4)",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "VIIInterval.ordinary",
+        "original": "B+158750992638",
+        "replacement": "B+158750992639",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "VIIInterval.achieved",
+        "original": ".card = 1",
+        "replacement": ".card = 0",
+        "altered": "type mismatch"
+      },
+      {
+        "theorem": "VIIInterval.boundary",
+        "original": "158750992638:ℕ",
+        "replacement": "158750992639:ℕ",
+        "altered": "type mismatch"
+      }
+    ],
+    "kernel_tests": [
+      "check 38 79375496319 (3^38) 0 [641713630417857657,641713709793353976] = true",
+      "check 38 79375496320 (3^38) 0 [641713630417857657,641713709793353976] = false",
+      "check 38 79375496319 (3^38) 0 [1] = false",
+      "check 38 79375496319 (3^38) 0 [0,0] = false",
+      "total 33 33 ≠ 6557"
+    ]
+  },
+  "combined": [
+    {
+      "name": "adic",
+      "changed": "B+N",
+      "replacement": "B+N+1",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "adic",
+      "changed": "e+8",
+      "replacement": "e+9",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "adic",
+      "changed": "N+158750992637",
+      "replacement": "N+158750992636",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "adic",
+      "changed": "/158750992638",
+      "replacement": "/158750992639",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "adic",
+      "changed": "(N+1)/2",
+      "replacement": "N/2",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "adic",
+      "changed": "228391397608",
+      "replacement": "228391397607",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "adic",
+      "changed": "min (",
+      "replacement": "max (",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "adic",
+      "changed": "0 < N",
+      "replacement": "0 ≤ N",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "digits",
+      "changed": "B+N",
+      "replacement": "B+N+1",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "digits",
+      "changed": "e+8",
+      "replacement": "e+9",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "digits",
+      "changed": "N+158750992637",
+      "replacement": "N+158750992636",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "digits",
+      "changed": "/158750992638",
+      "replacement": "/158750992639",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "digits",
+      "changed": "(N+1)/2",
+      "replacement": "N/2",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "digits",
+      "changed": "228391397608",
+      "replacement": "228391397607",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "digits",
+      "changed": "min (",
+      "replacement": "max (",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "digits",
+      "changed": "0 < N",
+      "replacement": "0 ≤ N",
+      "rejected": "type mismatch"
+    }
+  ],
+  "strict": [
+    {
+      "name": "Boundary.cannot",
+      "changed": "158750992638",
+      "replacement": "158750992639",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "Boundary.cannot",
+      "changed": "2*3^41",
+      "replacement": "2*3^40",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "Boundary.cannot",
+      "changed": "e+d+8",
+      "replacement": "e+d+9",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "Boundary.cannot",
+      "changed": "x ≠ 0",
+      "replacement": "x = 0",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "Strict.gap",
+      "changed": "158750993124",
+      "replacement": "158750993125",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "Strict.gap",
+      "changed": "e < f",
+      "replacement": "e ≤ f",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "Strict.interval",
+      "changed": "B+158750993124",
+      "replacement": "B+158750993125",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "Strict.interval",
+      "changed": "e+2",
+      "replacement": "e+3",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "Strict.digits",
+      "changed": "B+158750993124",
+      "replacement": "B+158750993125",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "Strict.digits",
+      "changed": "e+8",
+      "replacement": "e+7",
+      "rejected": "type mismatch"
+    },
+    {
+      "name": "Strict.digits",
+      "changed": "≤ 1",
+      "replacement": "≤ 0",
+      "rejected": "type mismatch"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "depth": 39,
+  "ternary_modulus": 4052555153018976267,
+  "time_period": 2701703435345984178,
+  "words": 6558,
+  "additional_ones": {
+    "0": 1,
+    "1": 33,
+    "2": 378,
+    "3": 1771,
+    "4": 3060,
+    "5": 1287,
+    "6": 28
+  },
+  "listed_even_times_equal": true,
+  "lean_blocks": 128,
+  "minimum_gap": 158750992638,
+  "number_of_minimizing_gaps": 2,
+  "minimizing_pair": [
+    {
+      "exponent": 1283427260835715314,
+      "residue": 7625984905477,
+      "support": [
+        0,
+        18,
+        27
+      ]
+    },
+    {
+      "exponent": 1283427419586707952,
+      "residue": 1853021352707632,
+      "support": [
+        0,
+        13,
+        19,
+        32
+      ]
+    }
+  ],
+  "first_twos": [
+    41,
+    40
+  ],
+  "end_to_beginning": 184887687511674,
+  "times_sha256": "548bcae90aff294d1b640fdfd470fc9477465596db78771e38b6434e293f8ed0",
+  "scope": "Finite extendible prefixes. Each word has its own continuation."
+}

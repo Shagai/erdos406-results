@@ -1,0 +1,76 @@
+{
+  "pressure": {
+    "upper": 819,
+    "lower": 117,
+    "product_tests": 165,
+    "one_three": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      11,
+      16,
+      25,
+      37,
+      57,
+      85,
+      130,
+      195
+    ]
+  },
+  "affine": {
+    "depth": 4,
+    "normalized_tests": 2132325,
+    "homogeneous_equal_depth": 91,
+    "distinct_pairs": 5584,
+    "prefix_tests": 69320,
+    "histogram": [
+      1223239,
+      588624,
+      240996,
+      61296,
+      15024,
+      2448,
+      564,
+      96,
+      38,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "maxima": {
+      "1": 4,
+      "1,2": 6,
+      "1,3": 7,
+      "2": 4,
+      "2,3": 8,
+      "3": 8
+    },
+    "sorted_survivor_digest": "77f882bf2a939e803b5503aa03831ae3404ce535e454a822ebc0fd758ceb9615"
+  },
+  "powers": {
+    "full_periods": 9,
+    "hits_below_4096": [
+      0,
+      2,
+      8
+    ],
+    "period_counts": [
+      1,
+      3,
+      9,
+      27,
+      81,
+      243,
+      729,
+      2187,
+      6561
+    ]
+  }
+}
