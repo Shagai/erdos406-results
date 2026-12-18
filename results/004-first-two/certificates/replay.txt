@@ -1,0 +1,25 @@
+Lean (version 4.12.0, arm64-apple-darwin23.6.0, commit dc2533473114, Release)
+Checking FirstTwo.Trit
+Checking FirstTwo.Shift
+Checking FirstTwo.Rows
+Checking FirstTwo.Table
+Checking FirstTwo.Three
+Checking FirstTwo.Windows
+Checking FirstTwo.ShortTable
+Checking FirstTwo.First
+Checking FirstTwo.Period
+Checking FirstTwo.Sharp
+Checking FirstTwo.Weight
+Checking FirstTwo.Lift
+Checking FirstTwo.Ordinary
+Checking FirstTwo
+Checking Contracts
+Checking Audit
+CLOSURE 3380 kernel inputs 3378 axioms [Classical.choice, Quot.sound, propext] primitives [Quot, Quot.lift, Quot.mk]
+VERIFIED 3380 constants at trust 0, matching exact types, levels, kinds and bodies
+PASS 217 safe declarations in 15 modules
+PASS 42 independent statement probes and printed axiom reports
+PASS rejected all 5 altered statements by type mismatch
+Export 276548 lines, SHA-256 6f024722bc41c43e264abcced508c47964f65f59fd6a71382219e332a2111925
+PASS Lean 4.36.0 kernel on 42 exported statement proofs and a failure control
+PASS 7798 small cases, 160 boundary cases, both 52-row tables, shift and prefix controls

@@ -1,12 +1,13 @@
 # Erdős 406 · Research results
 
-Which powers of two use only 0 and 1 in base three? The exponents 0, 2 and 8 work. [Erdős Problem 406](https://www.erdosproblems.com/406) asks whether only finitely many do. The three results below leave finiteness open.
+Which powers of two use only 0 and 1 in base three? The exponents 0, 2 and 8 work. [Erdős Problem 406](https://www.erdosproblems.com/406) asks whether only finitely many do. The results below leave finiteness open.
 
 | Result | What it proves | Evidence |
 |---|---|---|
 | [I · Uniform counting bound](notes/001-counting-bound.md) | In any interval of length $X\ge 2$, at most $200X^{0.577165}$ exponents qualify. The bound also holds for every nonzero 3-adic multiplier. | [Proof sketch](notes/001-counting-bound.md#proof-sketch), [Lean 4.12.0 release](results/001-counting-bound/README.md) and [axiom audit](results/001-counting-bound/Audit.lean) |
 | [II · Sharp local bounds](results/002-local-bounds/paper.pdf) | In 9,565,940 consecutive exponents at most four powers pass the lowest 63 ternary digits. Five can pass at 62. In 250,002 exponents the sharp width for at most three is 85. | [Lean proofs and audit](results/002-local-bounds/lean/README.md), [reproduction guide](results/002-local-bounds/VERIFICATION.md) and [additional searches](results/002-local-bounds/supplement/README.md) |
 | [III · At least 56 ones](results/003-56-ones/README.md) | If $n>8$ and the lowest 19 ternary digits of $2^n$ omit 2, its full ternary digit sum is at least 56. Any further solution therefore contains at least 56 ones. | [Paper](results/003-56-ones/paper/56-ones.pdf), [Lean theorems](results/003-56-ones/lean/Ones/Main.lean), [verification record](results/003-56-ones/certificates/RUN.md) and [axiom audit](results/003-56-ones/certificates/axioms.txt) |
+| [IV · The first ternary 2](results/004-first-two/README.md) | For $n=3^i+3^j+3^\ell-1$ with $0\le i\le j\le\ell$ and $n\notin\{2,8\}$, the first 2 in $2^n$ is at index at most $j+25$, counting from zero. For every $j\ge24$ the maximum is $j+19$. | [Paper](results/004-first-two/paper/first-two.pdf), [Lean statements](results/004-first-two/lean/Contracts.lean), [verification](results/004-first-two/VERIFICATION.md) and [audit](results/004-first-two/certificates/RUN.md) |
 
 ## What the counting bound improves
 
@@ -22,21 +23,24 @@ Result II is a computer-assisted partial result in review. The [Lean supplement]
 
 Result III proves that the only powers of two expressible as sums of at most 55 distinct nonnegative powers of three are 1, 4 and 256. The [paper](results/003-56-ones/paper/56-ones.pdf) compares this with the cutoff of 25 in [Dimitrov and Howe, Theorem 1.2](https://arxiv.org/pdf/2105.06440#page=3). Lean checks the entire residue-class argument, including the exhaustive computation. The [Mathlib statement](results/003-56-ones/lean/Bridge.lean) uses `Nat.digits`. See the [contribution statement](results/003-56-ones/AI_DISCLOSURE.md).
 
-Jorge Camarero Vera directed and supervised the research. AI agents developed arguments, code and checks. OpenAI Codex prepared the Lean formalizations and the manuscripts for Results II and III. No personal verification by the director is claimed.
+Result IV locates the first digit 2. Only $(i,j,\ell)=(20,23,29)$ attains the offset 25. The [paper](results/004-first-two/paper/first-two.pdf) explains the two shifts, the finite reduction and the distinction from earlier exclusion results. See the [contribution statement](results/004-first-two/AI_DISCLOSURE.md).
+
+Jorge Camarero Vera directed and supervised the research. AI agents developed arguments, code and checks. OpenAI Codex prepared the Lean formalizations and the manuscripts for Results II through IV. No personal verification by the director is claimed.
 
 ## Verification
 
-Check the collection with `shasum -a 256 -c SHA256SUMS` at the root. The manual workflow checks the collection hashes and replays the numerical bounds for Result II. Result I uses Lean 4.12.0. Results II and III use Lean 4.28.0. Follow the [Result II instructions](results/002-local-bounds/lean/README.md) and [Result III instructions](results/003-56-ones/VERIFICATION.md) for the exhaustive Lean builds. The last command below checks the recorded evidence for Result III without rebuilding the proof.
+Check the collection with `shasum -a 256 -c SHA256SUMS` at the root. The manual workflow checks the collection hashes and replays the numerical bounds for Result II. Result I uses Lean 4.12.0. Results II and III use Lean 4.28.0. Follow the [Result II instructions](results/002-local-bounds/lean/README.md) and [Result III instructions](results/003-56-ones/VERIFICATION.md) for the exhaustive Lean builds. Result IV uses Lean 4.12.0. Its [verification guide](results/004-first-two/VERIFICATION.md) includes an optional replay in Lean 4.36.0. The commands for Results III through IV check recorded evidence and arithmetic without rebuilding the Lean proofs.
 
 ```sh
 (cd results/001-counting-bound && lake exe cache get && lake build && python3 audit_axioms.py)
 (cd results/002-local-bounds && python3 verify.py --jobs 4)
 (cd results/002-local-bounds/lean && lake build && python3 -B audit.py)
 (cd results/003-56-ones && python3 -IB verify.py quick && python3 -IB checks/evidence.py && python3 -IB checks/manuscript.py)
+(cd results/004-first-two && python3 -IB verify.py --quick)
 ```
 
 Only use the Mathlib cache on a supported platform. For the original release follow its Linux instructions.
 
 ## Licenses
 
-Result I retains its [original terms](LICENSE). The new code is available under MIT. The new papers, figures, data and research documentation are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the license and attribution details for [Result II](results/002-local-bounds/LICENSE) and [Result III](results/003-56-ones/LICENSE).
+Result I retains its [original terms](LICENSE). The new code is available under MIT. The new papers, figures, data and research documentation are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the license and attribution details for [Result II](results/002-local-bounds/LICENSE), [Result III](results/003-56-ones/LICENSE), and [Result IV](results/004-first-two/LICENSE).

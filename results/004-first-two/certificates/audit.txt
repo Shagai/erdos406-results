@@ -1,0 +1,283 @@
+MODULE Contracts declarations 42 compiler names 0
+MODULE FirstTwo declarations 0 compiler names 0
+MODULE FirstTwo.First declarations 13 compiler names 0
+MODULE FirstTwo.Lift declarations 4 compiler names 0
+MODULE FirstTwo.Ordinary declarations 6 compiler names 0
+MODULE FirstTwo.Period declarations 5 compiler names 0
+MODULE FirstTwo.Rows declarations 48 compiler names 7
+MODULE FirstTwo.Sharp declarations 9 compiler names 0
+MODULE FirstTwo.Shift declarations 25 compiler names 3
+MODULE FirstTwo.ShortTable declarations 9 compiler names 0
+MODULE FirstTwo.Table declarations 9 compiler names 0
+MODULE FirstTwo.Three declarations 10 compiler names 0
+MODULE FirstTwo.Trit declarations 30 compiler names 4
+MODULE FirstTwo.Weight declarations 14 compiler names 0
+MODULE FirstTwo.Windows declarations 33 compiler names 4
+ROOT Contracts TritProbes.attained theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.clean_cases theorem [Quot.sound,propext]
+ROOT Contracts TritProbes.early theorem [Quot.sound,propext]
+ROOT Contracts TritProbes.equality theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.exact_order theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.exact_period theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.explicit_loss theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.first_common theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.fixed_common theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.high theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.large theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.larger theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.list_classification theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.list_first theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.low_list theorem [Quot.sound,propext]
+ROOT Contracts TritProbes.meaning theorem [propext]
+ROOT Contracts TritProbes.monotone theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.next theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.odd_three theorem [propext]
+ROOT Contracts TritProbes.one theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.ordinary theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.original_window theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.parity theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.prefix_witness theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.residue theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.separated theorem [propext]
+ROOT Contracts TritProbes.separated_one theorem [Quot.sound,propext]
+ROOT Contracts TritProbes.separated_three theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.separation_transfer theorem [propext]
+ROOT Contracts TritProbes.shared theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.sharp_first theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.sharp_late theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.sharp_prefix theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.sharp_progression theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.sharp_residue theorem [Quot.sound,propext]
+ROOT Contracts TritProbes.sharp_universal theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.shortened_modulus theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.single_bound theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.sparse_prefix theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.total theorem [Classical.choice,Quot.sound,propext]
+ROOT Contracts TritProbes.unpack theorem [propext]
+ROOT Contracts TritProbes.unpack_zero theorem [propext]
+ROOT FirstTwo.First FirstTwo.first11 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.First FirstTwo.first13 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.First FirstTwo.first18 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.First FirstTwo.first20 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.First FirstTwo.first_exponent theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.First FirstTwo.first_of_digit theorem [Quot.sound,propext]
+ROOT FirstTwo.First FirstTwo.first_unique theorem [propext]
+ROOT FirstTwo.First FirstTwo.first_up theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.First FirstTwo.first_valid theorem [Quot.sound,propext]
+ROOT FirstTwo.First FirstTwo.short theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.First FirstTwo.stable_first theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.First FirstTwo.stable_of_indices theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.First FirstTwo.three_first theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Lift FirstTwo.digit.eq_1 theorem [propext]
+ROOT FirstTwo.Lift FirstTwo.exact_loss theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Lift FirstTwo.next_digit theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Lift FirstTwo.shared_window theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Ordinary FirstTwo.Ordinary._auxLemma.1 theorem [propext]
+ROOT FirstTwo.Ordinary FirstTwo.Ordinary._auxLemma.2 theorem [propext]
+ROOT FirstTwo.Ordinary FirstTwo.clean_iff theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Ordinary FirstTwo.digit_eq_two_iff theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Ordinary FirstTwo.ordinary_classification theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Ordinary FirstTwo.ordinary_window theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Period FirstTwo.exponent_order theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Period FirstTwo.least_period theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Period FirstTwo.next_trit theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Period FirstTwo.pair_self theorem [propext]
+ROOT FirstTwo.Period FirstTwo.period_lift theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Rows FirstTwo.Across definition [propext]
+ROOT FirstTwo.Rows FirstTwo.Diagonal definition [propext]
+ROOT FirstTwo.Rows FirstTwo.Good definition [propext]
+ROOT FirstTwo.Rows FirstTwo.Row definition [propext]
+ROOT FirstTwo.Rows FirstTwo.across_end theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Rows FirstTwo.across_next theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Rows FirstTwo.diagonal_end theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Rows FirstTwo.diagonal_next theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Rows FirstTwo.qResidue definition [propext]
+ROOT FirstTwo.Rows FirstTwo.qResidue._sunfold definition [propext]
+ROOT FirstTwo.Rows FirstTwo.qResidue.eq_1 theorem [propext]
+ROOT FirstTwo.Rows FirstTwo.qResidue.eq_2 theorem [propext]
+ROOT FirstTwo.Rows FirstTwo.qResidue.match_1 definition []
+ROOT FirstTwo.Rows FirstTwo.qResidue_mod theorem [Quot.sound,propext]
+ROOT FirstTwo.Rows FirstTwo.residue definition [propext]
+ROOT FirstTwo.Rows FirstTwo.residue_mod theorem [Quot.sound,propext]
+ROOT FirstTwo.Rows FirstTwo.row_good theorem [Quot.sound,propext]
+ROOT FirstTwo.Rows FirstTwo.row_of_test theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Rows FirstTwo.row_right theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Rows FirstTwo.row_up theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Rows FirstTwo.test definition [propext]
+ROOT FirstTwo.Rows FirstTwo.test._sunfold definition [propext]
+ROOT FirstTwo.Rows FirstTwo.test.eq_1 theorem [propext]
+ROOT FirstTwo.Rows FirstTwo.test.eq_2 theorem [propext]
+ROOT FirstTwo.Rows FirstTwo.test.match_1 definition []
+ROOT FirstTwo.Rows FirstTwo.test_sound theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.qResidue.match_1.eq_1 theorem []
+ROOT FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.qResidue.match_1.eq_2 theorem []
+ROOT FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.qResidue.match_1.splitter definition []
+ROOT FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.test.match_1.eq_1 theorem []
+ROOT FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.test.match_1.eq_2 theorem []
+ROOT FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.test.match_1.splitter definition []
+ROOT FirstTwo.Sharp FirstTwo.beyond theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Sharp FirstTwo.bound.eq_1 theorem []
+ROOT FirstTwo.Sharp FirstTwo.late theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Sharp FirstTwo.late_attained theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Sharp FirstTwo.late_base theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Sharp FirstTwo.late_minimal theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Sharp FirstTwo.maximal theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Sharp FirstTwo.rare_of_high theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Sharp FirstTwo.shortened theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Shift FirstTwo.Q_first theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Shift FirstTwo.T_fixed_shift theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Shift FirstTwo.T_shift theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Shift FirstTwo.affine theorem [Quot.sound,propext]
+ROOT FirstTwo.Shift FirstTwo.clear definition [propext]
+ROOT FirstTwo.Shift FirstTwo.clear._sunfold definition [propext]
+ROOT FirstTwo.Shift FirstTwo.clear.eq_1 theorem [propext]
+ROOT FirstTwo.Shift FirstTwo.clear.eq_2 theorem [propext]
+ROOT FirstTwo.Shift FirstTwo.clear.match_1 definition []
+ROOT FirstTwo.Shift FirstTwo.clear_sound theorem [Quot.sound,propext]
+ROOT FirstTwo.Shift FirstTwo.digit_block theorem [propext]
+ROOT FirstTwo.Shift FirstTwo.first_mod theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Shift FirstTwo.pair_expand theorem [Quot.sound,propext]
+ROOT FirstTwo.Shift FirstTwo.shift theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Shift FirstTwo.single theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Shift _private.FirstTwo.Shift.0.FirstTwo.clear.match_1.eq_1 theorem []
+ROOT FirstTwo.Shift _private.FirstTwo.Shift.0.FirstTwo.clear.match_1.eq_2 theorem []
+ROOT FirstTwo.Shift _private.FirstTwo.Shift.0.FirstTwo.clear.match_1.splitter definition []
+ROOT FirstTwo.ShortTable FirstTwo.short_across0 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.ShortTable FirstTwo.short_across1 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.ShortTable FirstTwo.short_across2 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.ShortTable FirstTwo.short_across3 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.ShortTable FirstTwo.short_diagonal0 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.ShortTable FirstTwo.short_diagonal1 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.ShortTable FirstTwo.short_diagonal2 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.ShortTable FirstTwo.short_diagonal3 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.ShortTable FirstTwo.short_diagonal4 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Table FirstTwo.across0 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Table FirstTwo.across1 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Table FirstTwo.across2 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Table FirstTwo.across3 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Table FirstTwo.diagonal0 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Table FirstTwo.diagonal1 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Table FirstTwo.diagonal2 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Table FirstTwo.diagonal3 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Table FirstTwo.diagonal4 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Three FirstTwo.corners theorem [Quot.sound,propext]
+ROOT FirstTwo.Three FirstTwo.extremal theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Three FirstTwo.extremal_residue theorem [Quot.sound,propext]
+ROOT FirstTwo.Three FirstTwo.good theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Three FirstTwo.minimal theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Three FirstTwo.minimal_progression theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Three FirstTwo.single3 theorem [Quot.sound,propext]
+ROOT FirstTwo.Three FirstTwo.three theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Three FirstTwo.three64 theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Three FirstTwo.three_base theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.First definition [propext]
+ROOT FirstTwo.Trit FirstTwo.Q definition [propext]
+ROOT FirstTwo.Trit FirstTwo.Q.eq_1 theorem [propext]
+ROOT FirstTwo.Trit FirstTwo.Q_step theorem [Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.Q_twice theorem [propext]
+ROOT FirstTwo.Trit FirstTwo.Q_unit theorem [Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.T definition [propext]
+ROOT FirstTwo.Trit FirstTwo.T_low theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.T_power theorem [propext]
+ROOT FirstTwo.Trit FirstTwo.T_step theorem [Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.T_tail theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.T_unit theorem [Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.digit definition [propext]
+ROOT FirstTwo.Trit FirstTwo.digit_mod theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.digit_shift theorem [propext]
+ROOT FirstTwo.Trit FirstTwo.exponent_digits theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.exponent_period theorem [Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.exponent_rem theorem [Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.pair definition [propext]
+ROOT FirstTwo.Trit FirstTwo.pair_mod theorem [Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.pair_step theorem [Quot.sound,propext]
+ROOT FirstTwo.Trit FirstTwo.unit_mod theorem [Quot.sound,propext]
+ROOT FirstTwo.Weight FirstTwo.Away definition [propext]
+ROOT FirstTwo.Weight FirstTwo.away_single theorem [Quot.sound,propext]
+ROOT FirstTwo.Weight FirstTwo.away_transfer theorem [propext]
+ROOT FirstTwo.Weight FirstTwo.clean_parity theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Weight FirstTwo.digit_sum_four theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Weight FirstTwo.low_word theorem [Quot.sound,propext]
+ROOT FirstTwo.Weight FirstTwo.power_three_parity theorem [propext]
+ROOT FirstTwo.Weight FirstTwo.prefix_cost theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Weight FirstTwo.prefix_minimal theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Weight FirstTwo.prefix_three theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Weight FirstTwo.residue_word theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Weight FirstTwo.single_low theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Weight FirstTwo.three_away theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Weight FirstTwo.weight_example theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Windows FirstTwo.Rare definition []
+ROOT FirstTwo.Windows FirstTwo.Short definition [propext]
+ROOT FirstTwo.Windows FirstTwo.ShortAcross definition [propext]
+ROOT FirstTwo.Windows FirstTwo.ShortDiagonal definition [propext]
+ROOT FirstTwo.Windows FirstTwo.SkipRow definition [propext]
+ROOT FirstTwo.Windows FirstTwo.Stable definition []
+ROOT FirstTwo.Windows FirstTwo.bound definition []
+ROOT FirstTwo.Windows FirstTwo.rare_next theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Windows FirstTwo.short_across_end theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Windows FirstTwo.short_across_next theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Windows FirstTwo.short_diagonal_end theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Windows FirstTwo.short_diagonal_next theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Windows FirstTwo.short_of_row theorem [Quot.sound,propext]
+ROOT FirstTwo.Windows FirstTwo.skipTest definition [propext]
+ROOT FirstTwo.Windows FirstTwo.skipTest._sunfold definition [propext]
+ROOT FirstTwo.Windows FirstTwo.skipTest.eq_1 theorem [propext]
+ROOT FirstTwo.Windows FirstTwo.skipTest.eq_2 theorem [propext]
+ROOT FirstTwo.Windows FirstTwo.skipTest.match_1 definition []
+ROOT FirstTwo.Windows FirstTwo.skip_sound theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Windows FirstTwo.skip_up theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Windows FirstTwo.stable_end theorem [Classical.choice,Quot.sound,propext]
+ROOT FirstTwo.Windows _private.FirstTwo.Windows.0.FirstTwo.skipTest.match_1.eq_1 theorem []
+ROOT FirstTwo.Windows _private.FirstTwo.Windows.0.FirstTwo.skipTest.match_1.eq_2 theorem []
+ROOT FirstTwo.Windows _private.FirstTwo.Windows.0.FirstTwo.skipTest.match_1.splitter definition []
+COMPILER FirstTwo.Rows FirstTwo.qResidue._cstage1 unsafe
+COMPILER FirstTwo.Rows FirstTwo.qResidue._cstage2 unsafe
+COMPILER FirstTwo.Rows FirstTwo.qResidue._unsafe_rec partial
+COMPILER FirstTwo.Rows FirstTwo.qResidue.match_1._cstage1 unsafe
+COMPILER FirstTwo.Rows FirstTwo.residue._cstage1 unsafe
+COMPILER FirstTwo.Rows FirstTwo.residue._cstage2 unsafe
+COMPILER FirstTwo.Rows FirstTwo.test._cstage1 unsafe
+COMPILER FirstTwo.Rows FirstTwo.test._cstage2 unsafe
+COMPILER FirstTwo.Rows FirstTwo.test._unsafe_rec partial
+COMPILER FirstTwo.Rows FirstTwo.test.match_1._cstage1 unsafe
+COMPILER FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.qResidue.match_1.splitter._cstage1 unsafe
+COMPILER FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.qResidue.match_1.splitter._cstage2 unsafe
+COMPILER FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.qResidue.match_1.splitter._rarg._cstage2 unsafe
+COMPILER FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.test.match_1.splitter._cstage1 unsafe
+COMPILER FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.test.match_1.splitter._cstage2 unsafe
+COMPILER FirstTwo.Rows _private.FirstTwo.Rows.0.FirstTwo.test.match_1.splitter._rarg._cstage2 unsafe
+COMPILER FirstTwo.Shift FirstTwo.clear._cstage1 unsafe
+COMPILER FirstTwo.Shift FirstTwo.clear._cstage2 unsafe
+COMPILER FirstTwo.Shift FirstTwo.clear._unsafe_rec partial
+COMPILER FirstTwo.Shift FirstTwo.clear.match_1._cstage1 unsafe
+COMPILER FirstTwo.Shift _private.FirstTwo.Shift.0.FirstTwo.clear.match_1.splitter._cstage1 unsafe
+COMPILER FirstTwo.Shift _private.FirstTwo.Shift.0.FirstTwo.clear.match_1.splitter._cstage2 unsafe
+COMPILER FirstTwo.Shift _private.FirstTwo.Shift.0.FirstTwo.clear.match_1.splitter._rarg._cstage2 unsafe
+COMPILER FirstTwo.Trit FirstTwo.Q._cstage1 unsafe
+COMPILER FirstTwo.Trit FirstTwo.Q._cstage2 unsafe
+COMPILER FirstTwo.Trit FirstTwo.T._cstage1 unsafe
+COMPILER FirstTwo.Trit FirstTwo.T._cstage2 unsafe
+COMPILER FirstTwo.Trit FirstTwo.digit._cstage1 unsafe
+COMPILER FirstTwo.Trit FirstTwo.digit._cstage2 unsafe
+COMPILER FirstTwo.Trit FirstTwo.pair._cstage1 unsafe
+COMPILER FirstTwo.Trit FirstTwo.pair._cstage2 unsafe
+COMPILER FirstTwo.Windows FirstTwo.bound._cstage1 unsafe
+COMPILER FirstTwo.Windows FirstTwo.bound._cstage2 unsafe
+COMPILER FirstTwo.Windows FirstTwo.skipTest._cstage1 unsafe
+COMPILER FirstTwo.Windows FirstTwo.skipTest._cstage2 unsafe
+COMPILER FirstTwo.Windows FirstTwo.skipTest._unsafe_rec partial
+COMPILER FirstTwo.Windows FirstTwo.skipTest.match_1._cstage1 unsafe
+COMPILER FirstTwo.Windows _private.FirstTwo.Windows.0.FirstTwo.skipTest.match_1.splitter._cstage1 unsafe
+COMPILER FirstTwo.Windows _private.FirstTwo.Windows.0.FirstTwo.skipTest.match_1.splitter._cstage2 unsafe
+COMPILER FirstTwo.Windows _private.FirstTwo.Windows.0.FirstTwo.skipTest.match_1.splitter._rarg._cstage2 unsafe
+LINK TritProbes.high FirstTwo.beyond
+LINK TritProbes.list_classification FirstTwo.digit_sum_four
+LINK TritProbes.list_classification FirstTwo.ordinary_classification
+LINK TritProbes.list_classification Nat.digits
+LINK TritProbes.list_first FirstTwo.ordinary_window
+LINK TritProbes.list_first FirstTwo.three_first
+LINK TritProbes.list_first Nat.digits
+LINK TritProbes.sparse_prefix FirstTwo.prefix_three
+CLOSURE 3380 kernel inputs 3378 axioms [Classical.choice, Quot.sound, propext] primitives [Quot, Quot.lift, Quot.mk]
+VERIFIED 3380 constants at trust 0, matching exact types, levels, kinds and bodies
+PASS 217 safe declarations in 15 modules
